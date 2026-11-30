@@ -120,7 +120,22 @@
         "roaming_log_details_label": "详情",
         "low_sensitivity_label": "低灵敏度",
         "fast_roaming_compatibility_tips": "部分客户端可能不支持 802.11r，并可能出现连接问题。如果启用快速漫游后出现连接问题，请禁用此功能。",
-        "ethernet_backhaul_velica_tips": "*注意：Velica Mesh 节点可接入任意以太网端口，无需区分 WAN 和 LAN。*"
+        "ethernet_backhaul_velica_tips": "*注意：Velica Mesh 节点可接入任意以太网端口，无需区分 WAN 和 LAN。*",
+        "client_binding_title": "Wi-Fi 客户端绑定",
+        "binding_list_label": "绑定列表 ({count})",
+        "binding_label": "绑定",
+        "binding_empty_tips": "将无线客户端绑定到指定节点、主网络 SSID 和频段，或同时绑定两者。",
+        "edit_binding_title": "编辑绑定",
+        "select_binding_client_tips": "选择客户端",
+        "binding_node_label": "节点",
+        "any_binding_node_label": "任意节点",
+        "binding_network_label": "网络与频段",
+        "any_binding_network_label": "任意网络与频段",
+        "binding_current_label": "当前",
+        "unbind_client_title": "解绑客户端",
+        "unbind_client_tips": "确定要解绑以下设备吗？",
+        "unbind_btn": "解绑",
+        "add_binding_title": "添加绑定"
     },
     "menu_mesh": "Mesh"
 }
