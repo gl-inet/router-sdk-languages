@@ -120,7 +120,22 @@
         "low_sensitivity_label": "低靈敏度",
         "fast_roaming_title": "快速漫遊",
         "fast_roaming_label": "快速漫遊 (802.11r)",
-        "ethernet_backhaul_velica_tips": "*注意：Velica Mesh 節點可接入任意乙太網路連接埠，無須區分 WAN 和 LAN。*"
+        "ethernet_backhaul_velica_tips": "*注意：Velica Mesh 節點可接入任意乙太網路連接埠，無須區分 WAN 和 LAN。*",
+        "client_binding_title": "Wi-Fi 客戶端綁定",
+        "binding_list_label": "綁定清單 ({count})",
+        "binding_label": "綁定",
+        "binding_empty_tips": "將無線客戶端綁定至特定節點、主網路的 SSID 與頻段，或同時綁定兩者。",
+        "add_binding_title": "新增綁定",
+        "edit_binding_title": "編輯綁定",
+        "select_binding_client_tips": "選擇客戶端",
+        "binding_node_label": "節點",
+        "binding_network_label": "網路與頻段",
+        "any_binding_network_label": "任何網路與頻段",
+        "binding_current_label": "目前",
+        "unbind_client_title": "解除客戶端綁定",
+        "unbind_client_tips": "確定要解除下列裝置的綁定嗎？",
+        "any_binding_node_label": "任何節點",
+        "unbind_btn": "解除綁定"
     },
     "menu_mesh": "Mesh"
 }
