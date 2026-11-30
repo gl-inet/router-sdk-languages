@@ -120,7 +120,22 @@
         "sensitivity_tips": "Dostosuj próg RSSI dla każdego pasma, aby określić, jak aktywnie sieć zachęca urządzenia klienckie do roamingu. Wyższa czułość sprzyja wcześniejszemu roamingowi; faktyczne przełączenie zależy od urządzenia klienckiego i warunków w otaczającej sieci.",
         "fast_roaming_tips": "Szybki roaming wykorzystuje standard 802.11r do skrócenia uwierzytelniania, gdy zgodne urządzenia klienckie przemieszczają się między węzłami Mesh, ograniczając przerwy w połączeniu podczas roamingu.",
         "fast_roaming_compatibility_tips": "Niektóre urządzenia klienckie mogą nie obsługiwać standardu 802.11r i mogą mieć problemy z połączeniem. Jeśli po włączeniu szybkiego roamingu wystąpią problemy z połączeniem, wyłącz tę funkcję.",
-        "ethernet_backhaul_velica_tips": "*Uwaga: W przypadku węzła Velica Mesh podłącz kabel do dowolnego portu Ethernet — nie ma potrzeby rozróżniania portów WAN i LAN.*"
+        "ethernet_backhaul_velica_tips": "*Uwaga: W przypadku węzła Velica Mesh podłącz kabel do dowolnego portu Ethernet — nie ma potrzeby rozróżniania portów WAN i LAN.*",
+        "client_binding_title": "Przypisywanie klientów Wi-Fi",
+        "binding_label": "Przypisanie",
+        "binding_empty_tips": "Przypisz klienta bezprzewodowego do określonego węzła, identyfikatora SSID i pasma sieci głównej lub obu tych elementów.",
+        "select_binding_client_tips": "Wybierz klientów",
+        "binding_node_label": "Węzeł",
+        "any_binding_node_label": "Dowolny węzeł",
+        "binding_network_label": "Sieć i pasmo",
+        "any_binding_network_label": "Dowolna sieć i pasmo",
+        "binding_current_label": "Obecnie",
+        "unbind_client_title": "Usuń przypisanie klienta",
+        "unbind_client_tips": "Czy na pewno usunąć przypisanie następującego urządzenia?",
+        "binding_list_label": "Lista przypisań ({count})",
+        "add_binding_title": "Dodaj przypisanie",
+        "edit_binding_title": "Edytuj przypisanie",
+        "unbind_btn": "Usuń przypisanie"
     },
     "menu_mesh": "Mesh"
 }
