@@ -120,7 +120,22 @@
         "low_sensitivity_label": "Низька чутливість",
         "fast_roaming_tips": "Швидкий роумінг використовує 802.11r для скорочення часу автентифікації під час переходу сумісних клієнтів між вузлами Mesh, зменшуючи переривання з’єднання під час роумінгу.",
         "fast_roaming_compatibility_tips": "Деякі клієнти можуть не підтримувати 802.11r і мати проблеми з підключенням. Якщо після ввімкнення швидкого роумінгу виникають проблеми з підключенням, вимкніть цю функцію.",
-        "ethernet_backhaul_velica_tips": "*Примітка: для вузла Velica Mesh підключіть кабель до будь-якого порту Ethernet — розрізняти WAN і LAN не потрібно.*"
+        "ethernet_backhaul_velica_tips": "*Примітка: для вузла Velica Mesh підключіть кабель до будь-якого порту Ethernet — розрізняти WAN і LAN не потрібно.*",
+        "client_binding_title": "Прив’язка клієнтів Wi-Fi",
+        "binding_label": "Прив’язка",
+        "add_binding_title": "Додати прив’язку",
+        "edit_binding_title": "Редагувати прив’язку",
+        "any_binding_node_label": "Будь-який вузол",
+        "binding_network_label": "Мережа та діапазон",
+        "any_binding_network_label": "Будь-яка мережа та діапазон",
+        "binding_current_label": "Наразі",
+        "unbind_client_title": "Відв’язати клієнта",
+        "unbind_client_tips": "Ви впевнені, що хочете відв’язати цей пристрій?",
+        "binding_list_label": "Список прив’язок ({count})",
+        "binding_empty_tips": "Прив’яжіть бездротового клієнта до певного вузла, SSID і діапазону основної мережі або до обох.",
+        "select_binding_client_tips": "Вибрати клієнтів",
+        "binding_node_label": "Вузол",
+        "unbind_btn": "Відв’язати"
     },
     "menu_mesh": "Mesh"
 }

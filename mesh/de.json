@@ -120,7 +120,22 @@
         "event_type_label": "Ereignistyp",
         "sensitivity_tips": "Passen Sie den RSSI-Schwellenwert für jedes Frequenzband an, um zu steuern, wie aktiv das Netzwerk Clients zum Roaming anregt. Eine höhere Empfindlichkeit fördert früheres Roaming; der tatsächliche Wechsel hängt vom Client und den umgebenden Netzwerkbedingungen ab.",
         "all_events_label": "Alle Ereignisse",
-        "ethernet_backhaul_velica_tips": "*Hinweis: Schließen Sie den Velica-Mesh-Knoten an einen beliebigen Ethernet-Port an – eine Unterscheidung zwischen WAN und LAN ist nicht erforderlich.*"
+        "ethernet_backhaul_velica_tips": "*Hinweis: Schließen Sie den Velica-Mesh-Knoten an einen beliebigen Ethernet-Port an – eine Unterscheidung zwischen WAN und LAN ist nicht erforderlich.*",
+        "client_binding_title": "WLAN-Client-Bindung",
+        "binding_list_label": "Bindungsliste ({count})",
+        "binding_empty_tips": "Binden Sie einen WLAN-Client an einen bestimmten Knoten, eine SSID und ein Frequenzband des Hauptnetzwerks oder beides.",
+        "select_binding_client_tips": "Clients auswählen",
+        "binding_node_label": "Knoten",
+        "any_binding_node_label": "Beliebiger Knoten",
+        "binding_network_label": "Netzwerk & Frequenzband",
+        "any_binding_network_label": "Beliebiges Netzwerk & Frequenzband",
+        "binding_current_label": "Derzeit",
+        "unbind_client_title": "Client-Bindung aufheben",
+        "unbind_client_tips": "Möchten Sie die Bindung des folgenden Geräts wirklich aufheben?",
+        "unbind_btn": "Bindung aufheben",
+        "binding_label": "Bindung",
+        "add_binding_title": "Bindung hinzufügen",
+        "edit_binding_title": "Bindung bearbeiten"
     },
     "menu_mesh": "Mesh"
 }

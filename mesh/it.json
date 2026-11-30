@@ -120,7 +120,22 @@
         "roaming_log_time_label": "Ora",
         "roaming_log_mac_label": "Indirizzo MAC del dispositivo",
         "fast_roaming_compatibility_tips": "Alcuni client potrebbero non supportare 802.11r e riscontrare problemi di connessione. Se si verificano problemi di connessione dopo aver abilitato il roaming rapido, disabilitare questa funzione.",
-        "ethernet_backhaul_velica_tips": "*Nota: per il nodo mesh Velica, collegare a una qualsiasi porta Ethernet: non è necessario distinguere tra WAN e LAN.*"
+        "ethernet_backhaul_velica_tips": "*Nota: per il nodo mesh Velica, collegare a una qualsiasi porta Ethernet: non è necessario distinguere tra WAN e LAN.*",
+        "client_binding_title": "Associazione client Wi-Fi",
+        "binding_list_label": "Elenco associazioni ({count})",
+        "binding_label": "Associazione",
+        "add_binding_title": "Aggiungi associazione",
+        "edit_binding_title": "Modifica associazione",
+        "select_binding_client_tips": "Seleziona client",
+        "binding_node_label": "Nodo",
+        "any_binding_node_label": "Qualsiasi nodo",
+        "binding_network_label": "Rete e banda",
+        "any_binding_network_label": "Qualsiasi rete e banda",
+        "binding_current_label": "Attualmente",
+        "unbind_client_title": "Dissocia client",
+        "unbind_client_tips": "Conferma la dissociazione del seguente dispositivo?",
+        "unbind_btn": "Dissocia",
+        "binding_empty_tips": "Associa un client wireless a un nodo specifico, a un SSID e una banda della rete principale o a entrambi."
     },
     "menu_mesh": "Mesh"
 }

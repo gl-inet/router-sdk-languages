@@ -120,7 +120,22 @@
         "roaming_log_mac_label": "Eszköz MAC-címe",
         "sensitivity_tips": "Állítsa be az RSSI-küszöbértéket minden sávhoz annak szabályozására, hogy a hálózat milyen mértékben ösztönözze a klienseket barangolásra. A magasabb érzékenység korábbi barangolásra ösztönöz; a tényleges átadás a klienstől és a környező hálózati viszonyoktól függ.",
         "fast_roaming_tips": "A gyors barangolás a 802.11r használatával lerövidíti a hitelesítést, amikor a kompatibilis kliensek Mesh-csomópontok között váltanak, így csökkenti a kapcsolat megszakadásait barangolás közben.",
-        "ethernet_backhaul_velica_tips": "*Megjegyzés: Velica Mesh csomópont esetén csatlakoztassa bármelyik Ethernet-porthoz – nem szükséges különbséget tenni a WAN és a LAN között.*"
+        "ethernet_backhaul_velica_tips": "*Megjegyzés: Velica Mesh csomópont esetén csatlakoztassa bármelyik Ethernet-porthoz – nem szükséges különbséget tenni a WAN és a LAN között.*",
+        "client_binding_title": "Wi-Fi-kliens hozzárendelése",
+        "binding_list_label": "Hozzárendelési lista ({count})",
+        "binding_label": "Hozzárendelés",
+        "select_binding_client_tips": "Kliensek kiválasztása",
+        "any_binding_node_label": "Bármely csomópont",
+        "binding_network_label": "Hálózat és frekvenciasáv",
+        "any_binding_network_label": "Bármely hálózat és frekvenciasáv",
+        "binding_current_label": "Jelenleg",
+        "unbind_client_title": "Kliens hozzárendelésének megszüntetése",
+        "unbind_client_tips": "Biztosan megszünteti a következő eszköz hozzárendelését?",
+        "binding_empty_tips": "Vezeték nélküli kliens hozzárendelése egy adott csomóponthoz, a főhálózat SSID-jéhez és frekvenciasávjához, vagy mindkettőhöz.",
+        "add_binding_title": "Hozzárendelés hozzáadása",
+        "edit_binding_title": "Hozzárendelés szerkesztése",
+        "binding_node_label": "Csomópont",
+        "unbind_btn": "Hozzárendelés megszüntetése"
     },
     "menu_mesh": "Mesh"
 }

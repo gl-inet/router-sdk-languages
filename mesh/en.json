@@ -120,7 +120,22 @@
         "all_clients_label": "All Clients",
         "event_type_label": "Event Type",
         "all_events_label": "All Events",
-        "ethernet_backhaul_velica_tips": "*Note: For Velica Mesh Node, plug into any Ethernet port—no need to distinguish between WAN and LAN.*"
+        "ethernet_backhaul_velica_tips": "*Note: For Velica Mesh Node, plug into any Ethernet port—no need to distinguish between WAN and LAN.*",
+        "client_binding_title": "Wi-Fi Client Binding",
+        "binding_list_label": "Binding List ({count})",
+        "binding_label": "Binding",
+        "binding_empty_tips": "Bind a wireless client to a specific node, a main-network SSID and band, or both.",
+        "add_binding_title": "Add Binding",
+        "edit_binding_title": "Edit Binding",
+        "select_binding_client_tips": "Select Clients",
+        "binding_node_label": "Node",
+        "any_binding_node_label": "Any Node",
+        "binding_network_label": "Network & Band",
+        "any_binding_network_label": "Any Network & Band",
+        "binding_current_label": "Currently",
+        "unbind_client_title": "Unbind Client",
+        "unbind_client_tips": "Are you sure you want to unbind the following device?",
+        "unbind_btn": "Unbind"
     },
     "menu_mesh": "Mesh"
 }

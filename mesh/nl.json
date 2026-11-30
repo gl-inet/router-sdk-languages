@@ -120,7 +120,22 @@
         "all_events_label": "Alle gebeurtenissen",
         "sensitivity_tips": "Pas de RSSI-drempel voor elke band aan om te bepalen hoe proactief het netwerk clients aanmoedigt om te roamen. Een hogere gevoeligheid stimuleert eerder roamen; de daadwerkelijke overdracht hangt af van de client en de netwerkomstandigheden in de omgeving.",
         "fast_roaming_label": "Snelle roaming (802.11r)",
-        "ethernet_backhaul_velica_tips": "*Opmerking: sluit de Velica Mesh Node aan op een willekeurige Ethernetpoort—u hoeft geen onderscheid te maken tussen WAN en LAN.*"
+        "ethernet_backhaul_velica_tips": "*Opmerking: sluit de Velica Mesh Node aan op een willekeurige Ethernetpoort—u hoeft geen onderscheid te maken tussen WAN en LAN.*",
+        "client_binding_title": "Wi-Fi-clientbinding",
+        "binding_list_label": "Bindingslijst ({count})",
+        "binding_label": "Binding",
+        "binding_empty_tips": "Bind een draadloze client aan een specifiek knooppunt, een SSID en frequentieband van het hoofdnetwerk, of beide.",
+        "add_binding_title": "Binding toevoegen",
+        "edit_binding_title": "Binding bewerken",
+        "select_binding_client_tips": "Clients selecteren",
+        "any_binding_node_label": "Elk knooppunt",
+        "binding_network_label": "Netwerk en frequentieband",
+        "binding_current_label": "Momenteel",
+        "unbind_client_title": "Client ontkoppelen",
+        "unbind_btn": "Ontkoppelen",
+        "binding_node_label": "Knooppunt",
+        "any_binding_network_label": "Elk netwerk en elke frequentieband",
+        "unbind_client_tips": "Weet u zeker dat u het volgende apparaat wilt ontkoppelen?"
     },
     "menu_mesh": "Mesh"
 }

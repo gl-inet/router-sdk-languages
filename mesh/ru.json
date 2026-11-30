@@ -120,7 +120,22 @@
         "roaming_log_details_label": "Подробности",
         "low_sensitivity_label": "Низкая чувствительность",
         "fast_roaming_label": "Быстрый роуминг (802.11r)",
-        "ethernet_backhaul_velica_tips": "*Примечание: для узла Velica Mesh используйте любой порт Ethernet — различать WAN и LAN не требуется.*"
+        "ethernet_backhaul_velica_tips": "*Примечание: для узла Velica Mesh используйте любой порт Ethernet — различать WAN и LAN не требуется.*",
+        "client_binding_title": "Привязка клиентов беспроводной сети",
+        "binding_label": "Привязка",
+        "edit_binding_title": "Изменить привязку",
+        "select_binding_client_tips": "Выбрать клиентов",
+        "binding_node_label": "Узел",
+        "any_binding_node_label": "Любой узел",
+        "binding_network_label": "Сеть и диапазон",
+        "binding_current_label": "В настоящее время",
+        "unbind_client_title": "Отвязать клиент",
+        "unbind_client_tips": "Вы уверены, что хотите отвязать следующее устройство?",
+        "binding_list_label": "Список привязок ({count})",
+        "binding_empty_tips": "Привяжите беспроводной клиент к определённому узлу, SSID и диапазону основной сети или ко всем этим параметрам.",
+        "add_binding_title": "Добавить привязку",
+        "any_binding_network_label": "Любая сеть и любой диапазон",
+        "unbind_btn": "Отвязать"
     },
     "menu_mesh": "Mesh"
 }

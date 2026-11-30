@@ -120,7 +120,22 @@
         "sensitivity_tips": "各帯域のRSSIしきい値を調整して、ネットワークがクライアントにローミングを促す度合いを制御します。感度を高くすると、より早い段階でローミングを促します。実際の切り替えは、クライアントと周辺のネットワーク状況によって異なります。",
         "fast_roaming_label": "高速ローミング（802.11r）",
         "all_events_label": "すべてのイベント",
-        "ethernet_backhaul_velica_tips": "*注：Velica Mesh Nodeでは、WANとLANを区別せず、いずれかのイーサネットポートに接続してください。*"
+        "ethernet_backhaul_velica_tips": "*注：Velica Mesh Nodeでは、WANとLANを区別せず、いずれかのイーサネットポートに接続してください。*",
+        "client_binding_title": "Wi-Fiクライアントのバインド",
+        "binding_list_label": "バインド一覧（{count}）",
+        "binding_label": "バインド",
+        "binding_empty_tips": "無線クライアントを特定のノード、メインネットワークのSSIDと帯域、またはその両方にバインドします。",
+        "select_binding_client_tips": "クライアントを選択",
+        "binding_node_label": "ノード",
+        "any_binding_node_label": "任意のノード",
+        "binding_network_label": "ネットワークと帯域",
+        "any_binding_network_label": "任意のネットワークと帯域",
+        "binding_current_label": "現在",
+        "unbind_client_tips": "次のデバイスのバインドを解除してもよろしいですか？",
+        "add_binding_title": "バインドを追加",
+        "edit_binding_title": "バインドを編集",
+        "unbind_client_title": "クライアントのバインドを解除",
+        "unbind_btn": "バインドを解除"
     },
     "menu_mesh": "Mesh"
 }

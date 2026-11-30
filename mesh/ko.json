@@ -120,7 +120,22 @@
         "all_events_label": "모든 이벤트",
         "fast_roaming_tips": "빠른 로밍은 802.11r을 사용하여 호환 클라이언트가 메시 노드 간에 이동할 때 인증 시간을 단축하고 로밍 중 연결 끊김을 줄입니다.",
         "fast_roaming_compatibility_tips": "일부 클라이언트는 802.11r을 지원하지 않아 연결 문제가 발생할 수 있습니다. 빠른 로밍을 활성화한 후 연결 문제가 발생하면 이 기능을 비활성화하세요.",
-        "ethernet_backhaul_velica_tips": "*참고: Velica Mesh 노드는 WAN과 LAN을 구분할 필요 없이 아무 이더넷 포트에나 연결하면 됩니다.*"
+        "ethernet_backhaul_velica_tips": "*참고: Velica Mesh 노드는 WAN과 LAN을 구분할 필요 없이 아무 이더넷 포트에나 연결하면 됩니다.*",
+        "client_binding_title": "Wi-Fi 클라이언트 바인딩",
+        "binding_list_label": "바인딩 목록 ({count})",
+        "binding_label": "바인딩",
+        "add_binding_title": "바인딩 추가",
+        "select_binding_client_tips": "클라이언트 선택",
+        "binding_node_label": "노드",
+        "any_binding_network_label": "모든 네트워크 및 대역",
+        "binding_current_label": "현재",
+        "unbind_client_title": "클라이언트 바인딩 해제",
+        "unbind_client_tips": "다음 장치의 바인딩을 해제하시겠습니까?",
+        "binding_empty_tips": "무선 클라이언트를 특정 노드, 메인 네트워크 SSID 및 대역 또는 둘 다에 바인딩합니다.",
+        "edit_binding_title": "바인딩 편집",
+        "any_binding_node_label": "모든 노드",
+        "binding_network_label": "네트워크 및 대역",
+        "unbind_btn": "바인딩 해제"
     },
     "menu_mesh": "Mesh"
 }
