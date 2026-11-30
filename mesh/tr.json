@@ -120,7 +120,22 @@
         "sensitivity_tips": "Ağın istemcileri dolaşıma ne kadar erken teşvik edeceğini kontrol etmek için her bandın RSSI eşiğini ayarlayın. Daha yüksek hassasiyet, daha erken dolaşımı teşvik eder; gerçek geçiş, istemciye ve çevredeki ağ koşullarına bağlıdır.",
         "fast_roaming_label": "Hızlı Dolaşım (802.11r)",
         "fast_roaming_compatibility_tips": "Bazı istemciler 802.11r'yi desteklemeyebilir ve bağlantı sorunları yaşayabilir. Hızlı Dolaşım etkinleştirildikten sonra bağlantı sorunları oluşursa bu özelliği devre dışı bırakın.",
-        "ethernet_backhaul_velica_tips": "*Not: Velica Mesh düğümü için herhangi bir Ethernet bağlantı noktasını kullanın; WAN ve LAN arasında ayrım yapmanız gerekmez.*"
+        "ethernet_backhaul_velica_tips": "*Not: Velica Mesh düğümü için herhangi bir Ethernet bağlantı noktasını kullanın; WAN ve LAN arasında ayrım yapmanız gerekmez.*",
+        "client_binding_title": "Wi-Fi İstemci Bağlama",
+        "binding_list_label": "Bağlama Listesi ({count})",
+        "binding_label": "Bağlama",
+        "add_binding_title": "Bağlama Ekle",
+        "edit_binding_title": "Bağlamayı Düzenle",
+        "any_binding_node_label": "Herhangi Bir Düğüm",
+        "binding_network_label": "Ağ ve Bant",
+        "any_binding_network_label": "Herhangi Bir Ağ ve Bant",
+        "unbind_client_title": "İstemci Bağlamasını Kaldır",
+        "unbind_client_tips": "Aşağıdaki cihazın bağlamasını kaldırmak istediğinizden emin misiniz?",
+        "binding_empty_tips": "Kablosuz bir istemciyi belirli bir düğüme, ana ağ SSID'sine ve bandına veya her ikisine bağlayın.",
+        "select_binding_client_tips": "İstemcileri Seç",
+        "binding_node_label": "Düğüm",
+        "binding_current_label": "Şu Anda",
+        "unbind_btn": "Bağlamayı Kaldır"
     },
     "menu_mesh": "Mesh"
 }
