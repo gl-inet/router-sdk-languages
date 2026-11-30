@@ -120,7 +120,22 @@
         "all_events_label": "Gach Teagmhas",
         "fast_roaming_label": "Fánaíocht Thapa (802.11r)",
         "fast_roaming_compatibility_tips": "Seans nach dtacaíonn roinnt cliant le 802.11r agus go mbeidh fadhbanna ceangail acu. Má tharlaíonn fadhbanna ceangail tar éis Fánaíocht Thapa a chumasú, díchumasaigh an ghné seo.",
-        "ethernet_backhaul_velica_tips": "*Nóta: I gcás nód Velica Mesh, ceangail le haon phort Ethernet—ní gá idirdhealú a dhéanamh idir WAN agus LAN.*"
+        "ethernet_backhaul_velica_tips": "*Nóta: I gcás nód Velica Mesh, ceangail le haon phort Ethernet—ní gá idirdhealú a dhéanamh idir WAN agus LAN.*",
+        "client_binding_title": "Ceangal Cliant Wi-Fi",
+        "binding_list_label": "Liosta Ceangal ({count})",
+        "binding_label": "Ceangal",
+        "binding_empty_tips": "Ceangail cliant gan sreang le nód ar leith, le SSID agus banda príomhlíonra, nó leis an dá rud.",
+        "add_binding_title": "Cuir Ceangal Leis",
+        "edit_binding_title": "Cuir Ceangal in Eagar",
+        "select_binding_client_tips": "Roghnaigh Cliaint",
+        "binding_node_label": "Nód",
+        "any_binding_node_label": "Aon Nód",
+        "binding_network_label": "Líonra & Banda",
+        "any_binding_network_label": "Aon Líonra & Banda",
+        "binding_current_label": "Faoi Láthair",
+        "unbind_client_tips": "An bhfuil tú cinnte gur mian leat an gléas seo a leanas a dhícheangal?",
+        "unbind_btn": "Dícheangail",
+        "unbind_client_title": "Dícheangail Cliant"
     },
     "menu_mesh": "Mogalra"
 }
