@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID повинен бути цілим числом.",
         "ip_conflicts_with_interface_ip": "IP-адреса конфліктує з IP-адресою інтерфейсу поточної підмережі.",
         "associated_lan_ports": "Пов’язані порти LAN",
-        "recommend": "Рекомендовано"
+        "recommend": "Рекомендовано",
+        "network_bound_delete_msg": "Цю мережу наразі прив’язано до {features}. Скасуйте прив’язку перед видаленням."
     },
     "menu_vlan": "підмережа",
     "menu_guestip": "Гостьова мережа",
