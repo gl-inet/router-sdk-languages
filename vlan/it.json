@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "L'ID VLAN deve essere un numero intero.",
         "ip_conflicts_with_interface_ip": "L'indirizzo IP è in conflitto con l'indirizzo IP dell'interfaccia della sottorete corrente.",
         "associated_lan_ports": "Porte LAN associate",
-        "recommend": "Consigliato"
+        "recommend": "Consigliato",
+        "network_bound_delete_msg": "Questa rete è attualmente associata a {features}. Rimuova l'associazione prima di eliminarla."
     },
     "menu_vlan": "Sottorete",
     "menu_guestip": "Rete ospiti",
