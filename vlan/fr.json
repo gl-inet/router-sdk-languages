@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "L'ID VLAN doit être un entier.",
         "ip_conflicts_with_interface_ip": "L’adresse IP entre en conflit avec l’adresse IP de l’interface du sous-réseau actuel.",
         "associated_lan_ports": "Ports LAN associés",
-        "recommend": "Recommandé"
+        "recommend": "Recommandé",
+        "network_bound_delete_msg": "Ce réseau est actuellement associé à {features}. Dissociez-le avant de le supprimer."
     },
     "menu_vlan": "Sous-réseau",
     "menu_guestip": "Réseau invité",
