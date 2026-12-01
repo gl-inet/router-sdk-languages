@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID 必須是整數。",
         "ip_conflicts_with_interface_ip": "IP 位址與目前子網路的介面 IP 衝突。",
         "associated_lan_ports": "關聯的 LAN 連接埠",
-        "recommend": "建議"
+        "recommend": "建議",
+        "network_bound_delete_msg": "此網路目前已綁定至 {features}。請先解除綁定再刪除。"
     },
     "menu_vlan": "子網",
     "menu_guestip": "訪客網路",
