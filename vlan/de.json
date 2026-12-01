@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID muss eine Ganzzahl sein.",
         "ip_conflicts_with_interface_ip": "Die IP-Adresse steht in Konflikt mit der Schnittstellen-IP des aktuellen Subnetzes.",
         "associated_lan_ports": "Zugehörige LAN-Ports",
-        "recommend": "Empfohlen"
+        "recommend": "Empfohlen",
+        "network_bound_delete_msg": "Dieses Netzwerk ist derzeit an {features} gebunden. Heben Sie die Bindung vor dem Löschen auf."
     },
     "menu_vlan": "Subnetz",
     "menu_guestip": "Gastnetzwerk",
