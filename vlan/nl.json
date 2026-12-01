@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID moet een geheel getal zijn.",
         "ip_conflicts_with_interface_ip": "Het IP-adres conflicteert met het interface-IP-adres van het huidige subnet.",
         "associated_lan_ports": "Gekoppelde LAN-poorten",
-        "recommend": "Aanbevolen"
+        "recommend": "Aanbevolen",
+        "network_bound_delete_msg": "Dit netwerk is momenteel gekoppeld aan {features}. Ontkoppel het voordat u het verwijdert."
     },
     "menu_vlan": "subnet",
     "menu_guestip": "Gast-netwerk",
