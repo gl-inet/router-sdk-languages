@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID bir tam sayı olmalıdır.",
         "ip_conflicts_with_interface_ip": "IP adresi, mevcut alt ağın arayüz IP'si ile çakışıyor.",
         "associated_lan_ports": "İlişkili LAN Bağlantı Noktaları",
-        "recommend": "Önerilen"
+        "recommend": "Önerilen",
+        "network_bound_delete_msg": "Bu ağ şu anda {features} ile bağlı. Silmeden önce bağlantısını kaldırın."
     },
     "menu_vlan": "Alt ağ",
     "menu_guestip": "Misafir Ağı",
