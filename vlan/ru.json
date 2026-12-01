@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID должен быть целым числом.",
         "ip_conflicts_with_interface_ip": "IP-адрес конфликтует с IP-адресом интерфейса текущей подсети.",
         "associated_lan_ports": "Связанные порты LAN",
-        "recommend": "Рекомендуется"
+        "recommend": "Рекомендуется",
+        "network_bound_delete_msg": "Эта сеть сейчас привязана к {features}. Отвяжите её перед удалением."
     },
     "menu_vlan": "Подсеть",
     "menu_guestip": "Гостевая сеть",
