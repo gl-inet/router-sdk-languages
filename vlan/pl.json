@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID musi być liczbą całkowitą.",
         "ip_conflicts_with_interface_ip": "Adres IP koliduje z adresem IP interfejsu bieżącej podsieci.",
         "associated_lan_ports": "Powiązane porty LAN",
-        "recommend": "Zalecane"
+        "recommend": "Zalecane",
+        "network_bound_delete_msg": "Ta sieć jest obecnie powiązana z {features}. Usuń powiązanie przed usunięciem sieci."
     },
     "menu_vlan": "Podsieć",
     "menu_guestip": "Sieć Gościnna",
