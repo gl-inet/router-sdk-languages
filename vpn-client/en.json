@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "OpenVPN Client",
+  "vpn": {
+    "vpn_policy_label": "VPN Policy",
+    "name": "Name",
+    "domain_required_tips": "Using the current list, you must add a domain name or IP"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "Not Applicable",
+    "tap_s2s_title": "TAP-S2S Mode",
+    "vpn_client_title": "VPN Client"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Welcome to Fortify."
+  },
   "menu_vpn_client": "VPN Client",
   "menu_vpn-client": "VPN Client Profile",
   "menu_vpndashboard": "VPN Dashboard",

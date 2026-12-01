@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "Клиент OpenVPN",
+  "vpn": {
+    "vpn_policy_label": "Политика VPN",
+    "name": "Имя",
+    "domain_required_tips": "Используя текущий список, вы должны добавить доменное имя или IP"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "Неприменимо",
+    "tap_s2s_title": "TAP-S2S режим",
+    "vpn_client_title": "VPN-клиент"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Добро пожаловать в Fortify."
+  },
   "vpn_err": {
     "expressvpn_network_msg": "Сеть или вышестоящий сервис недоступны. Пожалуйста, повторите попытку позже.",
     "expressvpn_device_config_msg": "Конфигурация устройства отсутствует. Пожалуйста, обратитесь в службу поддержки.",

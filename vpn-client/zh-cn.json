@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "OpenVPN 客户端",
+  "vpn": {
+    "vpn_policy_label": "VPN 策略",
+    "name": "名称",
+    "domain_required_tips": "使用当前列表时，你必须添加一个域名或 IP"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "不适用",
+    "tap_s2s_title": "TAP-S2S 模式",
+    "vpn_client_title": "VPN 客户端"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "欢迎使用 Fortify。"
+  },
   "vpn_err": {
     "expressvpn_network_msg": "网络或上游服务不可用。请稍后重试。",
     "expressvpn_device_config_msg": "设备配置缺失。请联系支持。",

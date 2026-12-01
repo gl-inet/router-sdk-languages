@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "OpenVPN İstemcisi",
+  "vpn": {
+    "vpn_policy_label": "VPN Politikası",
+    "name": "Ad",
+    "domain_required_tips": "Mevcut listeyi kullanarak bir alan adı veya IP eklemelisiniz"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "Uygulanamaz",
+    "tap_s2s_title": "TAP-S2S Modu",
+    "vpn_client_title": "VPN İstemcisi"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Fortify'ye hoş geldiniz."
+  },
   "vpn_err": {
     "expressvpn_network_msg": "Ağ veya yukarı akış hizmeti kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
     "expressvpn_device_config_msg": "Cihaz yapılandırması eksik. Lütfen destek ile iletişime geçin.",

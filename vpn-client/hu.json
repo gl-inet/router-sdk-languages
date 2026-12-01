@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "OpenVPN-ügyfél",
+  "vpn": {
+    "vpn_policy_label": "VPN-szabályzat",
+    "name": "Név",
+    "domain_required_tips": "A jelenlegi listát használva hozzá kell adnia egy domainnevet vagy IP-címet"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "Nem alkalmazható",
+    "tap_s2s_title": "TAP-S2S módus",
+    "vpn_client_title": "VPN-ügyfél"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Üdvözöljük a Fortifyban."
+  },
   "vpn_err": {
     "expressvpn_network_msg": "A hálózat vagy a felsőbb szintű szolgáltatás nem érhető el. Kérjük, próbálja újra később.",
     "expressvpn_device_config_msg": "Az eszköz konfigurációja hiányzik. Kérjük, lépjen kapcsolatba az ügyfélszolgálattal.",

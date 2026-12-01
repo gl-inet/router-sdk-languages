@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "Cliente OpenVPN",
+  "vpn": {
+    "vpn_policy_label": "Política de VPN",
+    "name": "Nombre",
+    "domain_required_tips": "Utilizando la lista actual, debe agregar un nombre de dominio o una dirección IP"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "No aplicable",
+    "tap_s2s_title": "Modo TAP-S2S",
+    "vpn_client_title": "Cliente VPN"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Bienvenido a Fortify."
+  },
   "vpn_err": {
     "expressvpn_network_msg": "La red o el servicio upstream no está disponible. Inténtelo de nuevo más tarde.",
     "expressvpn_device_config_msg": "Falta la configuración del dispositivo. Póngase en contacto con el soporte.",

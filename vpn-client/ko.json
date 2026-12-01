@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "OpenVPN 클라이언트",
+  "vpn": {
+    "vpn_policy_label": "VPN 정책",
+    "name": "이름",
+    "domain_required_tips": "현재 목록을 사용하여 도메인 이름 또는 IP를 추가해야 합니다"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "해당 사항 없음",
+    "tap_s2s_title": "TAP-S2S 모드",
+    "vpn_client_title": "VPN 클라이언트"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Fortify에 오신 것을 환영합니다."
+  },
   "vpn_err": {
     "expressvpn_network_msg": "네트워크 또는 업스트림 서비스를 사용할 수 없습니다. 나중에 다시 시도하십시오.",
     "expressvpn_device_config_msg": "장치 구성이 누락되었습니다. 지원팀에 문의하십시오.",

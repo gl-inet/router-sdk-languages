@@ -1,4 +1,18 @@
 {
+  "menu_ovpnclient": "OpenVPNクライアント",
+  "vpn": {
+    "vpn_policy_label": "VPNポリシー",
+    "name": "名称",
+    "domain_required_tips": "現在のリストを使用する場合は、ドメイン名または IP を追加する必要があります"
+  },
+  "vpn_tunnel": {
+    "not_applicale_add_mac_label": "該当なし",
+    "tap_s2s_title": "TAP-S2Sモード",
+    "vpn_client_title": "VPNクライアント"
+  },
+  "welcome": {
+    "expressvpn_welcome_slogan": "Fortifyへようこそ。"
+  },
   "vpn_err": {
     "expressvpn_network_msg": "ネットワークまたは上流サービスが利用できません。後でもう一度お試しください。",
     "expressvpn_device_config_msg": "デバイス設定が見つかりません。サポートにお問い合わせください。",
