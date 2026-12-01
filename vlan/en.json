@@ -110,7 +110,8 @@
         "err_vlan_id_must_be_integer": "VLAN ID must be an integer.",
         "ip_conflicts_with_interface_ip": "The IP address conflicts with the interface IP of the current subnet.",
         "associated_lan_ports": "Associated LAN Ports",
-        "recommend": "Recommended"
+        "recommend": "Recommended",
+        "network_bound_delete_msg": "This network is currently bound to {features}. Unbind it before deleting."
     },
     "menu_vlan": "Subnet",
     "menu_guestip": "Guest Network",
