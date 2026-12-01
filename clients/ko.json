@@ -190,6 +190,8 @@
         "all_traffic": "전체 트래픽",
         "device_name": "장치 이름",
         "device_name_invalid": "장치 이름에는 쉼표나 큰따옴표를 포함할 수 없습니다.",
+        "reserved_ip_exists_msg": "이 IP 주소는 이미 다른 장치에 예약되어 있습니다.",
+        "invalid_private_ipv4_msg": "사설 IPv4 주소를 입력하세요. 허용 범위: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.",
         "invalid_ip": "유효한 IPv4 주소를 입력하세요.",
         "rate_limit": "속도 제한",
         "rate_limit_range": "0.008에서 8589934.592 Mbps 사이의 값을 입력하거나, 무제한으로 설정하려면 비워 두세요.",

@@ -97,6 +97,8 @@
         "subnet_reserved_ip_outside_range_msg": "Het gereserveerde IP-adres ligt buiten het bereik van het doel-subnet.",
         "reserved_ip_cannot_be_gateway_msg": "Het gereserveerde IP-adres mag niet hetzelfde zijn als het gateway-adres.",
         "connect_to_label": "Verbinden met",
+        "reserved_ip_exists_msg": "Dit IP-adres is al gereserveerd voor een ander apparaat.",
+        "invalid_private_ipv4_msg": "Voer een privé-IPv4-adres in. Toegestane bereiken: 10.0.0.0/8, 172.16.0.0/12 en 192.168.0.0/16.",
         "invalid_ip": "Voer een geldig IPv4-adres in.",
         "rate_limit_conflict_warning_tips": "{feature} is ingeschakeld. Snelheidslimiet is niet beschikbaar.",
         "acceleration_enabled_header_tips": "{feature} is ingeschakeld.",

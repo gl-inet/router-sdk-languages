@@ -172,6 +172,8 @@
         "all_traffic": "Tout le trafic",
         "device_name": "Nom de l’appareil",
         "device_name_invalid": "Le nom de l’appareil ne peut pas contenir de virgules ni de guillemets doubles.",
+        "reserved_ip_exists_msg": "Cette adresse IP est déjà réservée à un autre appareil.",
+        "invalid_private_ipv4_msg": "Saisissez une adresse IPv4 privée. Plages autorisées : 10.0.0.0/8, 172.16.0.0/12 et 192.168.0.0/16.",
         "invalid_ip": "Veuillez saisir une adresse IPv4 valide.",
         "rate_limit": "Limite de débit",
         "rate_limit_range": "Saisissez une valeur comprise entre 0.008 et 8589934.592 Mbps, ou laissez ce champ vide pour un débit illimité.",

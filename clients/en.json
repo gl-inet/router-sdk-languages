@@ -186,6 +186,8 @@
         "all_traffic": "All Traffic",
         "device_name": "Device Name",
         "device_name_invalid": "The device name cannot contain commas or double quotation marks.",
+        "reserved_ip_exists_msg": "This IP address is already reserved for another device.",
+        "invalid_private_ipv4_msg": "Enter a private IPv4 address. Allowed ranges: 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16.",
         "invalid_ip": "Please enter a valid IPv4 address.",
         "rate_limit": "Rate Limit",
         "rate_limit_range": "Enter a value between 0.008 and 8589934.592 Mbps, or leave it empty for unlimited.",

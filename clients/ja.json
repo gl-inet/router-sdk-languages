@@ -106,6 +106,8 @@
         "app_data_disabled_title": "データ統計が有効になっていません",
         "app_data_disabled_tips": "データ統計を有効にすると、このクライアントのアプリケーショントラフィックを表示し、アプリケーションを制御できます。",
         "block_applications": "アプリケーションをブロック（{total}）",
+        "reserved_ip_exists_msg": "この IP アドレスはすでに別のデバイス用に予約されています。",
+        "invalid_private_ipv4_msg": "プライベート IPv4 アドレスを入力してください。使用できる範囲：10.0.0.0/8、172.16.0.0/12、192.168.0.0/16。",
         "invalid_ip": "有効な IPv4 アドレスを入力してください。",
         "high_priority_acceleration_tips": "ハードウェアアクセラレーションを無効にし、QoS を有効にしてください。",
         "vpn_tunnel": "VPN トンネル",

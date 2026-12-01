@@ -187,6 +187,8 @@
         "all_traffic": "Tutto il traffico",
         "device_name": "Nome dispositivo",
         "device_name_invalid": "Il nome del dispositivo non può contenere virgole o virgolette doppie.",
+        "reserved_ip_exists_msg": "Questo indirizzo IP è già riservato a un altro dispositivo.",
+        "invalid_private_ipv4_msg": "Inserisci un indirizzo IPv4 privato. Intervalli consentiti: 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16.",
         "invalid_ip": "Inserisci un indirizzo IPv4 valido.",
         "rate_limit": "Limite di velocità",
         "rate_limit_range": "Inserisci un valore compreso tra 0.008 e 8589934.592 Mbps, oppure lascialo vuoto per illimitato.",

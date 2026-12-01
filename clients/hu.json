@@ -170,6 +170,8 @@
         "other_apps": "Egyéb",
         "all_traffic": "Összes forgalom",
         "device_name_invalid": "Az eszköznév nem tartalmazhat vesszőt vagy dupla idézőjelet.",
+        "reserved_ip_exists_msg": "Ez az IP-cím már egy másik eszköz számára van fenntartva.",
+        "invalid_private_ipv4_msg": "Adjon meg egy privát IPv4-címet. Megengedett címtartományok: 10.0.0.0/8, 172.16.0.0/12 és 192.168.0.0/16.",
         "invalid_ip": "Kérjük, adjon meg egy érvényes IPv4-címet.",
         "rate_limit": "Sebességkorlát",
         "high_priority": "Magas prioritás",

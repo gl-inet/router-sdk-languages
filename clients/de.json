@@ -180,6 +180,8 @@
         "all_traffic": "Gesamter Datenverkehr",
         "device_name": "Gerätename",
         "device_name_invalid": "Der Gerätename darf keine Kommas oder doppelten Anführungszeichen enthalten.",
+        "reserved_ip_exists_msg": "Diese IP-Adresse ist bereits für ein anderes Gerät reserviert.",
+        "invalid_private_ipv4_msg": "Geben Sie eine private IPv4-Adresse ein. Zulässige Bereiche: 10.0.0.0/8, 172.16.0.0/12 und 192.168.0.0/16.",
         "invalid_ip": "Bitte geben Sie eine gültige IPv4-Adresse ein.",
         "rate_limit": "Geschwindigkeitsbegrenzung",
         "rate_limit_range": "Geben Sie einen Wert zwischen 0.008 und 8589934.592 Mbps ein oder lassen Sie das Feld für unbegrenzt leer.",

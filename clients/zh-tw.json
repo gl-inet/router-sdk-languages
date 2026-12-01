@@ -100,6 +100,8 @@
         "search_app_placeholder": "搜尋應用程式、通訊協定",
         "online": "線上",
         "block_applications": "封鎖應用程式（{total}）",
+        "reserved_ip_exists_msg": "此 IP 位址已保留給其他裝置。",
+        "invalid_private_ipv4_msg": "請輸入私有 IPv4 位址。允許的範圍：10.0.0.0/8、172.16.0.0/12 和 192.168.0.0/16。",
         "invalid_ip": "請輸入有效的 IPv4 位址。",
         "high_priority_qos_tips": "{qos} 未啟用或未處於裝置優先級模式。請啟用 QoS 並選擇裝置優先級。",
         "search_access_placeholder": "搜尋主機名稱或 MAC",

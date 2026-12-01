@@ -192,6 +192,8 @@
         "other_apps": "其他",
         "all_traffic": "所有流量",
         "device_name": "设备名称",
+        "reserved_ip_exists_msg": "此 IP 地址已为其他设备预留。",
+        "invalid_private_ipv4_msg": "请输入私有 IPv4 地址。允许的范围：10.0.0.0/8、172.16.0.0/12 和 192.168.0.0/16。",
         "invalid_ip": "请输入有效的 IPv4 地址。",
         "rate_limit": "速率限制",
         "rate_limit_range": "请输入 0.008 到 8589934.592 Mbps 之间的值，或留空表示不限制。",

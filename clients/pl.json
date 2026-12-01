@@ -190,6 +190,8 @@
         "all_traffic": "Cały ruch",
         "device_name": "Nazwa urządzenia",
         "device_name_invalid": "Nazwa urządzenia nie może zawierać przecinków ani cudzysłowów.",
+        "reserved_ip_exists_msg": "Ten adres IP jest już zarezerwowany dla innego urządzenia.",
+        "invalid_private_ipv4_msg": "Wprowadź prywatny adres IPv4. Dozwolone zakresy: 10.0.0.0/8, 172.16.0.0/12 i 192.168.0.0/16.",
         "invalid_ip": "Wprowadź prawidłowy adres IPv4.",
         "rate_limit": "Limit szybkości",
         "rate_limit_range": "Wprowadź wartość od 0.008 do 8589934.592 Mbps lub pozostaw puste, aby nie stosować ograniczeń.",

@@ -189,6 +189,8 @@
         "all_traffic": "Tüm Trafik",
         "device_name": "Cihaz Adı",
         "device_name_invalid": "Cihaz adı virgül veya çift tırnak işareti içeremez.",
+        "reserved_ip_exists_msg": "Bu IP adresi başka bir cihaz için zaten ayrılmış.",
+        "invalid_private_ipv4_msg": "Özel bir IPv4 adresi girin. İzin verilen aralıklar: 10.0.0.0/8, 172.16.0.0/12 ve 192.168.0.0/16.",
         "invalid_ip": "Lütfen geçerli bir IPv4 adresi girin.",
         "rate_limit": "Hız Sınırı",
         "high_priority": "Yüksek Öncelik",
