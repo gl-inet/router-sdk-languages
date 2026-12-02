@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "IP 位址與目前子網路的介面 IP 衝突。",
         "associated_lan_ports": "關聯的 LAN 連接埠",
         "recommend": "建議",
-        "network_bound_delete_msg": "此網路目前已綁定至 {features}，請先解除綁定再刪除。"
+        "network_bound_delete_msg": "此網路目前已綁定至 {features}，請先解除綁定再刪除。",
+        "inactive_address_reservation_tip": "此位址保留目前未生效。請確認對應網路已啟用 DHCP，且保留的 IP 位址位於同一子網路中。"
     },
     "menu_vlan": "子網",
     "menu_guestip": "訪客網路",
