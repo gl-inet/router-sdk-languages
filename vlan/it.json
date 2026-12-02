@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "L'indirizzo IP è in conflitto con l'indirizzo IP dell'interfaccia della sottorete corrente.",
         "associated_lan_ports": "Porte LAN associate",
         "recommend": "Consigliato",
-        "network_bound_delete_msg": "Questa rete è attualmente associata a {features}. Rimuova l'associazione prima di eliminarla."
+        "network_bound_delete_msg": "Questa rete è attualmente associata a {features}. Rimuova l'associazione prima di eliminarla.",
+        "inactive_address_reservation_tip": "Questa prenotazione di indirizzo non è attualmente attiva. Assicurarsi che il DHCP sia abilitato per la rete corrispondente e che l'indirizzo IP riservato si trovi nella stessa sottorete."
     },
     "menu_vlan": "Sottorete",
     "menu_guestip": "Rete ospiti",
