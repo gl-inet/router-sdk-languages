@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "Die IP-Adresse steht in Konflikt mit der Schnittstellen-IP des aktuellen Subnetzes.",
         "associated_lan_ports": "Zugehörige LAN-Ports",
         "recommend": "Empfohlen",
-        "network_bound_delete_msg": "Dieses Netzwerk ist derzeit an {features} gebunden. Heben Sie die Bindung vor dem Löschen auf."
+        "network_bound_delete_msg": "Dieses Netzwerk ist derzeit an {features} gebunden. Heben Sie die Bindung vor dem Löschen auf.",
+        "inactive_address_reservation_tip": "Diese Adressreservierung ist derzeit nicht aktiv. Stellen Sie sicher, dass DHCP für das entsprechende Netzwerk aktiviert ist und sich die reservierte IP-Adresse im selben Subnetz befindet."
     },
     "menu_vlan": "Subnetz",
     "menu_guestip": "Gastnetzwerk",
