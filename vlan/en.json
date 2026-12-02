@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "The IP address conflicts with the interface IP of the current subnet.",
         "associated_lan_ports": "Associated LAN Ports",
         "recommend": "Recommended",
-        "network_bound_delete_msg": "This network is currently bound to {features}. Unbind it before deleting."
+        "network_bound_delete_msg": "This network is currently bound to {features}. Unbind it before deleting.",
+        "inactive_address_reservation_tip": "This address reservation is not currently active. Make sure DHCP is enabled for the corresponding network and the reserved IP address is in the same subnet."
     },
     "menu_vlan": "Subnet",
     "menu_guestip": "Guest Network",
