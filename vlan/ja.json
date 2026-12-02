@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "IPアドレスが現在のサブネットのインターフェースIPと競合しています。",
         "associated_lan_ports": "関連付けられたLANポート",
         "recommend": "推奨",
-        "network_bound_delete_msg": "このネットワークは現在{features}に紐付けられています。削除する前に紐付けを解除してください。"
+        "network_bound_delete_msg": "このネットワークは現在{features}に紐付けられています。削除する前に紐付けを解除してください。",
+        "inactive_address_reservation_tip": "このアドレス予約は現在有効ではありません。対応するネットワークでDHCPが有効になっており、予約済みIPアドレスが同じサブネット内にあることを確認してください。"
     },
     "menu_vlan": "サブネット",
     "menu_guestip": "ゲストネットワーク",
