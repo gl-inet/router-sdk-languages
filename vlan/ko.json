@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "IP 주소가 현재 서브넷의 인터페이스 IP와 충돌합니다.",
         "associated_lan_ports": "연결된 LAN 포트",
         "recommend": "권장됨",
-        "network_bound_delete_msg": "이 네트워크는 현재 {features}에 연결되어 있습니다. 삭제하기 전에 연결을 해제하세요."
+        "network_bound_delete_msg": "이 네트워크는 현재 {features}에 연결되어 있습니다. 삭제하기 전에 연결을 해제하세요.",
+        "inactive_address_reservation_tip": "이 주소 예약은 현재 활성화되어 있지 않습니다. 해당 네트워크에서 DHCP가 활성화되어 있고 예약된 IP 주소가 동일한 서브넷에 있는지 확인하세요."
     },
     "menu_vlan": "서브넷",
     "menu_guestip": "게스트 네트워크",
