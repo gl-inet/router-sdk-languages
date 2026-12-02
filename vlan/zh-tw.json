@@ -112,7 +112,7 @@
         "associated_lan_ports": "關聯的 LAN 連接埠",
         "recommend": "建議",
         "network_bound_delete_msg": "此網路目前已綁定至 {features}，請先解除綁定再刪除。",
-        "inactive_address_reservation_tip": "此位址保留目前未生效。請確認對應網路已啟用 DHCP，且保留的 IP 位址位於同一子網路中。"
+        "inactive_address_reservation_tip": "此位址預留暫未生效。請確認對應網路已啟用 DHCP，且預留 IP 與該網路位於同一網段。"
     },
     "menu_vlan": "子網",
     "menu_guestip": "訪客網路",
