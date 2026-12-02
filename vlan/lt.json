@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "IP adresas konfliktuoja su dabartinio potinklio sąsajos IP adresu.",
         "associated_lan_ports": "Susieti vietinio tinklo („LAN“) prievadai",
         "recommend": "Rekomenduojama",
-        "network_bound_delete_msg": "Šis tinklas šiuo metu susietas su {features}. Prieš ištrindami, atsiekite jį."
+        "network_bound_delete_msg": "Šis tinklas šiuo metu susietas su {features}. Prieš ištrindami, atsiekite jį.",
+        "inactive_address_reservation_tip": "Šis adreso rezervavimas šiuo metu neaktyvus. Įsitikinkite, kad atitinkamame tinkle įjungtas DHCP ir rezervuotas IP adresas yra tame pačiame potinklyje."
     },
     "menu_vlan": "Potinklis",
     "menu_guestip": "Svečių tinklas",
