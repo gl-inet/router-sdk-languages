@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "L’adresse IP entre en conflit avec l’adresse IP de l’interface du sous-réseau actuel.",
         "associated_lan_ports": "Ports LAN associés",
         "recommend": "Recommandé",
-        "network_bound_delete_msg": "Ce réseau est actuellement associé à {features}. Dissociez-le avant de le supprimer."
+        "network_bound_delete_msg": "Ce réseau est actuellement associé à {features}. Dissociez-le avant de le supprimer.",
+        "inactive_address_reservation_tip": "Cette réservation d’adresse n’est pas active actuellement. Assurez-vous que DHCP est activé pour le réseau correspondant et que l’adresse IP réservée se trouve dans le même sous-réseau."
     },
     "menu_vlan": "Sous-réseau",
     "menu_guestip": "Réseau invité",
