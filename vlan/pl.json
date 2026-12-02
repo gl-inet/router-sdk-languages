@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "Adres IP koliduje z adresem IP interfejsu bieżącej podsieci.",
         "associated_lan_ports": "Powiązane porty LAN",
         "recommend": "Zalecane",
-        "network_bound_delete_msg": "Ta sieć jest obecnie powiązana z {features}. Usuń powiązanie przed usunięciem sieci."
+        "network_bound_delete_msg": "Ta sieć jest obecnie powiązana z {features}. Usuń powiązanie przed usunięciem sieci.",
+        "inactive_address_reservation_tip": "Ta rezerwacja adresu nie jest obecnie aktywna. Upewnij się, że DHCP jest włączone dla odpowiedniej sieci, a zarezerwowany adres IP znajduje się w tej samej podsieci."
     },
     "menu_vlan": "Podsieć",
     "menu_guestip": "Sieć Gościnna",
