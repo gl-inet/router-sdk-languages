@@ -111,7 +111,8 @@
         "ip_conflicts_with_interface_ip": "Het IP-adres conflicteert met het interface-IP-adres van het huidige subnet.",
         "associated_lan_ports": "Gekoppelde LAN-poorten",
         "recommend": "Aanbevolen",
-        "network_bound_delete_msg": "Dit netwerk is momenteel gekoppeld aan {features}. Ontkoppel het voordat u het verwijdert."
+        "network_bound_delete_msg": "Dit netwerk is momenteel gekoppeld aan {features}. Ontkoppel het voordat u het verwijdert.",
+        "inactive_address_reservation_tip": "Deze adresreservering is momenteel niet actief. Zorg ervoor dat DHCP is ingeschakeld voor het bijbehorende netwerk en dat het gereserveerde IP-adres zich in hetzelfde subnet bevindt."
     },
     "menu_vlan": "subnet",
     "menu_guestip": "Gast-netwerk",
