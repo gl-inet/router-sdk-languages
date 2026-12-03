@@ -112,7 +112,9 @@
         "associated_lan_ports": "関連付けられたLANポート",
         "recommend": "推奨",
         "network_bound_delete_msg": "このネットワークは現在{features}に紐付けられています。削除する前に紐付けを解除してください。",
-        "inactive_address_reservation_tip": "このアドレス予約は現在有効ではありません。対応するネットワークでDHCPが有効になっており、予約済みIPアドレスが同じサブネット内にあることを確認してください。"
+        "inactive_address_reservation_tip": "このアドレス予約は現在有効ではありません。対応するネットワークでDHCPが有効になっており、予約済みIPアドレスが同じサブネット内にあることを確認してください。",
+        "allow_main_access_label": "メインネットワークからのアクセスを許可",
+        "allow_main_access_tip": "メインネットワークからこのネットワークへの接続の開始と、mDNS によるサービスの検出を許可します。このネットワークからメインネットワークへの接続は開始できません。"
     },
     "menu_vlan": "サブネット",
     "menu_guestip": "ゲストネットワーク",
