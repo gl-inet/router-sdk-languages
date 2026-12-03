@@ -112,7 +112,9 @@
         "associated_lan_ports": "Társított LAN-portok",
         "recommend": "Ajánlott",
         "network_bound_delete_msg": "Ez a hálózat jelenleg a következőhöz van hozzárendelve: {features}. Törlés előtt szüntesse meg a hozzárendelést.",
-        "inactive_address_reservation_tip": "Ez a címfoglalás jelenleg nem aktív. Győződjön meg arról, hogy a DHCP engedélyezve van a megfelelő hálózaton, és a lefoglalt IP-cím ugyanabban az alhálózatban van."
+        "inactive_address_reservation_tip": "Ez a címfoglalás jelenleg nem aktív. Győződjön meg arról, hogy a DHCP engedélyezve van a megfelelő hálózaton, és a lefoglalt IP-cím ugyanabban az alhálózatban van.",
+        "allow_main_access_label": "A fő hálózat hozzáférésének engedélyezése",
+        "allow_main_access_tip": "Engedélyezi, hogy a fő hálózat kapcsolatokat kezdeményezzen ezzel a hálózattal, és mDNS-en keresztül szolgáltatásokat fedezzen fel. Ez a hálózat nem kezdeményezhet kapcsolatokat a fő hálózattal."
     },
     "menu_vlan": "alhálózat",
     "menu_guestip": "Vendéghálózat",
