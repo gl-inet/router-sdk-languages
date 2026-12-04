@@ -81,6 +81,8 @@
         "no_vpn_tunnel_available_tips": "Es ist kein VPN-Tunnel verfügbar. Bitte gehen Sie zu den {vpn}-Einstellungen.",
         "manual_overrides_vpn_tips": "Da „Manuelles DNS auf VPN-Tunnel anwenden“ aktiviert ist, wird das VPN-DNS nicht verwendet.",
         "manual_local_dns_tips": "Nach der Aktivierung verwenden die integrierten Dienste des Routers (z. B. GoodCloud) die benutzerdefinierten manuellen DNS-Einstellungen.",
-        "manual_dns_override_vpn_tips": "Wenn aktiviert, wird für Pakete durch den VPN-Tunnel der benutzerdefinierte manuelle DNS anstelle der DNS-Einstellungen des VPN verwendet."
+        "manual_dns_override_vpn_tips": "Wenn aktiviert, wird für Pakete durch den VPN-Tunnel der benutzerdefinierte manuelle DNS anstelle der DNS-Einstellungen des VPN verwendet.",
+        "adguard_dns_including_vpn_tips": "Alle DNS-Anfragen einschließlich des VPN-Tunnelverkehrs werden über AdGuard Home aufgelöst. Andere DNS-Dienste haben keine Wirkung.",
+        "adguard_dns_excluding_vpn_tips": "Alle DNS-Anfragen mit Ausnahme des VPN-Tunnelverkehrs werden über AdGuard Home aufgelöst. Andere DNS-Dienste haben keine Wirkung."
     }
 }
