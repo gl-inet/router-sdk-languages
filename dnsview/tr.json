@@ -81,6 +81,8 @@
         "no_vpn_tunnel_available_tips": "Kullanılabilir VPN tüneli yok. Lütfen {vpn} ayarlarına gidin.",
         "manual_overrides_vpn_tips": "VPN tünellerine Manuel DNS uygula etkin olduğundan VPN DNS kullanılmayacak.",
         "manual_local_dns_tips": "Etkinleştirildiğinde, yönlendiricinin yerleşik hizmetleri (GoodCloud gibi) özel manuel DNS ayarlarını uygulayacaktır.",
-        "manual_dns_override_vpn_tips": "Etkinleştirilirse, VPN tünelinden geçen paketler için VPN'in DNS ayarları yerine özel Manuel DNS kullanılacaktır."
+        "manual_dns_override_vpn_tips": "Etkinleştirilirse, VPN tünelinden geçen paketler için VPN'in DNS ayarları yerine özel Manuel DNS kullanılacaktır.",
+        "adguard_dns_including_vpn_tips": "VPN tüneli trafiği dahil tüm DNS istekleri AdGuard Home üzerinden çözümlenir. Diğer DNS hizmetleri devreye girmez.",
+        "adguard_dns_excluding_vpn_tips": "VPN tüneli trafiği hariç tüm DNS istekleri AdGuard Home üzerinden çözümlenir. Diğer DNS hizmetleri devreye girmez."
     }
 }
