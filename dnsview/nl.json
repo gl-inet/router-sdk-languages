@@ -81,6 +81,8 @@
         "no_vpn_tunnel_available_tips": "Er is geen VPN-tunnel beschikbaar. Ga naar de {vpn}-instellingen.",
         "manual_overrides_vpn_tips": "De VPN-DNS wordt niet gebruikt, omdat Handmatige DNS toepassen op VPN-tunnels is ingeschakeld.",
         "manual_local_dns_tips": "Zodra ingeschakeld, passen de ingebouwde services van de router (zoals GoodCloud) de aangepaste handmatige DNS-instellingen toe.",
-        "manual_dns_override_vpn_tips": "Indien ingeschakeld, wordt aangepaste handmatige DNS gebruikt voor pakketten via de VPN-tunnel in plaats van de DNS-instellingen van de VPN."
+        "manual_dns_override_vpn_tips": "Indien ingeschakeld, wordt aangepaste handmatige DNS gebruikt voor pakketten via de VPN-tunnel in plaats van de DNS-instellingen van de VPN.",
+        "adguard_dns_including_vpn_tips": "Alle DNS-verzoeken, inclusief verkeer via de VPN-tunnel, worden afgehandeld door AdGuard Home. Andere DNS-services hebben geen effect.",
+        "adguard_dns_excluding_vpn_tips": "Alle DNS-verzoeken, behalve verkeer via de VPN-tunnel, worden afgehandeld door AdGuard Home. Andere DNS-services hebben geen effect."
     }
 }
