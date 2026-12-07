@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "No se puede vincular este router a su cuenta. Compruebe su conexión de red e inténtelo de nuevo."
   },
   "vpn-client": {
+    "profile_used_label": "En uso",
+    "import_profiles_guide_tips": "Consulte {guide} o las instrucciones de su proveedor de VPN para descargar e importar los perfiles.",
+    "import_profiles_guide_label": "esta guía",
+    "edit_credentials_btn": "Editar credenciales",
+    "provider_logout_in_use_tips": "El perfil está en uso por el siguiente túnel: | Los perfiles están en uso por los siguientes túneles:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Si continúa, se desactivará este túnel y se eliminarán de forma permanente los perfiles, las credenciales y las claves del router. | Si continúa, se desactivarán estos túneles y se eliminarán de forma permanente los perfiles, las credenciales y las claves del router.",
+    "profile_selected_by_tunnel_tips": "El túnel {tunnel_name} está usando este perfil.",
+    "profile_update_tunnel_impact_tips": "El túnel {tunnel_name} está usando este perfil. Si el perfil deja de estar disponible tras la actualización, se eliminará. Si no queda ningún perfil utilizable, se desactivará el túnel.",
+    "profile_openvpn_auth_tunnel_impact_tips": "El túnel {tunnel_name} está usando este perfil. Cambiar los datos de autenticación puede interrumpir el túnel. Se conservarán los perfiles de OpenVPN.",
+    "profile_account_tunnel_impact_tips": "El túnel {tunnel_name} está usando este perfil. Si continúa, se eliminará el perfil. Si no queda ningún perfil utilizable, se desactivará el túnel.",
+    "multi_profile_failover_help_tips": "Permite añadir varios perfiles a este túnel. Si se interrumpe la conexión activa, el túnel cambia automáticamente al siguiente perfil por orden de prioridad.",
+    "allocated_ips_short_label": "IP asignadas",
     "settings_remote_access_label": "Acceso remoto a la LAN",
     "batch_select_all_label": "Seleccionar todo",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Se eliminó el túnel, pero no se pudo confirmar que se hubiera eliminado su política de aplicaciones."
     },
     "policy": {
+      "clients_label": "Clientes",
+      "exclude_clients_label": "Excluir clientes",
       "networks_label": "Redes",
       "devices_label": "Dispositivos",
       "exclude_devices_label": "Excluir dispositivos",
@@ -309,6 +324,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Error en la solicitud. Compruebe su conexión de red.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Si está activado: Bloquea el tráfico asignado a este túnel si se desconecta inesperadamente.",
+      "killswitch_disabled_help_tips": "Si está desactivado: El tráfico sigue la política «{policy}».",
+      "route_services_via_vpn_tips": "Si se activa, el tráfico de {cloud}, DDNS y rtty se enruta por el túnel VPN. Estos servicios normalmente necesitan la dirección IP real del router para funcionar correctamente.",
+      "block_remote_access_label": "Bloquear el acceso remoto",
+      "block_remote_access_enabled_tips": "Si está activado: bloquea el acceso remoto al router y a todas las redes locales a través de la VPN.",
+      "block_remote_access_disabled_tips": "Si está desactivado: los clientes VPN solo pueden acceder a la red principal. Las redes de invitados e IoT permanecen aisladas (el servidor VPN debe anunciar las rutas LAN).",
+      "masq_help_tips": "Sustituye las direcciones IP de origen de los clientes LAN por la dirección IP del túnel VPN del router. Desactiva esta opción solo en configuraciones de sitio a sitio en las que el par remoto conozca tus subredes LAN.",
+      "mtu_help_tips": "La MTU configurada para este túnel prevalece sobre el valor de MTU del perfil.",
+      "route_services_via_vpn_label": "Enrutar los servicios de {brand} a través de la VPN",
       "settings_title": "Configuración",
       "all_clients_label": "Todos los Clientes",
       "device_label": "Dispositivos Especificados",

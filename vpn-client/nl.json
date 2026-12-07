@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Kan deze router niet aan uw account koppelen. Controleer uw netwerkverbinding en probeer het opnieuw."
   },
   "vpn-client": {
+    "profile_used_label": "In gebruik",
+    "import_profiles_guide_tips": "Raadpleeg {guide} of de instructies van uw VPN-provider om de profielen te downloaden en te importeren.",
+    "import_profiles_guide_label": "deze handleiding",
+    "edit_credentials_btn": "Inloggegevens bewerken",
+    "provider_logout_in_use_tips": "Het profiel is momenteel in gebruik bij de volgende tunnel: | De profielen zijn momenteel in gebruik bij de volgende tunnels:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Als u doorgaat, wordt deze tunnel uitgeschakeld en worden de profielen, inloggegevens en sleutels definitief van de router verwijderd. | Als u doorgaat, worden deze tunnels uitgeschakeld en worden de profielen, inloggegevens en sleutels definitief van de router verwijderd.",
+    "profile_selected_by_tunnel_tips": "Dit profiel is momenteel in gebruik bij tunnel {tunnel_name}.",
+    "profile_update_tunnel_impact_tips": "Dit profiel is momenteel in gebruik bij tunnel {tunnel_name}. Als het profiel na de update ontbreekt, wordt het verwijderd. Als er geen bruikbaar profiel overblijft, wordt de tunnel uitgeschakeld.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Dit profiel is momenteel in gebruik bij tunnel {tunnel_name}. Het wijzigen van de authenticatiegegevens kan de tunnelverbinding onderbreken. De OpenVPN-profielen blijven behouden.",
+    "profile_account_tunnel_impact_tips": "Dit profiel is momenteel in gebruik bij tunnel {tunnel_name}. Als u doorgaat, wordt het profiel verwijderd. Als er geen bruikbaar profiel overblijft, wordt de tunnel uitgeschakeld.",
+    "multi_profile_failover_help_tips": "U kunt meerdere profielen aan deze tunnel toevoegen. Als de actieve verbinding wegvalt, schakelt de tunnel automatisch over op het volgende profiel in de prioriteitsvolgorde.",
+    "allocated_ips_short_label": "Toegewezen IP-adressen",
     "settings_remote_access_label": "Sta externe toegang tot het LAN toe",
     "batch_select_all_label": "Alles selecteren",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "De tunnel is verwijderd, maar het kon niet worden bevestigd dat het bijbehorende toepassingsbeleid is verwijderd."
     },
     "policy": {
+      "clients_label": "Cliënten",
+      "exclude_clients_label": "Cliënten uitsluiten",
       "networks_label": "Gespecificeerde Verbindingsmethoden",
       "devices_label": "Specifieke Apparaten",
       "exclude_devices_label": "Uitgesloten Apparaten",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Aanvraag mislukt. Controleer uw netwerkverbinding.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Indien ingeschakeld: verkeer dat aan deze tunnel is toegewezen, wordt geblokkeerd als de tunnel onverwacht wegvalt.",
+      "killswitch_disabled_help_tips": "Indien uitgeschakeld: verkeer volgt het beleid ‘{policy}’.",
+      "route_services_via_vpn_tips": "Indien ingeschakeld, loopt het verkeer van {cloud}, DDNS en rtty via de VPN-tunnel. Deze diensten hebben normaal gesproken het werkelijke IP-adres van de router nodig om goed te werken.",
+      "block_remote_access_label": "Externe toegang blokkeren",
+      "block_remote_access_enabled_tips": "Indien ingeschakeld: externe toegang via VPN tot de router en alle lokale netwerken wordt geblokkeerd.",
+      "block_remote_access_disabled_tips": "Indien uitgeschakeld: VPN-cliënten hebben alleen toegang tot het hoofdnetwerk. Het gastnetwerk en het IoT-netwerk blijven geïsoleerd (de VPN-server moet LAN-routes aankondigen).",
+      "masq_help_tips": "Vervangt de bron-IP-adressen van LAN-cliënten door het IP-adres van de VPN-tunnel van de router. Schakel dit alleen uit bij site-to-site-verbindingen waarbij de externe peer uw LAN-subnetten kent.",
+      "mtu_help_tips": "De MTU die voor deze tunnel is ingesteld, heeft voorrang op de MTU in het profiel.",
+      "route_services_via_vpn_label": "{brand}-diensten via VPN routeren",
       "settings_title": "Instellingen",
       "all_clients_label": "Alle Klanten",
       "device_label": "Specifieke Apparaten",

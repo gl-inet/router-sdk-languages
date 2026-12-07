@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Impossibile associare questo router al tuo account. Controlla la connessione di rete e riprova."
   },
   "vpn-client": {
+    "profile_used_label": "In uso",
+    "import_profiles_guide_tips": "Consulta {guide} o le istruzioni del tuo provider VPN per scaricare e importare i profili.",
+    "import_profiles_guide_label": "questa guida",
+    "edit_credentials_btn": "Modifica credenziali",
+    "provider_logout_in_use_tips": "Il profilo è attualmente in uso nel seguente tunnel: | I profili sono attualmente in uso nei seguenti tunnel:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Se continui, questo tunnel verrà disattivato e i profili, le credenziali e le chiavi verranno eliminati definitivamente dal router. | Se continui, questi tunnel verranno disattivati e i profili, le credenziali e le chiavi verranno eliminati definitivamente dal router.",
+    "profile_selected_by_tunnel_tips": "Questo profilo è attualmente in uso nel tunnel {tunnel_name}.",
+    "profile_update_tunnel_impact_tips": "Questo profilo è attualmente in uso nel tunnel {tunnel_name}. Se il profilo non è più disponibile dopo l’aggiornamento, verrà rimosso. Se non rimane alcun profilo utilizzabile, il tunnel verrà disattivato.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Questo profilo è attualmente in uso nel tunnel {tunnel_name}. La modifica dei dati di autenticazione potrebbe interrompere il tunnel. I profili OpenVPN verranno conservati.",
+    "profile_account_tunnel_impact_tips": "Questo profilo è attualmente in uso nel tunnel {tunnel_name}. Se continui, il profilo verrà rimosso. Se non rimane alcun profilo utilizzabile, il tunnel verrà disattivato.",
+    "multi_profile_failover_help_tips": "Consente di aggiungere più profili a questo tunnel. Se la connessione attiva si interrompe, il tunnel passa automaticamente al profilo successivo in ordine di priorità.",
+    "allocated_ips_short_label": "IP assegnati",
     "settings_remote_access_label": "Accesso remoto alla LAN",
     "batch_select_all_label": "Seleziona tutto",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Il tunnel è stato eliminato, ma non è stato possibile confermare la rimozione del relativo criterio per le applicazioni."
     },
     "policy": {
+      "clients_label": "Clienti",
+      "exclude_clients_label": "Escludi client",
       "networks_label": "Reti",
       "devices_label": "Dispositivi",
       "exclude_devices_label": "Escludi dispositivi",
@@ -309,6 +324,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Richiesta non riuscita. Controllare la connessione di rete.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Se attivo: blocca il traffico assegnato a questo tunnel se si disconnette inaspettatamente.",
+      "killswitch_disabled_help_tips": "Se disattivato: il traffico segue il criterio «{policy}».",
+      "route_services_via_vpn_tips": "Se l’opzione è attiva, il traffico di {cloud}, DDNS e rtty passa attraverso il tunnel VPN. Questi servizi di norma richiedono l’indirizzo IP reale del router per funzionare correttamente.",
+      "block_remote_access_label": "Blocca accesso remoto",
+      "block_remote_access_enabled_tips": "Se attivo: blocca l’accesso remoto al router e a tutte le reti locali tramite VPN.",
+      "block_remote_access_disabled_tips": "Se disattivato: i client VPN possono accedere solo alla rete principale. Le reti ospiti e IoT restano isolate (il server VPN deve annunciare le rotte LAN).",
+      "masq_help_tips": "Sostituisce gli indirizzi IP di origine dei client LAN con l’indirizzo IP del tunnel VPN del router. Disattiva questa opzione solo nelle configurazioni site-to-site in cui il peer remoto conosce le tue sottoreti LAN.",
+      "mtu_help_tips": "L’MTU impostata per questo tunnel ha la precedenza sul valore MTU del profilo.",
+      "route_services_via_vpn_label": "Instrada i servizi {brand} tramite la VPN",
       "settings_title": "Impostazioni",
       "all_clients_label": "Tutti i Clienti",
       "device_label": "Dispositivi Specificati",

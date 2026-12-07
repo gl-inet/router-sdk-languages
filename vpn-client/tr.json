@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Bu yönlendirici hesabınıza bağlanamıyor. Lütfen ağ bağlantınızı kontrol edip tekrar deneyin."
   },
   "vpn-client": {
+    "profile_used_label": "Kullanımda",
+    "import_profiles_guide_tips": "Profilleri indirmek ve içe aktarmak için {guide} veya VPN sağlayıcınızın talimatlarına başvurun.",
+    "import_profiles_guide_label": "bu kılavuza",
+    "edit_credentials_btn": "Kimlik bilgilerini düzenle",
+    "provider_logout_in_use_tips": "Profil şu anda aşağıdaki tünel tarafından kullanılıyor: | Profiller şu anda aşağıdaki tüneller tarafından kullanılıyor:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Devam ederseniz bu tünel devre dışı bırakılır ve profiller, kimlik bilgileri ve anahtarlar yönlendiriciden kalıcı olarak silinir. | Devam ederseniz bu tüneller devre dışı bırakılır ve profiller, kimlik bilgileri ve anahtarlar yönlendiriciden kalıcı olarak silinir.",
+    "profile_selected_by_tunnel_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor.",
+    "profile_update_tunnel_impact_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor. Güncellemeden sonra profil bulunamazsa kaldırılır; kullanılabilir profil kalmazsa tünel devre dışı bırakılır.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor. Kimlik doğrulama bilgilerini değiştirmek tünel bağlantısını kesintiye uğratabilir. OpenVPN profilleri korunur.",
+    "profile_account_tunnel_impact_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor. Devam ederseniz profil kaldırılır; kullanılabilir profil kalmazsa tünel devre dışı bırakılır.",
+    "multi_profile_failover_help_tips": "Bu tünele birden fazla profil ekleyebilirsiniz. Etkin bağlantı kesilirse tünel öncelik sırasına göre otomatik olarak bir sonraki profile geçer.",
+    "allocated_ips_short_label": "Atanan IP’ler",
     "settings_remote_access_label": "Uzaktan Erişim LAN",
     "batch_select_all_label": "Tümünü seç",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Tünel silindi ancak uygulama politikasının kaldırıldığı doğrulanamadı."
     },
     "policy": {
+      "clients_label": "İstemciler",
+      "exclude_clients_label": "İstemcileri hariç tut",
       "networks_label": "Belirtilen Bağlantı Yöntemleri",
       "devices_label": "Belirtilen Cihazlar",
       "exclude_devices_label": "Belirtilen Cihazları Hariç Tut",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "İstek başarısız oldu. Lütfen ağ bağlantınızı kontrol edin.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Etkinleştirildiğinde: Tünel bağlantısı beklenmedik şekilde kesilirse bu tünele atanan trafik engellenir.",
+      "killswitch_disabled_help_tips": "Devre dışı bırakıldığında: Trafik “{policy}” politikasına göre işlenir.",
+      "route_services_via_vpn_tips": "Etkinleştirildiğinde {cloud}, DDNS ve rtty hizmetlerinin trafiği VPN tünelinden geçer. Bu hizmetlerin düzgün çalışması için normalde yönlendiricinin gerçek IP adresi gerekir.",
+      "block_remote_access_label": "Uzaktan erişimi engelle",
+      "block_remote_access_enabled_tips": "Etkinleştirildiğinde: VPN üzerinden yönlendiriciye ve tüm yerel ağlara uzaktan erişim engellenir.",
+      "block_remote_access_disabled_tips": "Devre dışı bırakıldığında: VPN istemcileri yalnızca ana ağa erişebilir. Misafir ve IoT ağları yalıtılmış kalır (VPN sunucusunun LAN rotalarını duyurması gerekir).",
+      "masq_help_tips": "LAN istemcilerinin kaynak IP adreslerini yönlendiricinin VPN tüneli IP adresiyle değiştirir. Bu seçeneği yalnızca uzak eşin LAN alt ağlarınızı bildiği siteden siteye kurulumlarda devre dışı bırakın.",
+      "mtu_help_tips": "Bu tünel için ayarlanan MTU, profildeki MTU değerinin yerine geçer.",
+      "route_services_via_vpn_label": "{brand} hizmetlerini VPN üzerinden yönlendir",
       "settings_title": "Ayarlar",
       "all_clients_label": "Tüm İstemciler",
       "device_label": "Belirtilen Cihazlar",

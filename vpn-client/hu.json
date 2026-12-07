@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Nem sikerült ezt az útválasztót a fiókjához kötni. Kérjük, ellenőrizze a hálózati kapcsolatot, majd próbálja újra."
   },
   "vpn-client": {
+    "profile_used_label": "Használatban",
+    "import_profiles_guide_tips": "A profilok letöltéséhez és importálásához tekintse meg {guide}, vagy kövesse a VPN-szolgáltatója utasításait.",
+    "import_profiles_guide_label": "ezt az útmutatót",
+    "edit_credentials_btn": "Hitelesítő adatok szerkesztése",
+    "provider_logout_in_use_tips": "A profilt jelenleg a következő alagút használja: | A profilokat jelenleg a következő alagutak használják:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Ha folytatja, ez az alagút le lesz tiltva, a profilok, a hitelesítő adatok és a kulcsok pedig végleg törlődnek az útválasztóról. | Ha folytatja, ezek az alagutak le lesznek tiltva, a profilok, a hitelesítő adatok és a kulcsok pedig végleg törlődnek az útválasztóról.",
+    "profile_selected_by_tunnel_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja.",
+    "profile_update_tunnel_impact_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja. Ha a profil a frissítés után már nem található, a rendszer eltávolítja, az alagutat pedig csak akkor tiltja le, ha nem marad használható profil.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja. A hitelesítési adatok módosítása megszakíthatja az alagút kapcsolatát. Az OpenVPN-profilok megmaradnak.",
+    "profile_account_tunnel_impact_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja. Ha folytatja, a rendszer eltávolítja a profilt, és csak akkor tiltja le az alagutat, ha nem marad használható profil.",
+    "multi_profile_failover_help_tips": "Ehhez az alagúthoz több profilt is hozzáadhat. Ha az aktív kapcsolat megszakad, az alagút automatikusan a prioritási sorrendben következő profilra vált.",
+    "allocated_ips_short_label": "Kiosztott IP-címek",
     "settings_remote_access_label": "Távoli hozzáférés a helyi hálózathoz",
     "batch_select_all_label": "Összes kijelölése",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Az alagút törlése sikerült, de az alkalmazásforgalmi szabályának eltávolítását nem sikerült megerősíteni."
     },
     "policy": {
+      "clients_label": "Kliensek",
+      "exclude_clients_label": "Kliensek kizárása",
       "networks_label": "Meghatározott Csatlakozási Módok",
       "devices_label": "Meghatározott eszközök",
       "exclude_devices_label": "Kizárt Meghatározott Eszközök",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "A kérés sikertelen. Ellenőrizze a hálózati kapcsolatot.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Bekapcsolva: ha az alagút váratlanul megszakad, a rendszer blokkolja a hozzá rendelt forgalmat.",
+      "killswitch_disabled_help_tips": "Kikapcsolva: a forgalom a(z) „{policy}” szabályt követi.",
+      "route_services_via_vpn_tips": "Ha ez a beállítás be van kapcsolva, a(z) {cloud}, a DDNS és az rtty szolgáltatás forgalma a VPN-alagúton keresztül halad. Ezeknek a szolgáltatásoknak a megfelelő működéséhez általában az útválasztó valódi IP-címére van szükség.",
+      "block_remote_access_label": "Távoli hozzáférés tiltása",
+      "block_remote_access_enabled_tips": "Bekapcsolva: letiltja az útválasztó és az összes helyi hálózat VPN-en keresztüli távoli elérését.",
+      "block_remote_access_disabled_tips": "Kikapcsolva: a VPN-kliensek csak a fő hálózatot érhetik el, a vendéghálózat és az IoT-hálózat továbbra is el van különítve (ehhez a VPN-kiszolgálónak hirdetnie kell a LAN útvonalait).",
+      "masq_help_tips": "A LAN-kliensek forrás-IP-címét az útválasztó VPN-alagútjának IP-címére cseréli. Csak olyan telephelyek közötti konfigurációban kapcsolja ki ezt a beállítást, amelyben a távoli partner ismeri a LAN-alhálózatokat.",
+      "mtu_help_tips": "Az alagúthoz beállított MTU felülírja a profilban megadott MTU-értéket.",
+      "route_services_via_vpn_label": "A(z) {brand} szolgáltatások forgalmának átirányítása a VPN-en keresztül",
       "settings_title": "Beállítások",
       "all_clients_label": "Összes ügyfél",
       "device_label": "Meghatározott eszközök",

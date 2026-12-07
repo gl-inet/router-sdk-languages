@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Nepavyko pririšti šio maršrutizatoriaus prie jūsų paskyros. Patikrinkite tinklo ryšį ir bandykite dar kartą."
   },
   "vpn-client": {
+    "profile_used_label": "Naudojamas",
+    "import_profiles_guide_tips": "Norėdami atsisiųsti ir importuoti profilius, vadovaukitės {guide} arba savo VPN paslaugų teikėjo instrukcijomis.",
+    "import_profiles_guide_label": "šiuo vadovu",
+    "edit_credentials_btn": "Redaguoti prisijungimo duomenis",
+    "provider_logout_in_use_tips": "Šį profilį šiuo metu naudoja šis tunelis: | Šiuos profilius šiuo metu naudoja šie tuneliai:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Jei tęsite, šis tunelis bus išjungtas, o profiliai, prisijungimo duomenys ir raktai bus visam laikui pašalinti iš maršrutizatoriaus. | Jei tęsite, šie tuneliai bus išjungti, o profiliai, prisijungimo duomenys ir raktai bus visam laikui pašalinti iš maršrutizatoriaus.",
+    "profile_selected_by_tunnel_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“.",
+    "profile_update_tunnel_impact_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“. Jei po atnaujinimo šio profilio nepavyks rasti, jis bus pašalintas, o tunelis bus išjungtas tik tuo atveju, jei neliks nė vieno tinkamo naudoti profilio.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“. Pakeitus autentifikavimo duomenis, tunelio ryšys gali nutrūkti. „OpenVPN“ profiliai bus išsaugoti.",
+    "profile_account_tunnel_impact_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“. Jei tęsite, profilis bus pašalintas, o tunelis bus išjungtas tik tuo atveju, jei neliks nė vieno tinkamo naudoti profilio.",
+    "multi_profile_failover_help_tips": "Prie šio tunelio galite pridėti kelis profilius. Nutrūkus aktyviam ryšiui, tunelis automatiškai persijungs į kitą profilį pagal prioritetų tvarką.",
+    "allocated_ips_short_label": "Priskirti IP adresai",
     "settings_remote_access_label": "Nuotolinė prieiga prie vietinio tinklo („LAN“)",
     "batch_select_all_label": "Pasirinkti viską",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Tunelis ištrintas, tačiau nepavyko patvirtinti, kad jo programų politika pašalinta."
     },
     "policy": {
+      "clients_label": "Klientai",
+      "exclude_clients_label": "Neįtraukti klientų",
       "networks_label": "Nurodyti ryšio būdai",
       "devices_label": "Nurodyti įrenginiai",
       "exclude_devices_label": "Neįtraukti nurodytų įrenginių",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Užklausa nepavyko. Patikrinkite tinklo ryšį.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Įjungus: jei tunelio ryšys netikėtai nutrūksta, šiam tuneliui priskirtas srautas blokuojamas.",
+      "killswitch_disabled_help_tips": "Išjungus: srautas tvarkomas pagal politiką „{policy}“.",
+      "route_services_via_vpn_tips": "Įjungus šią parinktį, {cloud}, DDNS ir rtty paslaugų srautas nukreipiamas per VPN tunelį. Kad šios paslaugos tinkamai veiktų, joms paprastai reikia tikrojo maršrutizatoriaus IP adreso.",
+      "block_remote_access_label": "Blokuoti nuotolinę prieigą",
+      "block_remote_access_enabled_tips": "Įjungus: blokuojama nuotolinė prieiga per VPN prie maršrutizatoriaus ir visų vietinių tinklų.",
+      "block_remote_access_disabled_tips": "Išjungus: VPN klientai gali pasiekti tik pagrindinį tinklą, o svečių ir IoT tinklai lieka izoliuoti (VPN serveris turi skelbti LAN maršrutus).",
+      "masq_help_tips": "Pakeičia LAN klientų šaltinio IP adresus maršrutizatoriaus VPN tunelio IP adresu. Šią parinktį išjunkite tik sujungdami du vietinius tinklus, kai nuotolinis lygiarangis žino jūsų LAN potinklius.",
+      "mtu_help_tips": "Šiam tuneliui nustatyta MTU reikšmė pakeičia profilyje nurodytą MTU reikšmę.",
+      "route_services_via_vpn_label": "Nukreipti {brand} paslaugų srautą per VPN",
       "settings_title": "Nustatymai",
       "all_clients_label": "Visi klientai",
       "device_label": "Nurodyti įrenginiai",

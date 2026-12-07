@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Ní féidir an ródaire seo a cheangal le do chuntas. Seiceáil do nasc líonra agus bain triail eile as."
   },
   "vpn-client": {
+    "profile_used_label": "In úsáid",
+    "import_profiles_guide_tips": "Féach ar {guide} nó ar threoracha do sholáthraí VPN chun na próifílí a íoslódáil agus a iompórtáil.",
+    "import_profiles_guide_label": "an treoir seo",
+    "edit_credentials_btn": "Cuir na dintiúir in eagar",
+    "provider_logout_in_use_tips": "Tá an phróifíl in úsáid ag an tollán seo a leanas faoi láthair: | Tá na próifílí in úsáid ag na tolláin seo a leanas faoi láthair:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Má leanann tú ar aghaidh, díchumasófar an tollán seo agus scriosfar na próifílí, na dintiúir agus na heochracha den ródaire go buan. | Má leanann tú ar aghaidh, díchumasófar na tolláin seo agus scriosfar na próifílí, na dintiúir agus na heochracha den ródaire go buan.",
+    "profile_selected_by_tunnel_tips": "Tá an phróifíl seo in úsáid ag an tollán {tunnel_name} faoi láthair.",
+    "profile_update_tunnel_impact_tips": "Tá an phróifíl seo in úsáid ag an tollán {tunnel_name} faoi láthair. Mura bhfuil an phróifíl seo ann tar éis an nuashonraithe, bainfear í agus ní dhíchumasófar an tollán ach amháin mura mbeidh aon phróifíl inúsáidte fágtha.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Tá an phróifíl seo in úsáid ag an tollán {tunnel_name} faoi láthair. D’fhéadfadh athrú ar an bhfaisnéis fíordheimhnithe cur isteach ar an tollán. Coinneofar na próifílí OpenVPN.",
+    "profile_account_tunnel_impact_tips": "Tá an phróifíl seo in úsáid ag an tollán {tunnel_name} faoi láthair. Má leanann tú ar aghaidh, bainfear an phróifíl agus ní dhíchumasófar an tollán ach amháin mura mbeidh aon phróifíl inúsáidte fágtha.",
+    "multi_profile_failover_help_tips": "Is féidir leat roinnt próifílí a chur leis an tollán seo. Má bhristear an nasc gníomhach, aistreoidh an tollán go huathoibríoch chuig an gcéad phróifíl eile in ord tosaíochta.",
+    "allocated_ips_short_label": "Seoltaí IP sannta",
     "settings_remote_access_label": "Ceadaigh Rochtain Chianda ar an bhFo-líonra LAN",
     "batch_select_all_label": "Roghnaigh gach ceann",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Scriosadh an tollán, ach níorbh fhéidir a dheimhniú gur glanadh beartas na bhfeidhmchlár."
     },
     "policy": {
+      "clients_label": "Cliaint",
+      "exclude_clients_label": "Eisiamh cliant",
       "networks_label": "Cineálacha Ceangail Shonraithe",
       "devices_label": "Gléasanna Sonraithe",
       "exclude_devices_label": "Eisiamh Gléasanna Sonraithe",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Theip ar an iarratas. Seiceáil do nasc líonra.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Nuair atá an rogha seo cumasaithe: cuirtear bac ar an trácht atá sannta don tollán seo má dhícheanglaíonn sé gan choinne.",
+      "killswitch_disabled_help_tips": "Nuair atá an rogha seo díchumasaithe: leanann an trácht an beartas “{policy}”.",
+      "route_services_via_vpn_tips": "Nuair atá an rogha seo cumasaithe, téann trácht na seirbhísí {cloud}, DDNS agus rtty tríd an tollán VPN. Tabhair faoi deara gur gnách go mbíonn fíorsheoladh IP an ródaire de dhíth ar na seirbhísí seo chun oibriú i gceart.",
+      "block_remote_access_label": "Cuir bac ar rochtain chianda",
+      "block_remote_access_enabled_tips": "Nuair atá an rogha seo cumasaithe: cuirtear bac ar rochtain chianda ar an ródaire agus ar gach líonra áitiúil trí VPN.",
+      "block_remote_access_disabled_tips": "Nuair atá an rogha seo díchumasaithe: ní féidir le cliaint VPN teacht ach ar an bpríomhlíonra. Fanann an líonra aoi agus an líonra IoT scoite amach (ní mór don fhreastalaí VPN bealaí LAN a fhógairt).",
+      "masq_help_tips": "Cuirtear seoladh IP thollán VPN an ródaire in ionad seoladh IP foinse gach cliaint ar an LAN. Ná díchumasaigh an rogha seo ach i gcumraíocht ó shuíomh go suíomh ina bhfuil fo-líonraí do LAN ar eolas ag an gcomhpháirtí cianda.",
+      "mtu_help_tips": "Sáraíonn an MTU atá socraithe don tollán seo an luach MTU sa phróifíl.",
+      "route_services_via_vpn_label": "Ródaigh trácht sheirbhísí {brand} trí VPN",
       "settings_title": "Socruithe",
       "all_clients_label": "Gach Cliant",
       "device_label": "Gléasanna Sonraithe",

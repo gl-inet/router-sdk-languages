@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Impossible d’associer ce routeur à votre compte. Veuillez vérifier votre connexion réseau et réessayer."
   },
   "vpn-client": {
+    "profile_used_label": "Utilisé",
+    "import_profiles_guide_tips": "Consultez {guide} ou les instructions de votre fournisseur VPN pour télécharger et importer les profils.",
+    "import_profiles_guide_label": "ce guide",
+    "edit_credentials_btn": "Modifier les identifiants",
+    "provider_logout_in_use_tips": "Le profil est actuellement utilisé par le tunnel suivant : | Les profils sont actuellement utilisés par les tunnels suivants :",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Si vous continuez, ce tunnel sera désactivé et les profils, identifiants et clés seront définitivement supprimés du routeur. | Si vous continuez, ces tunnels seront désactivés et les profils, identifiants et clés seront définitivement supprimés du routeur.",
+    "profile_selected_by_tunnel_tips": "Ce profil est actuellement utilisé par le tunnel {tunnel_name}.",
+    "profile_update_tunnel_impact_tips": "Ce profil est actuellement utilisé par le tunnel {tunnel_name}. S’il est introuvable après la mise à jour, il sera supprimé et le tunnel ne sera désactivé que s’il ne reste aucun profil utilisable.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Ce profil est actuellement utilisé par le tunnel {tunnel_name}. La modification des informations d’authentification peut interrompre le tunnel. Les profils OpenVPN seront conservés.",
+    "profile_account_tunnel_impact_tips": "Ce profil est actuellement utilisé par le tunnel {tunnel_name}. Si vous continuez, le profil sera supprimé et le tunnel ne sera désactivé que s’il ne reste aucun profil utilisable.",
+    "multi_profile_failover_help_tips": "Vous pouvez ajouter plusieurs profils à ce tunnel. Si la connexion active est interrompue, le tunnel bascule automatiquement vers le profil suivant par ordre de priorité.",
+    "allocated_ips_short_label": "Adresses IP attribuées",
     "settings_remote_access_label": "Accès au réseau local (LAN)",
     "batch_select_all_label": "Tout sélectionner",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Le tunnel a été supprimé, mais la suppression de sa règle de routage par application n’a pas pu être confirmée."
     },
     "policy": {
+      "clients_label": "Clients",
+      "exclude_clients_label": "Exclure les clients",
       "networks_label": "Méthodes de connexion spécifiées",
       "devices_label": "Appareils spécifiés",
       "exclude_devices_label": "Exclure les appareils spécifiés",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "La requête a échoué. Veuillez vérifier votre connexion réseau.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Si l’option est activée : le trafic attribué à ce tunnel est bloqué si le tunnel se déconnecte de manière inattendue.",
+      "killswitch_disabled_help_tips": "Si l’option est désactivée : le trafic suit la politique « {policy} ».",
+      "route_services_via_vpn_tips": "Si l’option est activée, le trafic des services {cloud}, DDNS et rtty passe par le tunnel VPN. Ces services ont généralement besoin de l’adresse IP réelle du routeur pour fonctionner correctement.",
+      "block_remote_access_label": "Bloquer l’accès à distance",
+      "block_remote_access_enabled_tips": "Si l’option est activée : bloque l’accès à distance au routeur et à tous les réseaux locaux via le VPN.",
+      "block_remote_access_disabled_tips": "Si l’option est désactivée : les clients VPN ne peuvent accéder qu’au réseau principal. Le réseau invité et le réseau IoT restent isolés (le serveur VPN doit annoncer les routes du LAN).",
+      "masq_help_tips": "Remplace les adresses IP source des clients du LAN par l’adresse IP du tunnel VPN du routeur. Ne désactivez cette option que dans les configurations de site à site où le pair distant connaît vos sous-réseaux LAN.",
+      "mtu_help_tips": "La MTU définie pour ce tunnel remplace celle du profil.",
+      "route_services_via_vpn_label": "Acheminer le trafic des services {brand} via le VPN",
       "settings_title": "Paramètres",
       "all_clients_label": "Tous les clients",
       "device_label": "Appareils spécifiés",

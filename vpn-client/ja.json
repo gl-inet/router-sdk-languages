@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "このルーターをアカウントに紐付けできません。ネットワーク接続を確認して、もう一度お試しください。"
   },
   "vpn-client": {
+    "profile_used_label": "使用中",
+    "import_profiles_guide_tips": "{guide}または VPN プロバイダーの手順を参照して、プロファイルをダウンロードし、インポートしてください。",
+    "import_profiles_guide_label": "こちらのガイド",
+    "edit_credentials_btn": "認証情報を編集",
+    "provider_logout_in_use_tips": "このプロファイルは現在、次のトンネルで使用されています： | これらのプロファイルは現在、次のトンネルで使用されています：",
+    "provider_logout_tunnel_label": "{tunnel_name}。",
+    "provider_logout_consequence_tips": "続行すると、このトンネルが無効になり、プロファイル、認証情報、キーがルーターから完全に削除されます。 | 続行すると、これらのトンネルが無効になり、プロファイル、認証情報、キーがルーターから完全に削除されます。",
+    "profile_selected_by_tunnel_tips": "このプロファイルは現在、トンネル {tunnel_name} で使用されています。",
+    "profile_update_tunnel_impact_tips": "このプロファイルは現在、トンネル {tunnel_name} で使用されています。更新後にこのプロファイルが見つからない場合は削除され、使用可能なプロファイルが残っていなければトンネルは無効になります。",
+    "profile_openvpn_auth_tunnel_impact_tips": "このプロファイルは現在、トンネル {tunnel_name} で使用されています。認証情報を変更すると、トンネルが切断される場合があります。OpenVPN プロファイルは保持されます。",
+    "profile_account_tunnel_impact_tips": "このプロファイルは現在、トンネル {tunnel_name} で使用されています。続行するとこのプロファイルは削除され、使用可能なプロファイルが残っていなければトンネルは無効になります。",
+    "multi_profile_failover_help_tips": "このトンネルに複数のプロファイルを追加できます。使用中の接続が切断されると、優先順位に従って次のプロファイルに自動で切り替わります。",
+    "allocated_ips_short_label": "割り当て済み IP",
     "settings_remote_access_label": "LAN へのリモートアクセス",
     "batch_select_all_label": "すべて選択",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "トンネルは削除されましたが、アプリケーションポリシーが解除されたか確認できませんでした。"
     },
     "policy": {
+      "clients_label": "クライアント",
+      "exclude_clients_label": "クライアントを除外",
       "networks_label": "ネットワーク",
       "devices_label": "デバイス",
       "exclude_devices_label": "デバイスを除外",
@@ -309,6 +324,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "リクエストに失敗しました。ネットワーク接続を確認してください。",
     "tunnel": {
+      "killswitch_enabled_help_tips": "有効時：このトンネルが予期せず切断された場合、このトンネルに割り当てられたトラフィックをブロックします。",
+      "killswitch_disabled_help_tips": "無効時：トラフィックは「{policy}」ポリシーに従います。",
+      "route_services_via_vpn_tips": "有効にすると、{cloud}、DDNS、rtty の各サービスのトラフィックが VPN トンネルを経由します。これらのサービスが正常に動作するには、通常、ルーターの実際の IP アドレスが必要です。",
+      "block_remote_access_label": "リモートアクセスをブロック",
+      "block_remote_access_enabled_tips": "有効時：VPN 経由でのルーターとすべてのローカルネットワークへのリモートアクセスをブロックします。",
+      "block_remote_access_disabled_tips": "無効時：VPN クライアントはメインネットワークにのみアクセスでき、ゲストネットワークと IoT ネットワークは隔離されたままです（VPN サーバーが LAN ルートをアドバタイズする必要があります）。",
+      "masq_help_tips": "LAN クライアントの送信元 IP アドレスを、ルーターの VPN トンネルの IP アドレスに書き換えます。リモートピアがローカル LAN のサブネットを把握しているサイト間接続でのみ無効にしてください。",
+      "mtu_help_tips": "このトンネルに設定した MTU が、プロファイルの MTU 値より優先されます。",
+      "route_services_via_vpn_label": "{brand} のサービスを VPN 経由でルーティング",
       "settings_title": "設定",
       "all_clients_label": "全てのクライアント",
       "device_label": "指定デバイス",

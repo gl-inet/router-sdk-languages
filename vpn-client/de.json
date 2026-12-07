@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Dieser Router kann nicht mit Ihrem Konto verknüpft werden. Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut."
   },
   "vpn-client": {
+    "profile_used_label": "In Verwendung",
+    "import_profiles_guide_tips": "Lesen Sie {guide} oder die Anleitung Ihres VPN-Anbieters, um die Profile herunterzuladen und zu importieren.",
+    "import_profiles_guide_label": "diese Anleitung",
+    "edit_credentials_btn": "Zugangsdaten bearbeiten",
+    "provider_logout_in_use_tips": "Das Profil wird derzeit von folgendem Tunnel verwendet: | Die Profile werden derzeit von folgenden Tunneln verwendet:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Wenn Sie fortfahren, wird dieser Tunnel deaktiviert und die Profile, Zugangsdaten und Schlüssel werden dauerhaft vom Router gelöscht. | Wenn Sie fortfahren, werden diese Tunnel deaktiviert und die Profile, Zugangsdaten und Schlüssel werden dauerhaft vom Router gelöscht.",
+    "profile_selected_by_tunnel_tips": "Dieses Profil wird derzeit vom Tunnel {tunnel_name} verwendet.",
+    "profile_update_tunnel_impact_tips": "Dieses Profil wird derzeit vom Tunnel {tunnel_name} verwendet. Ist das Profil nach der Aktualisierung nicht mehr verfügbar, wird es entfernt. Der Tunnel wird deaktiviert, falls kein nutzbares Profil übrig bleibt.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Dieses Profil wird derzeit vom Tunnel {tunnel_name} verwendet. Wenn Sie die Authentifizierungsdaten ändern, kann die Tunnelverbindung unterbrochen werden. Die OpenVPN-Profile bleiben erhalten.",
+    "profile_account_tunnel_impact_tips": "Dieses Profil wird derzeit vom Tunnel {tunnel_name} verwendet. Wenn Sie fortfahren, wird das Profil entfernt. Der Tunnel wird deaktiviert, falls kein nutzbares Profil übrig bleibt.",
+    "multi_profile_failover_help_tips": "Damit können Sie diesem Tunnel mehrere Profile hinzufügen. Wird die aktive Verbindung unterbrochen, wechselt der Tunnel automatisch zum nächsten Profil in der Prioritätsreihenfolge.",
+    "allocated_ips_short_label": "Zugewiesene IPs",
     "settings_remote_access_label": "LAN-Fernzugriff",
     "batch_select_all_label": "Alle auswählen",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Der Tunnel wurde gelöscht, aber es konnte nicht bestätigt werden, dass die zugehörige Anwendungsrichtlinie entfernt wurde."
     },
     "policy": {
+      "clients_label": "Kunden",
+      "exclude_clients_label": "Kunden ausschließen",
       "networks_label": "Netzwerke",
       "devices_label": "Geräte",
       "exclude_devices_label": "Geräte ausschließen",
@@ -309,6 +324,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Anfrage fehlgeschlagen. Bitte überprüfen Sie Ihre Netzwerkverbindung.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Wenn aktiviert: Blockiert den diesem Tunnel zugewiesenen Datenverkehr, wenn die Verbindung unerwartet getrennt wird.",
+      "killswitch_disabled_help_tips": "Wenn deaktiviert: Der Datenverkehr folgt der Richtlinie „{policy}“.",
+      "route_services_via_vpn_tips": "Wenn diese Option aktiviert ist, wird der Datenverkehr von {cloud}, DDNS und rtty durch den VPN-Tunnel geleitet. Diese Dienste benötigen normalerweise die tatsächliche IP-Adresse des Routers, um ordnungsgemäß zu funktionieren.",
+      "block_remote_access_label": "Fernzugriff blockieren",
+      "block_remote_access_enabled_tips": "Wenn aktiviert: Blockiert den Fernzugriff auf den Router und alle lokalen Netzwerke über VPN.",
+      "block_remote_access_disabled_tips": "Wenn deaktiviert: VPN-Clients können nur auf das Hauptnetzwerk zugreifen. Gast- und IoT-Netzwerke bleiben isoliert (der VPN-Server muss LAN-Routen ankündigen).",
+      "masq_help_tips": "Ersetzt die Quell-IP-Adressen der LAN-Clients durch die VPN-Tunnel-IP-Adresse des Routers. Deaktivieren Sie diese Option nur bei Site-to-Site-Konfigurationen, in denen die Gegenstelle Ihre LAN-Subnetze kennt.",
+      "mtu_help_tips": "Die für diesen Tunnel festgelegte MTU überschreibt den MTU-Wert im Profil.",
+      "route_services_via_vpn_label": "{brand}-Dienste über VPN leiten",
       "settings_title": "Einstellungen",
       "all_clients_label": "Alle Kunden",
       "device_label": "Bestimmte Geräte",

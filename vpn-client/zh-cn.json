@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "无法将此路由器绑定到您的账号。请检查网络连接并重试。"
   },
   "vpn-client": {
+    "profile_used_label": "已使用",
+    "import_profiles_guide_tips": "请参阅{guide}或您的 VPN 服务商的说明，下载并导入配置文件。",
+    "import_profiles_guide_label": "此指南",
+    "edit_credentials_btn": "编辑凭据",
+    "provider_logout_in_use_tips": "此配置文件正在被以下隧道使用： | 这些配置文件正在被以下隧道使用：",
+    "provider_logout_tunnel_label": "{tunnel_name}。",
+    "provider_logout_consequence_tips": "继续将禁用此隧道，并从路由器永久删除配置文件、凭据和密钥。 | 继续将禁用这些隧道，并从路由器永久删除配置文件、凭据和密钥。",
+    "profile_selected_by_tunnel_tips": "此配置正在被隧道 {tunnel_name} 使用。",
+    "profile_update_tunnel_impact_tips": "此配置正在被隧道 {tunnel_name} 使用。如果更新后找不到此配置，将移除它；若没有其他可用配置，隧道将被禁用。",
+    "profile_openvpn_auth_tunnel_impact_tips": "此配置正在被隧道 {tunnel_name} 使用。修改验证信息可能中断隧道，但会保留 OpenVPN 配置。",
+    "profile_account_tunnel_impact_tips": "此配置正在被隧道 {tunnel_name} 使用。继续将移除此配置；若没有其他可用配置，隧道将被禁用。",
+    "multi_profile_failover_help_tips": "可为此隧道添加多个配置。当前连接断开时，隧道会按优先级自动切换到下一个配置。",
+    "allocated_ips_short_label": "已分配 IP",
     "settings_remote_access_label": "远程访问 LAN",
     "batch_select_all_label": "全选",
     "applications": {
@@ -87,6 +100,8 @@
       "shared_profile_tips": "已启用应用策略的隧道不能与其他已启用的隧道共用 VPN 配置。"
     },
     "policy": {
+      "clients_label": "客户端",
+      "exclude_clients_label": "排除客户端",
       "networks_label": "网络",
       "devices_label": "设备",
       "exclude_devices_label": "排除设备",
@@ -361,6 +376,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "请求失败。请检查您的网络连接。",
     "tunnel": {
+      "killswitch_enabled_help_tips": "启用时：如果此隧道意外断开，将阻止分配给该隧道的流量。",
+      "killswitch_disabled_help_tips": "禁用时：流量遵循「{policy}」策略。",
+      "route_services_via_vpn_tips": "启用后，{cloud}、DDNS 和 rtty 服务的流量将通过 VPN 隧道传输。请注意，这些服务通常需要使用路由器的真实 IP 地址才能正常工作。",
+      "block_remote_access_label": "阻止远程访问",
+      "block_remote_access_enabled_tips": "启用时：阻止通过 VPN 远程访问路由器及所有本地网络。",
+      "block_remote_access_disabled_tips": "禁用时：VPN 客户端只能访问主网络，访客网络和 IoT 网络仍保持隔离（VPN 服务器须通告 LAN 路由）。",
+      "masq_help_tips": "将 LAN 客户端的源 IP 地址改写为路由器的 VPN 隧道 IP 地址。仅在远端对等端已知您的 LAN 子网的站点到站点配置中禁用此选项。",
+      "mtu_help_tips": "此隧道设置的 MTU 将覆盖配置文件中的 MTU 值。",
+      "route_services_via_vpn_label": "通过 VPN 路由 {brand} 服务",
       "settings_title": "设置",
       "all_clients_label": "所有客户端",
       "device_label": "指定设备",

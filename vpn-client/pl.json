@@ -61,6 +61,19 @@
     "device_bind_failed_msg": "Nie można powiązać tego rutera z Twoim kontem. Sprawdź połączenie sieciowe i spróbuj ponownie."
   },
   "vpn-client": {
+    "profile_used_label": "W użyciu",
+    "import_profiles_guide_tips": "Aby pobrać i zaimportować profile, skorzystaj z {guide} lub z instrukcji dostawcy VPN.",
+    "import_profiles_guide_label": "tego poradnika",
+    "edit_credentials_btn": "Edytuj dane logowania",
+    "provider_logout_in_use_tips": "Profil jest obecnie używany przez następujący tunel: | Profile są obecnie używane przez następujące tunele:",
+    "provider_logout_tunnel_label": "{tunnel_name}.",
+    "provider_logout_consequence_tips": "Kontynuowanie spowoduje wyłączenie tego tunelu oraz trwałe usunięcie profili, danych logowania i kluczy z routera. | Kontynuowanie spowoduje wyłączenie tych tuneli oraz trwałe usunięcie profili, danych logowania i kluczy z routera.",
+    "profile_selected_by_tunnel_tips": "Ten profil jest obecnie używany przez tunel {tunnel_name}.",
+    "profile_update_tunnel_impact_tips": "Ten profil jest obecnie używany przez tunel {tunnel_name}. Jeśli po aktualizacji profil nie będzie dostępny, zostanie usunięty. Tunel zostanie wyłączony, jeśli nie pozostanie żaden profil, którego można użyć.",
+    "profile_openvpn_auth_tunnel_impact_tips": "Ten profil jest obecnie używany przez tunel {tunnel_name}. Zmiana danych uwierzytelniania może przerwać połączenie przez tunel. Profile OpenVPN zostaną zachowane.",
+    "profile_account_tunnel_impact_tips": "Ten profil jest obecnie używany przez tunel {tunnel_name}. Kontynuowanie spowoduje usunięcie profilu. Tunel zostanie wyłączony, jeśli nie pozostanie żaden profil, którego można użyć.",
+    "multi_profile_failover_help_tips": "Do tego tunelu można dodać kilka profili. Jeśli aktywne połączenie zostanie przerwane, tunel automatycznie przełączy się na następny profil według kolejności priorytetów.",
+    "allocated_ips_short_label": "Przydzielone adresy IP",
     "settings_remote_access_label": "Zdalny Dostęp do Sieci LAN",
     "batch_select_all_label": "Zaznacz wszystko",
     "applications": {
@@ -87,6 +100,8 @@
       "remove_unconfirmed_tips": "Usunięto tunel, ale nie można potwierdzić usunięcia jego reguł dla aplikacji."
     },
     "policy": {
+      "clients_label": "Klienci",
+      "exclude_clients_label": "Wyklucz klientów",
       "networks_label": "Określone Metody Połączenia",
       "devices_label": "Określone Urządzenia",
       "exclude_devices_label": "Wyklucz Określone Urządzenia",
@@ -307,6 +322,15 @@
     "amneziawg_label": "AmneziaWG 2.0",
     "two_factor_request_failed_tips": "Żądanie nie powiodło się. Sprawdź połączenie sieciowe.",
     "tunnel": {
+      "killswitch_enabled_help_tips": "Po włączeniu: ruch przypisany do tego tunelu zostanie zablokowany, jeśli połączenie zostanie nieoczekiwanie przerwane.",
+      "killswitch_disabled_help_tips": "Po wyłączeniu: ruch podlega regule „{policy}”.",
+      "route_services_via_vpn_tips": "Po włączeniu ruch usług {cloud}, DDNS i rtty przechodzi przez tunel VPN. Do prawidłowego działania te usługi zwykle wymagają rzeczywistego adresu IP routera.",
+      "block_remote_access_label": "Blokuj dostęp zdalny",
+      "block_remote_access_enabled_tips": "Po włączeniu: zdalny dostęp przez VPN do routera i wszystkich sieci lokalnych jest blokowany.",
+      "block_remote_access_disabled_tips": "Po wyłączeniu: klienci VPN mają dostęp tylko do sieci głównej. Sieci dla gości i urządzeń IoT pozostają odizolowane (serwer VPN musi rozgłaszać trasy LAN).",
+      "masq_help_tips": "Zastępuje źródłowe adresy IP klientów sieci LAN adresem IP tunelu VPN routera. Wyłącz tę opcję tylko w konfiguracjach typu site-to-site, w których zdalny węzeł zna podsieci LAN.",
+      "mtu_help_tips": "Wartość MTU ustawiona dla tego tunelu zastępuje wartość MTU z profilu.",
+      "route_services_via_vpn_label": "Kieruj ruch usług {brand} przez VPN",
       "settings_title": "Ustawienia",
       "all_clients_label": "Wszyscy Klienci",
       "device_label": "Określone Urządzenia",
