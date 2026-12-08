@@ -52,7 +52,7 @@
     "set_parameters_tips_1": "Il router genera automaticamente i parametri di offuscamento.",
     "set_parameters_tips_2": "È possibile modificarli manualmente se si ha familiarità con l'offuscamento AmneziaWG, oppure utilizzare quelli generati automaticamente.",
     "enable_obfuscation_tips": "Quando abilitato, il server VPN utilizza il protocollo di offuscamento AmneziaWG 3.1 per mascherare il traffico VPN.",
-    "enable_ipv6_tips": "Per usare un indirizzo IPv6, seleziona {todo} sul router.",
+    "ipv6_configuration_tips": "Se IPv6 non è abilitato, l'indirizzo IPv6 non avrà effetto. Se vuoi utilizzare un indirizzo IPv6, per favore {todo} sul tuo router.",
     "ipv6_help_label": "Aiuto per la configurazione IPv6",
     "set_key_manually_tips": "Il router genera automaticamente una coppia di chiavi. Se conosci WireGuard e vuoi aggiornare la coppia di chiavi, puoi inserirle manualmente.",
     "client_auth_tips": "Il router genererà automaticamente una chiave di certificato del server e del client; durante la sua creazione, scriverà nel file di configurazione.",

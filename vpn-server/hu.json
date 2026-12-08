@@ -52,7 +52,7 @@
     "set_parameters_tips_1": "Az útválasztó automatikusan generálja az obfuszkációs paramétereket.",
     "set_parameters_tips_2": "Manuálisan is szerkesztheti őket, ha ismeri az AmneziaWG obfuszkációt, vagy használhatja az automatikusan generáltakat.",
     "enable_obfuscation_tips": "Ha engedélyezve van, a VPN-kiszolgáló az AmneziaWG 3.1 obfuszkációs protokollt használja a VPN-forgalom álcázására.",
-    "enable_ipv6_tips": "IPv6-cím használatához az útválasztón válassza ezt: {todo}.",
+    "ipv6_configuration_tips": "Ha az IPv6 nincs engedélyezve, az IPv6 cím nem lesz érvényes. Ha IPv6 címet szeretne használni, kérjük, {todo} a routerén.",
     "ipv6_help_label": "Súgó az IPv6 beállításához",
     "set_key_manually_tips": "Az útválasztó automatikusan létrehoz egy kulcspárt. Ha ismeri a WireGuardot, és le szeretné cserélni a kulcspárt, kézzel is megadhatja a kulcsokat.",
     "client_auth_tips": "A router automatikusan generál kliens és szerver tanúsítványokat, valamint kulcsokat; ezek a konfigurációs fájlba kerülnek írásra, amikor az generálódik.",

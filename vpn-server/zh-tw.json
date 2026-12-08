@@ -52,7 +52,7 @@
     "set_parameters_tips_1": "路由器會自動生成混淆參數。",
     "set_parameters_tips_2": "若您熟悉 AmneziaWG 混淆協議，可手動編輯參數，或直接使用自動生成的設定。",
     "enable_obfuscation_tips": "啟用後，VPN 伺服器將使用 AmneziaWG 3.1 混淆協議來偽裝 VPN 流量。",
-    "enable_ipv6_tips": "如要使用 IPv6 位址，請在路由器上{todo}。",
+    "ipv6_configuration_tips": "如果未啟用 IPv6，則 IPv6 地址將不會生效。如果您想使用 IPv6 地址，請在您的路由器上{todo}。",
     "ipv6_help_label": "IPv6 設定說明",
     "set_key_manually_tips": "路由器會自動產生一組金鑰。如果您熟悉 WireGuard 並想更新金鑰組，也可以手動設定。",
     "client_auth_tips": "路由器會自動生成客戶端和服務器證書和密鑰； 這些將在生成時寫入配置文件。",

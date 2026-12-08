@@ -52,7 +52,7 @@
     "set_parameters_tips_1": "ルーターは自動的に難読化パラメータを生成します。",
     "set_parameters_tips_2": "AmneziaWGの難読化に精通している場合は手動で編集することもできますが、自動生成されたものを使用することもできます。",
     "enable_obfuscation_tips": "有効にすると、VPN サーバーは AmneziaWG 3.1 難読化プロトコルを使用して VPN トラフィックを偽装します。",
-    "enable_ipv6_tips": "IPv6アドレスを使用するには、ルーターで「{todo}」を選択してください。",
+    "ipv6_configuration_tips": "IPv6が有効になっていない場合、IPv6アドレスは有効になりません。IPv6アドレスを使用する場合は、ルーターで{todo}を行ってください。",
     "ipv6_help_label": "IPv6の設定方法",
     "set_key_manually_tips": "ルーターが鍵ペアを自動生成します。WireGuardに詳しく、鍵ペアを更新したい場合は、手動で鍵を設定できます。",
     "client_auth_tips": "ルーターは自動的にクライアントおよびサーバーの証明書と鍵を生成し、クライアント設定ファイルに書き込みます。",

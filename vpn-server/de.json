@@ -52,7 +52,7 @@
     "set_parameters_tips_1": "Der Router generiert automatisch Verschleierungsparameter.",
     "set_parameters_tips_2": "Sie können diese manuell bearbeiten, wenn Sie mit der AmneziaWG-Verschleierung vertraut sind, oder die automatisch generierten verwenden.",
     "enable_obfuscation_tips": "Wenn aktiviert, verwendet der VPN-Server das Verschleierungsprotokoll AmneziaWG 3.1, um VPN-Datenverkehr zu verschleiern.",
-    "enable_ipv6_tips": "Um eine IPv6-Adresse zu verwenden, wählen Sie auf Ihrem Router {todo}.",
+    "ipv6_configuration_tips": "Wenn IPv6 nicht aktiviert ist, wird die IPv6-Adresse nicht wirksam. Wenn Sie eine IPv6-Adresse verwenden möchten, aktivieren Sie bitte {todo} auf Ihrem Router.",
     "ipv6_help_label": "Hilfe zur IPv6-Konfiguration",
     "set_key_manually_tips": "Der Router erzeugt automatisch ein Schlüsselpaar. Wenn Sie mit WireGuard vertraut sind und das Schlüsselpaar ändern möchten, können Sie die Schlüssel manuell eingeben.",
     "client_auth_tips": "Der Router generiert automatisch einen Server- und Client-Zertifikats-Schlüssel. Diese werden in die Client Konfigurations-Datei geschrieben, wenn sie erzeugt wird.",
