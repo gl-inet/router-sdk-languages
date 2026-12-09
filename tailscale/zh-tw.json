@@ -37,14 +37,14 @@
         "mullvad_exit_node_tips": "使用 Mullvad 作為 Exit Node 上網，如需讓 LAN 側設備通過 Tailscale 上網，請啟用 {ipMasquerade}。",
         "enabled_custom_exit_node_tips": "使用自定義出口節點作為 Exit Node 上網，如需讓 LAN 側設備通過 Tailscale 上網，請啟用 {advertiseLanSubnet} 或 {ipMasquerade}。",
         "exit_node_missing_routes_tips": "已選取自訂出口節點。若要允許所選本機網路中的裝置透過 Tailscale 訪問網際網路，請在 {advertiseLanSubnet} 下選取對應的網路，或啟用 {ipMasquerade}。",
-        "selected_lan_subnets_tips": "所選 LAN 子網路路由將會通告至 Tailscale tailnet。路由必須在 Tailscale 管理控制台中獲得核准後才會生效。",
-        "selected_network_masq_tips": "將來自所選本機網路的 Tailscale 流量來源 IP 改寫為路由器的 Tailscale 介面 IP。",
+        "selected_lan_subnets_tips": "所選的 LAN 網段路由將發佈至 Tailscale tailnet 中，但需前往 Tailscale 管理控制台核准後才能生效。",
+        "selected_network_masq_tips": "將所選本地網路傳送至 Tailscale 的流量來源 IP 改寫為路由器的 Tailscale 介面 IP。",
         "disable_tips": "停用 Tailscale 將中斷此裝置與您 Tailscale 網路的連線。",
         "confirm_disable_btn": "確認停用",
         "exit_node_no_access_tips": "已選取自訂出口節點。若要允許本機裝置透過 Tailscale 訪問網際網路，請在 {allowAccess} 下選取至少一個本機網路。",
         "network_access_title": "網路訪問",
         "nat_title": "NAT",
         "allow_access_label": "允許訪問 Tailscale",
-        "allow_access_tips": "將允許所選本機網路訪問 Tailscale。"
+        "allow_access_tips": "所選的本地網路將獲得存取 Tailscale 的權限。"
     }
 }
