@@ -37,14 +37,14 @@
         "mullvad_exit_node_tips": "使用 Mullvad 作为 Exit Node 上网，如需让 LAN 侧设备通过 Tailscale 上网，请启用 {ipMasquerade}。",
         "enabled_custom_exit_node_tips": "使用自定义出口节点作为 Exit Node 上网，如需让 LAN 侧设备通过 Tailscale 上网，请启用 {advertiseLanSubnet} 或 {ipMasquerade}。",
         "exit_node_missing_routes_tips": "已选择自定义出口节点。要允许所选本地网络中的设备通过 Tailscale 访问互联网，请在 {advertiseLanSubnet} 下选择相应网络，或启用 {ipMasquerade}。",
-        "allow_access_tips": "将允许所选本地网络访问 Tailscale。",
+        "allow_access_tips": "所选的本地网络将获得访问 Tailscale 的权限。",
         "confirm_disable_btn": "确认禁用",
         "exit_node_no_access_tips": "已选择自定义出口节点。要允许本地设备通过 Tailscale 访问互联网，请在 {allowAccess} 下选择至少一个本地网络。",
         "network_access_title": "网络访问",
         "nat_title": "NAT",
         "allow_access_label": "允许访问 Tailscale",
-        "selected_lan_subnets_tips": "所选 LAN 子网路由将通告至 Tailscale 网络。路由仅在 Tailscale 管理控制台中获批后生效。",
-        "selected_network_masq_tips": "将来自所选本地网络的 Tailscale 流量的源 IP 地址改写为路由器的 Tailscale 接口 IP 地址。",
+        "selected_lan_subnets_tips": "所选的 LAN 网段路由将发布到 Tailscale tailnet 中，但需前往 Tailscale 管理控制台进行批准后才能生效。",
+        "selected_network_masq_tips": "将所选本地网络发往 Tailscale 的流量的源 IP 改写为路由器的 Tailscale 接口 IP。",
         "disable_tips": "禁用 Tailscale 将断开此设备与您的 Tailscale 网络的连接。"
     }
 }
