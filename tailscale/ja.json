@@ -35,6 +35,16 @@
         "enable_function": "{function}を有効化",
         "dns_serve_warning_tips": "出口ノードを使用した後、内部IPアドレスをDNSとして使用している場合、DNSサーバーにアクセスできない可能性があります({address}) 。",
         "mullvad_exit_node_tips": "Mullvadが出口ノードとして選択されています。LAN側のデバイスがTailscale経由でインターネットにアクセスできるようにするには、{ipMasquerade}を有効にしてください。",
-        "enabled_custom_exit_node_tips": "カスタム出口ノードが選択されています。LAN側のデバイスがTailscale経由でインターネットにアクセスできるようにするには、{advertiseLanSubnet}または{ipMasquerade}を有効にしてください。"
+        "enabled_custom_exit_node_tips": "カスタム出口ノードが選択されています。LAN側のデバイスがTailscale経由でインターネットにアクセスできるようにするには、{advertiseLanSubnet}または{ipMasquerade}を有効にしてください。",
+        "allow_access_label": "Tailscale へのアクセスを許可",
+        "allow_access_tips": "選択したローカルネットワークから Tailscale へのアクセスが許可されます。",
+        "selected_network_masq_tips": "選択したローカルネットワークからの Tailscale トラフィックの送信元 IP を、ルーターの Tailscale インターフェースの IP に書き換えます。",
+        "disable_tips": "Tailscale を無効にすると、このデバイスは Tailscale ネットワークから切断されます。",
+        "exit_node_no_access_tips": "カスタム出口ノードが選択されています。ローカルデバイスが Tailscale 経由でインターネットにアクセスできるようにするには、{allowAccess} で少なくとも 1 つのローカルネットワークを選択してください。",
+        "exit_node_missing_routes_tips": "カスタム出口ノードが選択されています。選択したローカルネットワーク上のデバイスが Tailscale 経由でインターネットにアクセスできるようにするには、{advertiseLanSubnet} で対応するネットワークを選択するか、{ipMasquerade} を有効にしてください。",
+        "network_access_title": "ネットワークアクセス",
+        "nat_title": "NAT",
+        "selected_lan_subnets_tips": "選択した LAN サブネットのルートが Tailscale の tailnet にアドバタイズされます。ルートは Tailscale 管理コンソールで承認された後にのみ有効になります。",
+        "confirm_disable_btn": "無効化を確定"
     }
 }

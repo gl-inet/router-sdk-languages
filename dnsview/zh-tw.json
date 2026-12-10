@@ -81,6 +81,8 @@
         "no_vpn_tunnel_available_tips": "沒有可用的 VPN 通道。請前往 {vpn} 設定。",
         "manual_overrides_vpn_tips": "由於已啟用「將手動 DNS 套用至 VPN 通道」，因此不會使用 VPN DNS。",
         "manual_local_dns_tips": "啟用後，路由器內建服務（例如 GoodCloud）將套用自訂手動 DNS 設定。",
-        "manual_dns_override_vpn_tips": "啟用後，通過 VPN 通道的封包將使用自訂手動 DNS，而不是 VPN 的 DNS 設定。"
+        "manual_dns_override_vpn_tips": "啟用後，通過 VPN 通道的封包將使用自訂手動 DNS，而不是 VPN 的 DNS 設定。",
+        "adguard_dns_including_vpn_tips": "所有 DNS 請求（包括 VPN 通道流量）均透過 AdGuard Home 解析。其他 DNS 服務將不會生效。",
+        "adguard_dns_excluding_vpn_tips": "除 VPN 通道流量外，所有 DNS 請求均透過 AdGuard Home 解析。其他 DNS 服務將不會生效。"
     }
 }

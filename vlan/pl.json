@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "VLAN ID musi być liczbą całkowitą.",
         "ip_conflicts_with_interface_ip": "Adres IP koliduje z adresem IP interfejsu bieżącej podsieci.",
         "associated_lan_ports": "Powiązane porty LAN",
-        "recommend": "Zalecane"
+        "recommend": "Zalecane",
+        "network_bound_delete_msg": "Ta sieć jest obecnie powiązana z {features}. Usuń powiązanie przed usunięciem sieci.",
+        "inactive_address_reservation_tip": "Ta rezerwacja adresu nie jest obecnie aktywna. Upewnij się, że DHCP jest włączone dla odpowiedniej sieci, a zarezerwowany adres IP znajduje się w tej samej podsieci.",
+        "allow_main_access_label": "Zezwalaj na dostęp z sieci głównej",
+        "allow_main_access_tip": "Zezwalaj sieci głównej na inicjowanie połączeń z tą siecią i wykrywanie usług przez mDNS. Ta sieć nie może inicjować połączeń z siecią główną."
     },
     "menu_vlan": "Podsieć",
     "menu_guestip": "Sieć Gościnna",

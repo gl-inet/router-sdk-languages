@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "VLAN ID 必须是一个整数。",
         "ip_conflicts_with_interface_ip": "IP 地址与当前子网的接口 IP 冲突。",
         "associated_lan_ports": "关联的 LAN 端口",
-        "recommend": "推荐"
+        "recommend": "推荐",
+        "network_bound_delete_msg": "此网络当前已绑定到 {features}，请先解除绑定再删除。",
+        "inactive_address_reservation_tip": "此地址预留暂未生效。请确认对应网络已开启 DHCP，且预留 IP 与该网络处于同一网段。",
+        "allow_main_access_label": "允许主网络访问",
+        "allow_main_access_tip": "允许主网络主动访问此网络，并通过 mDNS 发现服务。此网络不能主动连接主网络。"
     },
     "menu_vlan": "子网",
     "menu_guestip": "访客网络",

@@ -81,6 +81,8 @@
         "no_vpn_tunnel_available_tips": "利用可能な VPN トンネルがありません。{vpn} 設定に移動してください。",
         "manual_overrides_vpn_tips": "「手動 DNS を VPN トンネルに適用」が有効になっているため、VPN DNS は使用されません。",
         "manual_local_dns_tips": "有効にすると、ルーターの組み込みサービス（GoodCloud など）にカスタムの手動 DNS 設定が適用されます。",
-        "manual_dns_override_vpn_tips": "有効にすると、VPN の DNS 設定の代わりに、VPN トンネル経由のパケットにカスタム手動 DNS が使用されます。"
+        "manual_dns_override_vpn_tips": "有効にすると、VPN の DNS 設定の代わりに、VPN トンネル経由のパケットにカスタム手動 DNS が使用されます。",
+        "adguard_dns_including_vpn_tips": "VPNトンネルのトラフィックを含むすべてのDNSリクエストは、AdGuard Homeを通じて名前解決されます。他のDNSサービスは適用されません。",
+        "adguard_dns_excluding_vpn_tips": "VPNトンネルのトラフィックを除くすべてのDNSリクエストは、AdGuard Homeを通じて名前解決されます。他のDNSサービスは適用されません。"
     }
 }

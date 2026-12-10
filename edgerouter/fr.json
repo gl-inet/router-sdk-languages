@@ -1,7 +1,7 @@
 {
   "menu_edgerouter": "Passerelle au-vol",
   "edgerouter": {
-    "desc": "Quand votre passerelle au-vol est en fonctionnement, tout le traffic des équipements connectés au réseau sont traité par celui-ci. Pour plus de détails, consulter la page $$$$ Drop-in Gateway Topology $$$$. Vous pouvez utilisez cette fonctionnalité pour étendres les fonctionnalité du routeur principal.",
+    "desc": "Lorsque le mode passerelle au-vol est activé, tout le trafic des appareils connectés au réseau est d’abord traité par ce routeur. Vous pouvez utiliser ce mode pour étendre les fonctionnalités de votre routeur principal.",
     "enable_label": "Activer la passerelle au-vol",
     "dhcp_closed_tips": "Le service DHCP du routeur principal est désactivé, la passerelle au-vol est en fonctionnement.",
     "dhcp_on_tips": "Le service DHCP est toujours activé sur le routeur principal. La passerelle au-vol peut ne pas fonctionner correctement. Veuillez vous rendre sur $$$$le panneau d'administration du routeur principal$$$$ pour désactiver le service DHCP ou régler sa passerelle sur {ip}.",

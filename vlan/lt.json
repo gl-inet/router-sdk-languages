@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "VLAN ID turi būti sveikasis skaičius.",
         "ip_conflicts_with_interface_ip": "IP adresas konfliktuoja su dabartinio potinklio sąsajos IP adresu.",
         "associated_lan_ports": "Susieti vietinio tinklo („LAN“) prievadai",
-        "recommend": "Rekomenduojama"
+        "recommend": "Rekomenduojama",
+        "network_bound_delete_msg": "Šis tinklas šiuo metu susietas su {features}. Prieš ištrindami, atsiekite jį.",
+        "inactive_address_reservation_tip": "Šis adreso rezervavimas šiuo metu neaktyvus. Įsitikinkite, kad atitinkamame tinkle įjungtas DHCP ir rezervuotas IP adresas yra tame pačiame potinklyje.",
+        "allow_main_access_label": "Leisti prieigą iš pagrindinio tinklo",
+        "allow_main_access_tip": "Leisti pagrindiniam tinklui inicijuoti ryšius su šiuo tinklu ir aptikti paslaugas per mDNS. Šis tinklas negali inicijuoti ryšių su pagrindiniu tinklu."
     },
     "menu_vlan": "Potinklis",
     "menu_guestip": "Svečių tinklas",

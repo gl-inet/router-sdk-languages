@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "L'ID VLAN deve essere un numero intero.",
         "ip_conflicts_with_interface_ip": "L'indirizzo IP è in conflitto con l'indirizzo IP dell'interfaccia della sottorete corrente.",
         "associated_lan_ports": "Porte LAN associate",
-        "recommend": "Consigliato"
+        "recommend": "Consigliato",
+        "network_bound_delete_msg": "Questa rete è attualmente associata a {features}. Rimuova l'associazione prima di eliminarla.",
+        "inactive_address_reservation_tip": "Questa prenotazione di indirizzo non è attualmente attiva. Assicurarsi che il DHCP sia abilitato per la rete corrispondente e che l'indirizzo IP riservato si trovi nella stessa sottorete.",
+        "allow_main_access_label": "Consenti l'accesso dalla rete principale",
+        "allow_main_access_tip": "Consenti alla rete principale di avviare connessioni verso questa rete e rilevare servizi tramite mDNS. Questa rete non può avviare connessioni verso la rete principale."
     },
     "menu_vlan": "Sottorete",
     "menu_guestip": "Rete ospiti",

@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "El ID de VLAN debe ser un número entero.",
         "ip_conflicts_with_interface_ip": "La dirección IP entra en conflicto con la IP de la interfaz de la subred actual.",
         "associated_lan_ports": "Puertos LAN asociados",
-        "recommend": "Recomendado"
+        "recommend": "Recomendado",
+        "network_bound_delete_msg": "Esta red está actualmente vinculada a {features}. Desvincúlela antes de eliminarla.",
+        "inactive_address_reservation_tip": "Esta reserva de dirección no está activa actualmente. Asegúrese de que DHCP esté habilitado para la red correspondiente y de que la dirección IP reservada esté en la misma subred.",
+        "allow_main_access_label": "Permitir acceso desde la red principal",
+        "allow_main_access_tip": "Permite que la red principal inicie conexiones con esta red y descubra servicios mediante mDNS. Esta red no puede iniciar conexiones con la red principal."
     },
     "menu_vlan": "subred",
     "menu_guestip": "Red de Invitados",

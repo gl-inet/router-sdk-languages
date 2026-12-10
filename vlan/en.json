@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "VLAN ID must be an integer.",
         "ip_conflicts_with_interface_ip": "The IP address conflicts with the interface IP of the current subnet.",
         "associated_lan_ports": "Associated LAN Ports",
-        "recommend": "Recommended"
+        "recommend": "Recommended",
+        "network_bound_delete_msg": "This network is currently bound to {features}. Unbind it before deleting.",
+        "inactive_address_reservation_tip": "This address reservation is not currently active. Make sure DHCP is enabled for the corresponding network and the reserved IP address is in the same subnet.",
+        "allow_main_access_label": "Allow Main Network Access",
+        "allow_main_access_tip": "Allow the main network to initiate connections to this network and discover services through mDNS. This network cannot initiate connections to the main network."
     },
     "menu_vlan": "Subnet",
     "menu_guestip": "Guest Network",

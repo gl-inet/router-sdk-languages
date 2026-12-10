@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "VLAN ID moet een geheel getal zijn.",
         "ip_conflicts_with_interface_ip": "Het IP-adres conflicteert met het interface-IP-adres van het huidige subnet.",
         "associated_lan_ports": "Gekoppelde LAN-poorten",
-        "recommend": "Aanbevolen"
+        "recommend": "Aanbevolen",
+        "network_bound_delete_msg": "Dit netwerk is momenteel gekoppeld aan {features}. Ontkoppel het voordat u het verwijdert.",
+        "inactive_address_reservation_tip": "Deze adresreservering is momenteel niet actief. Zorg ervoor dat DHCP is ingeschakeld voor het bijbehorende netwerk en dat het gereserveerde IP-adres zich in hetzelfde subnet bevindt.",
+        "allow_main_access_label": "Toegang vanuit het hoofdnetwerk toestaan",
+        "allow_main_access_tip": "Sta het hoofdnetwerk toe verbindingen met dit netwerk te initiëren en services via mDNS te ontdekken. Dit netwerk kan geen verbindingen met het hoofdnetwerk initiëren."
     },
     "menu_vlan": "subnet",
     "menu_guestip": "Gast-netwerk",

@@ -110,7 +110,11 @@
         "err_vlan_id_must_be_integer": "VLAN ID bir tam sayı olmalıdır.",
         "ip_conflicts_with_interface_ip": "IP adresi, mevcut alt ağın arayüz IP'si ile çakışıyor.",
         "associated_lan_ports": "İlişkili LAN Bağlantı Noktaları",
-        "recommend": "Önerilen"
+        "recommend": "Önerilen",
+        "network_bound_delete_msg": "Bu ağ şu anda {features} ile bağlı. Silmeden önce bağlantısını kaldırın.",
+        "inactive_address_reservation_tip": "Bu adres rezervasyonu şu anda etkin değil. İlgili ağ için DHCP'nin etkin olduğundan ve ayrılan IP adresinin aynı alt ağda olduğundan emin olun.",
+        "allow_main_access_label": "Ana Ağ Erişimine İzin Ver",
+        "allow_main_access_tip": "Ana ağın bu ağa bağlantı başlatmasına ve mDNS üzerinden hizmetleri keşfetmesine izin verin. Bu ağ, ana ağa bağlantı başlatamaz."
     },
     "menu_vlan": "Alt ağ",
     "menu_guestip": "Misafir Ağı",

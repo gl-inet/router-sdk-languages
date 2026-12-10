@@ -81,6 +81,8 @@
         "no_vpn_tunnel_available_tips": "没有可用的 VPN 隧道。请前往 {vpn} 设置。",
         "manual_overrides_vpn_tips": "由于已启用“将手动 DNS 应用于 VPN 隧道”，因此不会使用 VPN DNS。",
         "manual_local_dns_tips": "启用后，路由器的内置服务（如 GoodCloud）将应用自定义手动 DNS 设置。",
-        "manual_dns_override_vpn_tips": "启用后，通过 VPN 隧道的数据包将使用自定义手动 DNS，而不是 VPN 的 DNS 设置。"
+        "manual_dns_override_vpn_tips": "启用后，通过 VPN 隧道的数据包将使用自定义手动 DNS，而不是 VPN 的 DNS 设置。",
+        "adguard_dns_including_vpn_tips": "所有 DNS 请求（包括 VPN 隧道流量）均通过 AdGuard Home 解析。其他 DNS 服务将不会生效。",
+        "adguard_dns_excluding_vpn_tips": "除 VPN 隧道流量外，所有 DNS 请求均通过 AdGuard Home 解析。其他 DNS 服务将不会生效。"
     }
 }
