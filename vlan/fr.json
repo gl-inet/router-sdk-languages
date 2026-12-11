@@ -114,7 +114,8 @@
         "network_bound_delete_msg": "Ce réseau est actuellement associé à {features}. Dissociez-le avant de le supprimer.",
         "inactive_address_reservation_tip": "Cette réservation d’adresse n’est pas active actuellement. Assurez-vous que DHCP est activé pour le réseau correspondant et que l’adresse IP réservée se trouve dans le même sous-réseau.",
         "allow_main_access_label": "Autoriser l’accès depuis le réseau principal",
-        "allow_main_access_tip": "Autoriser le réseau principal à initier des connexions vers ce réseau et à découvrir des services via mDNS. Ce réseau ne peut pas initier de connexions vers le réseau principal."
+        "allow_main_access_tip": "Autoriser le réseau principal à initier des connexions vers ce réseau et à découvrir des services via mDNS. Ce réseau ne peut pas initier de connexions vers le réseau principal.",
+        "network_isolation_tip": "Créez des réseaux VLAN supplémentaires pour isoler différents types d’appareils et de trafic."
     },
     "menu_vlan": "Sous-réseau",
     "menu_guestip": "Réseau invité",
