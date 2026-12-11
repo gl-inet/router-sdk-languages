@@ -114,7 +114,8 @@
         "network_bound_delete_msg": "Esta red está actualmente vinculada a {features}. Desvincúlela antes de eliminarla.",
         "inactive_address_reservation_tip": "Esta reserva de dirección no está activa actualmente. Asegúrese de que DHCP esté habilitado para la red correspondiente y de que la dirección IP reservada esté en la misma subred.",
         "allow_main_access_label": "Permitir acceso desde la red principal",
-        "allow_main_access_tip": "Permite que la red principal inicie conexiones con esta red y descubra servicios mediante mDNS. Esta red no puede iniciar conexiones con la red principal."
+        "allow_main_access_tip": "Permite que la red principal inicie conexiones con esta red y descubra servicios mediante mDNS. Esta red no puede iniciar conexiones con la red principal.",
+        "network_isolation_tip": "Cree redes VLAN adicionales para aislar distintos tipos de dispositivos y tráfico."
     },
     "menu_vlan": "subred",
     "menu_guestip": "Red de Invitados",
