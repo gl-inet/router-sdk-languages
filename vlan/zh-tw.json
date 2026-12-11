@@ -114,7 +114,8 @@
         "network_bound_delete_msg": "此網路目前已綁定至 {features}，請先解除綁定再刪除。",
         "inactive_address_reservation_tip": "此位址預留暫未生效。請確認對應網路已啟用 DHCP，且預留 IP 與該網路位於同一網段。",
         "allow_main_access_label": "允許主網路訪問",
-        "allow_main_access_tip": "允許主網路主動存取此網路，並透過 mDNS 探索服務。此網路無法主動連線至主網路。"
+        "allow_main_access_tip": "允許主網路主動存取此網路，並透過 mDNS 探索服務。此網路無法主動連線至主網路。",
+        "network_isolation_tip": "建立額外的 VLAN 網路，以隔離不同類型的裝置和流量。"
     },
     "menu_vlan": "子網",
     "menu_guestip": "訪客網路",
