@@ -114,7 +114,8 @@
         "network_bound_delete_msg": "Bu ağ şu anda {features} ile bağlı. Silmeden önce bağlantısını kaldırın.",
         "inactive_address_reservation_tip": "Bu adres rezervasyonu şu anda etkin değil. İlgili ağ için DHCP'nin etkin olduğundan ve ayrılan IP adresinin aynı alt ağda olduğundan emin olun.",
         "allow_main_access_label": "Ana Ağ Erişimine İzin Ver",
-        "allow_main_access_tip": "Ana ağın bu ağa bağlantı başlatmasına ve mDNS üzerinden hizmetleri keşfetmesine izin verin. Bu ağ, ana ağa bağlantı başlatamaz."
+        "allow_main_access_tip": "Ana ağın bu ağa bağlantı başlatmasına ve mDNS üzerinden hizmetleri keşfetmesine izin verin. Bu ağ, ana ağa bağlantı başlatamaz.",
+        "network_isolation_tip": "Farklı cihaz türlerini ve trafiği yalıtmak için ek VLAN ağları oluşturun."
     },
     "menu_vlan": "Alt ağ",
     "menu_guestip": "Misafir Ağı",
