@@ -70,6 +70,7 @@
     "provider_logout_consequence_tips": "Devam ederseniz bu tünel devre dışı bırakılır ve profiller, kimlik bilgileri ve anahtarlar yönlendiriciden kalıcı olarak silinir. | Devam ederseniz bu tüneller devre dışı bırakılır ve profiller, kimlik bilgileri ve anahtarlar yönlendiriciden kalıcı olarak silinir.",
     "profile_selected_by_tunnel_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor.",
     "profile_update_tunnel_impact_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor. Güncellemeden sonra profil bulunamazsa kaldırılır; kullanılabilir profil kalmazsa tünel devre dışı bırakılır.",
+    "profile_update_consequence_tips": "Güncellemeden sonra bu profil bulunamazsa kaldırılır ve etkilenen tünel devre dışı bırakılır. | Güncellemeden sonra bu profiller bulunamazsa kaldırılır ve etkilenen tüneller devre dışı bırakılır.",
     "profile_openvpn_auth_tunnel_impact_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor. Kimlik doğrulama bilgilerini değiştirmek tünel bağlantısını kesintiye uğratabilir. OpenVPN profilleri korunur.",
     "profile_account_tunnel_impact_tips": "Bu profil şu anda {tunnel_name} tüneli tarafından kullanılıyor. Devam ederseniz profil kaldırılır; kullanılabilir profil kalmazsa tünel devre dışı bırakılır.",
     "multi_profile_failover_help_tips": "Bu tünele birden fazla profil ekleyebilirsiniz. Etkin bağlantı kesilirse tünel öncelik sırasına göre otomatik olarak bir sonraki profile geçer.",

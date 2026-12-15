@@ -70,6 +70,7 @@
     "provider_logout_consequence_tips": "Ha folytatja, ez az alagút le lesz tiltva, a profilok, a hitelesítő adatok és a kulcsok pedig végleg törlődnek az útválasztóról. | Ha folytatja, ezek az alagutak le lesznek tiltva, a profilok, a hitelesítő adatok és a kulcsok pedig végleg törlődnek az útválasztóról.",
     "profile_selected_by_tunnel_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja.",
     "profile_update_tunnel_impact_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja. Ha a profil a frissítés után már nem található, a rendszer eltávolítja, az alagutat pedig csak akkor tiltja le, ha nem marad használható profil.",
+    "profile_update_consequence_tips": "Ha ez a profil a frissítés után már nem található, a rendszer eltávolítja, és letiltja az érintett alagutat. | Ha ezek a profilok a frissítés után már nem találhatók, a rendszer eltávolítja őket, és letiltja az érintett alagutakat.",
     "profile_openvpn_auth_tunnel_impact_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja. A hitelesítési adatok módosítása megszakíthatja az alagút kapcsolatát. Az OpenVPN-profilok megmaradnak.",
     "profile_account_tunnel_impact_tips": "Ezt a profilt jelenleg a(z) {tunnel_name} alagút használja. Ha folytatja, a rendszer eltávolítja a profilt, és csak akkor tiltja le az alagutat, ha nem marad használható profil.",
     "multi_profile_failover_help_tips": "Ehhez az alagúthoz több profilt is hozzáadhat. Ha az aktív kapcsolat megszakad, az alagút automatikusan a prioritási sorrendben következő profilra vált.",

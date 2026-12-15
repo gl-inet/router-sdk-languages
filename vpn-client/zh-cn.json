@@ -70,6 +70,7 @@
     "provider_logout_consequence_tips": "继续将禁用此隧道，并从路由器永久删除配置文件、凭据和密钥。 | 继续将禁用这些隧道，并从路由器永久删除配置文件、凭据和密钥。",
     "profile_selected_by_tunnel_tips": "此配置正在被隧道 {tunnel_name} 使用。",
     "profile_update_tunnel_impact_tips": "此配置正在被隧道 {tunnel_name} 使用。如果更新后找不到此配置，将移除它；若没有其他可用配置，隧道将被禁用。",
+    "profile_update_consequence_tips": "如果更新后找不到此配置，将移除此配置并禁用受影响的隧道。 | 如果更新后找不到这些配置，将移除这些配置并禁用受影响的隧道。",
     "profile_openvpn_auth_tunnel_impact_tips": "此配置正在被隧道 {tunnel_name} 使用。修改验证信息可能中断隧道，但会保留 OpenVPN 配置。",
     "profile_account_tunnel_impact_tips": "此配置正在被隧道 {tunnel_name} 使用。继续将移除此配置；若没有其他可用配置，隧道将被禁用。",
     "multi_profile_failover_help_tips": "可为此隧道添加多个配置。当前连接断开时，隧道会按优先级自动切换到下一个配置。",

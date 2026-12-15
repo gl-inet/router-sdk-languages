@@ -70,6 +70,7 @@
     "provider_logout_consequence_tips": "Si continúa, se desactivará este túnel y se eliminarán de forma permanente los perfiles, las credenciales y las claves del router. | Si continúa, se desactivarán estos túneles y se eliminarán de forma permanente los perfiles, las credenciales y las claves del router.",
     "profile_selected_by_tunnel_tips": "El túnel {tunnel_name} está usando este perfil.",
     "profile_update_tunnel_impact_tips": "El túnel {tunnel_name} está usando este perfil. Si el perfil deja de estar disponible tras la actualización, se eliminará. Si no queda ningún perfil utilizable, se desactivará el túnel.",
+    "profile_update_consequence_tips": "Si este perfil deja de estar disponible tras la actualización, se eliminará y se desactivará el túnel afectado. | Si estos perfiles dejan de estar disponibles tras la actualización, se eliminarán y se desactivarán los túneles afectados.",
     "profile_openvpn_auth_tunnel_impact_tips": "El túnel {tunnel_name} está usando este perfil. Cambiar los datos de autenticación puede interrumpir el túnel. Se conservarán los perfiles de OpenVPN.",
     "profile_account_tunnel_impact_tips": "El túnel {tunnel_name} está usando este perfil. Si continúa, se eliminará el perfil. Si no queda ningún perfil utilizable, se desactivará el túnel.",
     "multi_profile_failover_help_tips": "Permite añadir varios perfiles a este túnel. Si se interrumpe la conexión activa, el túnel cambia automáticamente al siguiente perfil por orden de prioridad.",

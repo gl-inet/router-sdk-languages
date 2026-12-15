@@ -29,6 +29,7 @@
     "provider_logout_consequence_tips": "Continuing will disable this tunnel and permanently delete the profiles, credentials and keys from the router. | Continuing will disable these tunnels and permanently delete the profiles, credentials and keys from the router.",
     "profile_selected_by_tunnel_tips": "This profile is currently in use by tunnel {tunnel_name}.",
     "profile_update_tunnel_impact_tips": "This profile is currently in use by tunnel {tunnel_name}. If missing after the update, this profile will be removed and the tunnel disabled if no usable profile remains.",
+    "profile_update_consequence_tips": "If missing after the update, this profile will be removed and the affected tunnel disabled. | If missing after the update, these profiles will be removed and the affected tunnels disabled.",
     "profile_openvpn_auth_tunnel_impact_tips": "This profile is currently in use by tunnel {tunnel_name}. Changing the authentication information may interrupt the tunnel. The OpenVPN profiles will be kept.",
     "profile_account_tunnel_impact_tips": "This profile is currently in use by tunnel {tunnel_name}. Continuing will remove the profile and disable the tunnel if no usable profile remains.",
     "multi_profile_failover_help_tips": "Allows you to add multiple profiles to this tunnel. If the active connection drops, it automatically fails over to the next profile in priority order.",

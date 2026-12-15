@@ -70,6 +70,7 @@
     "provider_logout_consequence_tips": "Jei tęsite, šis tunelis bus išjungtas, o profiliai, prisijungimo duomenys ir raktai bus visam laikui pašalinti iš maršrutizatoriaus. | Jei tęsite, šie tuneliai bus išjungti, o profiliai, prisijungimo duomenys ir raktai bus visam laikui pašalinti iš maršrutizatoriaus.",
     "profile_selected_by_tunnel_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“.",
     "profile_update_tunnel_impact_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“. Jei po atnaujinimo šio profilio nepavyks rasti, jis bus pašalintas, o tunelis bus išjungtas tik tuo atveju, jei neliks nė vieno tinkamo naudoti profilio.",
+    "profile_update_consequence_tips": "Jei po atnaujinimo šio profilio nepavyks rasti, jis bus pašalintas, o susijęs tunelis bus išjungtas. | Jei po atnaujinimo šių profilių nepavyks rasti, jie bus pašalinti, o susiję tuneliai bus išjungti.",
     "profile_openvpn_auth_tunnel_impact_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“. Pakeitus autentifikavimo duomenis, tunelio ryšys gali nutrūkti. „OpenVPN“ profiliai bus išsaugoti.",
     "profile_account_tunnel_impact_tips": "Šį profilį šiuo metu naudoja tunelis „{tunnel_name}“. Jei tęsite, profilis bus pašalintas, o tunelis bus išjungtas tik tuo atveju, jei neliks nė vieno tinkamo naudoti profilio.",
     "multi_profile_failover_help_tips": "Prie šio tunelio galite pridėti kelis profilius. Nutrūkus aktyviam ryšiui, tunelis automatiškai persijungs į kitą profilį pagal prioritetų tvarką.",

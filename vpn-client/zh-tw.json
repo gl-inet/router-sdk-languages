@@ -70,6 +70,7 @@
     "provider_logout_consequence_tips": "繼續將停用此通道，並從路由器永久刪除設定檔、憑證及金鑰。 | 繼續將停用這些通道，並從路由器永久刪除設定檔、憑證及金鑰。",
     "profile_selected_by_tunnel_tips": "此設定檔正在被通道 {tunnel_name} 使用。",
     "profile_update_tunnel_impact_tips": "此設定檔正在被通道 {tunnel_name} 使用。如果更新後找不到此設定檔，將移除它；若沒有其他可用設定檔，通道將被停用。",
+    "profile_update_consequence_tips": "如果更新後找不到此設定檔，將移除此設定檔並停用受影響的通道。 | 如果更新後找不到這些設定檔，將移除這些設定檔並停用受影響的通道。",
     "profile_openvpn_auth_tunnel_impact_tips": "此設定檔正在被通道 {tunnel_name} 使用。修改驗證資訊可能中斷通道，但會保留 OpenVPN 設定檔。",
     "profile_account_tunnel_impact_tips": "此設定檔正在被通道 {tunnel_name} 使用。繼續將移除此設定檔；若沒有其他可用設定檔，通道將被停用。",
     "multi_profile_failover_help_tips": "可為此通道新增多個設定檔。目前的連線中斷時，通道會依優先順序自動切換至下一個設定檔。",
