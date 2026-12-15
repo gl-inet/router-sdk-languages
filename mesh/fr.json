@@ -140,7 +140,10 @@
         "wireless_no_node_tips": "Aucun nœud Mesh connecté. Le routeur principal ne prenant pas en charge le Wi-Fi, aucun réseau Wi-Fi ne sera détecté. Vous pouvez préconfigurer les paramètres Wi-Fi, qui prendront effet dès qu’un nœud Mesh sera ajouté.",
         "disable_wps_title": "Désactiver WPS",
         "initial_wifi_title": "Paramètres Wi-Fi",
-        "initial_wifi_tips": "Définissez le nom Wi-Fi (SSID) et le mot de passe de votre réseau maillé."
+        "initial_wifi_tips": "Définissez le nom Wi-Fi (SSID) et le mot de passe de votre réseau maillé.",
+        "disable_wps_tips": "La désactivation du WPS renforce la sécurité du réseau.",
+        "disable_wps_button_tips": "Le bouton Mesh physique de l’appareil sera désactivé.",
+        "disable_wps_connections_tips": "Les connexions Mesh existantes et l’analyse des réseaux Wi-Fi ne seront pas affectées."
     },
     "menu_mesh": "Mesh"
 }
