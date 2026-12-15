@@ -140,7 +140,10 @@
         "wireless_no_node_tips": "メッシュノードが接続されていません。メインルーターはWi-Fiに対応していないため、Wi-Fiネットワークは検出されません。Wi-Fi設定は事前に構成でき、メッシュノードが追加されると有効になります。",
         "disable_wps_title": "WPSを無効にする",
         "initial_wifi_title": "Wi-Fi設定",
-        "initial_wifi_tips": "メッシュネットワークのWi-Fi名（SSID）とパスワードを設定します。"
+        "initial_wifi_tips": "メッシュネットワークのWi-Fi名（SSID）とパスワードを設定します。",
+        "disable_wps_tips": "WPSを無効にすると、ネットワークのセキュリティが向上します。",
+        "disable_wps_connections_tips": "既存のMesh接続とWi-Fiスキャンには影響しません。",
+        "disable_wps_button_tips": "デバイスの物理的なMeshボタンが無効になります。"
     },
     "menu_mesh": "Mesh"
 }
