@@ -140,7 +140,10 @@
         "wireless_no_node_tips": "未連接任何 Mesh 節點。由於主路由器不支援 Wi-Fi，因此找不到任何 Wi-Fi 網路。您可以預先設定 Wi-Fi，設定將在新增 Mesh 節點後生效。",
         "disable_wps_title": "停用 WPS",
         "initial_wifi_title": "Wi-Fi 設定",
-        "initial_wifi_tips": "設定 Mesh 網路的 Wi-Fi 名稱（SSID）和密碼。"
+        "initial_wifi_tips": "設定 Mesh 網路的 Wi-Fi 名稱（SSID）和密碼。",
+        "disable_wps_tips": "停用 WPS 可提升網路安全性。",
+        "disable_wps_button_tips": "裝置上的實體 Mesh 按鈕將停用。",
+        "disable_wps_connections_tips": "現有的 Mesh 連線和 Wi-Fi 掃描不受影響。"
     },
     "menu_mesh": "Mesh"
 }
