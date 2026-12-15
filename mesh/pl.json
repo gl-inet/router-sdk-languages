@@ -140,7 +140,10 @@
         "wireless_no_node_tips": "Nie podłączono żadnego węzła Mesh. Ponieważ główny ruter nie obsługuje Wi-Fi, żadna sieć Wi-Fi nie zostanie znaleziona. Można wstępnie skonfigurować ustawienia Wi-Fi, które zaczną obowiązywać po dodaniu węzła Mesh.",
         "disable_wps_title": "Wyłącz WPS",
         "initial_wifi_title": "Ustawienia Wi-Fi",
-        "initial_wifi_tips": "Ustaw nazwę sieci Wi-Fi (SSID) i hasło dla swojej sieci Mesh."
+        "initial_wifi_tips": "Ustaw nazwę sieci Wi-Fi (SSID) i hasło dla swojej sieci Mesh.",
+        "disable_wps_tips": "Wyłączenie WPS zwiększa bezpieczeństwo sieci.",
+        "disable_wps_connections_tips": "Nie wpłynie to na istniejące połączenia Mesh ani skanowanie sieci Wi-Fi.",
+        "disable_wps_button_tips": "Fizyczny przycisk Mesh na urządzeniu zostanie wyłączony."
     },
     "menu_mesh": "Mesh"
 }
