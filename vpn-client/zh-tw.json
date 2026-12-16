@@ -376,6 +376,9 @@
     "two_factor_verifying_tips": "正在驗證，請稍候...",
     "two_factor_verification_failed_tips": "驗證失敗。請確認您輸入的代碼正確。",
     "amneziawg_label": "AmneziaWG 2.0",
+    "provider_limit_tips": "已達 {provider} 的金鑰或裝置數量上限。請在供應商帳號中移除一個未使用的金鑰或裝置，然後重試。",
+    "provider_unavailable_tips": "VPN 供應商的服務暫時無法使用。請稍後再試。",
+    "provider_reauth_failed_tips": "無法完成供應商的身分驗證。請重新登入。",
     "two_factor_request_failed_tips": "請求失敗。請檢查您的網路連線。",
     "tunnel": {
       "killswitch_enabled_help_tips": "啟用時：如果此通道意外中斷，將封鎖分配給該通道的流量。",

@@ -335,6 +335,9 @@
     "two_factor_verifying_tips": "Verifying, please wait a moment...",
     "two_factor_verification_failed_tips": "Verification failed. Make sure you enter the correct code.",
     "amneziawg_label": "AmneziaWG 2.0",
+    "provider_limit_tips": "The key or device limit for {provider} has been reached. Remove an unused key or device in your provider account and try again.",
+    "provider_unavailable_tips": "The VPN provider's service is temporarily unavailable. Please try again later.",
+    "provider_reauth_failed_tips": "Provider authentication could not be completed. Please sign in again.",
     "two_factor_request_failed_tips": "Request failed. Please check your network connection.",
     "tunnel": {
       "killswitch_enabled_help_tips": "When enabled: Blocks traffic assigned to this tunnel if it disconnects unexpectedly.",

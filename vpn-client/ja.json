@@ -324,6 +324,9 @@
     "two_factor_verifying_tips": "確認中です。しばらくお待ちください...",
     "two_factor_verification_failed_tips": "確認に失敗しました。正しいコードを入力していることを確認してください。",
     "amneziawg_label": "AmneziaWG 2.0",
+    "provider_limit_tips": "{provider} で登録できるキーまたはデバイスの数が上限に達しました。プロバイダーのアカウントから使用していないキーまたはデバイスを削除して、もう一度お試しください。",
+    "provider_unavailable_tips": "VPN プロバイダーのサービスは一時的に利用できません。しばらくしてからもう一度お試しください。",
+    "provider_reauth_failed_tips": "プロバイダーの認証を完了できませんでした。再度ログインしてください。",
     "two_factor_request_failed_tips": "リクエストに失敗しました。ネットワーク接続を確認してください。",
     "tunnel": {
       "killswitch_enabled_help_tips": "有効時：このトンネルが予期せず切断された場合、このトンネルに割り当てられたトラフィックをブロックします。",
