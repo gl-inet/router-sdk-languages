@@ -49,6 +49,7 @@
     "invalid_username_msg": "nazwa użytkownika może zawierać tylko litery i cyfry",
     "register_account_fail_msg": "rejestracja nowego konta nie powiodła się",
     "get_provider_token_fail_msg": "nie udało się uzyskać tokena dostawcy zewnętrznego",
+    "register_public_key_fail_msg": "rejestracja klucza publicznego nie powiodła się",
     "network_abnormal_msg": "Sieć może być niestabilna",
     "vpn_client_connect_fail_msg": "klient VPN nie mógł połączyć się z serwerem",
     "connect_server_fail_msg": "nie udało się uzyskać informacji z serwera dostawcy",
@@ -325,7 +326,6 @@
     "provider_limit_tips": "Osiągnięto limit kluczy lub urządzeń u dostawcy {provider}. Usuń nieużywany klucz lub nieużywane urządzenie ze swojego konta u dostawcy i spróbuj ponownie.",
     "provider_unavailable_tips": "Usługa dostawcy VPN jest tymczasowo niedostępna. Spróbuj ponownie później.",
     "provider_reauth_failed_tips": "Nie udało się ukończyć uwierzytelniania u dostawcy. Zaloguj się ponownie.",
-    "two_factor_request_failed_tips": "Żądanie nie powiodło się. Sprawdź połączenie sieciowe.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Po włączeniu: ruch przypisany do tego tunelu zostanie zablokowany, jeśli połączenie zostanie nieoczekiwanie przerwane.",
       "killswitch_disabled_help_tips": "Po wyłączeniu: ruch podlega regule „{policy}”.",

@@ -49,6 +49,7 @@
     "invalid_username_msg": "de gebruikersnaam mag alleen letters en cijfers bevatten",
     "register_account_fail_msg": "registratie van nieuw account mislukt",
     "get_provider_token_fail_msg": "het verkrijgen van de token van de derde partij provider is mislukt",
+    "register_public_key_fail_msg": "registratie van de publieke sleutel is mislukt",
     "network_abnormal_msg": "Het netwerk kan abnormaal zijn",
     "vpn_client_connect_fail_msg": "vpn-client kon geen verbinding maken met de server",
     "connect_server_fail_msg": "informatie ophalen van provider server mislukt",
@@ -325,7 +326,6 @@
     "provider_limit_tips": "Het maximale aantal sleutels of apparaten bij {provider} is bereikt. Verwijder een ongebruikte sleutel of een ongebruikt apparaat uit uw account bij de provider en probeer het opnieuw.",
     "provider_unavailable_tips": "De dienst van de VPN-provider is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
     "provider_reauth_failed_tips": "De authenticatie bij de provider kon niet worden voltooid. Meld u opnieuw aan.",
-    "two_factor_request_failed_tips": "Aanvraag mislukt. Controleer uw netwerkverbinding.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Indien ingeschakeld: verkeer dat aan deze tunnel is toegewezen, wordt geblokkeerd als de tunnel onverwacht wegvalt.",
       "killswitch_disabled_help_tips": "Indien uitgeschakeld: verkeer volgt het beleid ‘{policy}’.",

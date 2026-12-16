@@ -49,6 +49,7 @@
     "invalid_username_msg": "Der Benutzername darf nur Buchstaben und Zahlen enthalten",
     "register_account_fail_msg": "Registrierung eines neuen Kontos fehlgeschlagen.",
     "get_provider_token_fail_msg": "Token des Drittanbieters konnte nicht abgerufen werden.",
+    "register_public_key_fail_msg": "Registrierung des öffentlichen Schlüssels fehlgeschlagen.",
     "network_abnormal_msg": "Das Netzwerk könnte ungewöhnlich sein.",
     "vpn_client_connect_fail_msg": "VPN-Client konnte keine Verbindung zum Server herstellen.",
     "connect_server_fail_msg": "Informationen vom Anbieterserver konnten nicht abgerufen werden",
@@ -327,7 +328,6 @@
     "provider_limit_tips": "Das Limit für Schlüssel oder Geräte bei {provider} ist erreicht. Entfernen Sie einen nicht verwendeten Schlüssel oder ein nicht verwendetes Gerät aus Ihrem Konto beim Anbieter und versuchen Sie es erneut.",
     "provider_unavailable_tips": "Der Dienst des VPN-Anbieters ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später erneut.",
     "provider_reauth_failed_tips": "Die Authentifizierung beim Anbieter konnte nicht abgeschlossen werden. Bitte melden Sie sich erneut an.",
-    "two_factor_request_failed_tips": "Anfrage fehlgeschlagen. Bitte überprüfen Sie Ihre Netzwerkverbindung.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Wenn aktiviert: Blockiert den diesem Tunnel zugewiesenen Datenverkehr, wenn die Verbindung unerwartet getrennt wird.",
       "killswitch_disabled_help_tips": "Wenn deaktiviert: Der Datenverkehr folgt der Richtlinie „{policy}“.",

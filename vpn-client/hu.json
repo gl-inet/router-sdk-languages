@@ -49,6 +49,7 @@
     "invalid_username_msg": "A felhasználónév csak betűket és számokat tartalmazhat",
     "register_account_fail_msg": "új fiók regisztrációja sikertelen",
     "get_provider_token_fail_msg": "harmadik fél szolgáltatójának tokenjének lekérése sikertelen",
+    "register_public_key_fail_msg": "nyilvános kulcs regisztrációja sikertelen",
     "network_abnormal_msg": "A hálózat lehet, hogy nem működik rendesen.",
     "vpn_client_connect_fail_msg": "a VPN-kliens nem tudott csatlakozni a szerverhez",
     "connect_server_fail_msg": "az információk lekérése a szolgáltató szerveréről sikertelen",
@@ -325,7 +326,6 @@
     "provider_limit_tips": "Elérte a kulcsok vagy eszközök megengedett számát a(z) {provider} szolgáltatónál. Távolítson el egy nem használt kulcsot vagy eszközt a szolgáltatónál lévő fiókjából, majd próbálkozzon újra.",
     "provider_unavailable_tips": "A VPN-szolgáltató szolgáltatása átmenetileg nem érhető el. Próbálkozzon később újra.",
     "provider_reauth_failed_tips": "Nem sikerült befejezni a hitelesítést a szolgáltatónál. Jelentkezzen be újra.",
-    "two_factor_request_failed_tips": "A kérés sikertelen. Ellenőrizze a hálózati kapcsolatot.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Bekapcsolva: ha az alagút váratlanul megszakad, a rendszer blokkolja a hozzá rendelt forgalmat.",
       "killswitch_disabled_help_tips": "Kikapcsolva: a forgalom a(z) „{policy}” szabályt követi.",

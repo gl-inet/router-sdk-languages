@@ -49,6 +49,7 @@
     "invalid_username_msg": "el nombre de usuario solo puede tener letras y números",
     "register_account_fail_msg": "no se pudo registrar la nueva cuenta",
     "get_provider_token_fail_msg": "no se pudo obtener un Token del proovedor externo",
+    "register_public_key_fail_msg": "no se pudo registrar la Llave Pública",
     "network_abnormal_msg": "La Red puede estar experimentando problemas",
     "vpn_client_connect_fail_msg": "el cliente de VPN no se pudo conectar al servidor",
     "connect_server_fail_msg": "Error al obtener información del servidor del proveedor",
@@ -327,7 +328,6 @@
     "provider_limit_tips": "Se ha alcanzado el límite de claves o dispositivos de {provider}. Elimine de su cuenta con el proveedor una clave o un dispositivo que no utilice y vuelva a intentarlo.",
     "provider_unavailable_tips": "El servicio del proveedor de VPN no está disponible temporalmente. Vuelva a intentarlo más tarde.",
     "provider_reauth_failed_tips": "No se pudo completar la autenticación con el proveedor. Vuelva a iniciar sesión.",
-    "two_factor_request_failed_tips": "Error en la solicitud. Compruebe su conexión de red.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Si está activado: Bloquea el tráfico asignado a este túnel si se desconecta inesperadamente.",
       "killswitch_disabled_help_tips": "Si está desactivado: El tráfico sigue la política «{policy}».",

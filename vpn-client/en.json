@@ -338,7 +338,6 @@
     "provider_limit_tips": "The key or device limit for {provider} has been reached. Remove an unused key or device in your provider account and try again.",
     "provider_unavailable_tips": "The VPN provider's service is temporarily unavailable. Please try again later.",
     "provider_reauth_failed_tips": "Provider authentication could not be completed. Please sign in again.",
-    "two_factor_request_failed_tips": "Request failed. Please check your network connection.",
     "tunnel": {
       "killswitch_enabled_help_tips": "When enabled: Blocks traffic assigned to this tunnel if it disconnects unexpectedly.",
       "killswitch_disabled_help_tips": "When disabled: Traffic follows the {policy} policy.",
@@ -521,6 +520,7 @@
     "invalid_username_msg": "the username may only contain letters and numbers",
     "register_account_fail_msg": "register new account failed",
     "get_provider_token_fail_msg": "get third part provider token fail",
+    "register_public_key_fail_msg": "register public key fail",
     "network_abnormal_msg": "Network may be abnormal",
     "vpn_client_connect_fail_msg": "vpn client failed to connect to server",
     "connect_server_fail_msg": "get information from provider server failed",

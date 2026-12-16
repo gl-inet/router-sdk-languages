@@ -49,6 +49,7 @@
     "invalid_username_msg": "ユーザー名には文字と数字のみを含めることができます",
     "register_account_fail_msg": "新規アカウントの登録に失敗しました",
     "get_provider_token_fail_msg": "サードパーティプロバイダーのトークン取得に失敗しました",
+    "register_public_key_fail_msg": "公開鍵の登録に失敗しました",
     "network_abnormal_msg": "ネットワークに異常があるかもしれません",
     "vpn_client_connect_fail_msg": "VPNクライアントがサーバーに接続できませんでした",
     "connect_server_fail_msg": "プロバイダーサーバーから情報を取得できませんでした",
@@ -327,7 +328,6 @@
     "provider_limit_tips": "{provider} で登録できるキーまたはデバイスの数が上限に達しました。プロバイダーのアカウントから使用していないキーまたはデバイスを削除して、もう一度お試しください。",
     "provider_unavailable_tips": "VPN プロバイダーのサービスは一時的に利用できません。しばらくしてからもう一度お試しください。",
     "provider_reauth_failed_tips": "プロバイダーの認証を完了できませんでした。再度ログインしてください。",
-    "two_factor_request_failed_tips": "リクエストに失敗しました。ネットワーク接続を確認してください。",
     "tunnel": {
       "killswitch_enabled_help_tips": "有効時：このトンネルが予期せず切断された場合、このトンネルに割り当てられたトラフィックをブロックします。",
       "killswitch_disabled_help_tips": "無効時：トラフィックは「{policy}」ポリシーに従います。",

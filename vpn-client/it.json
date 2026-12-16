@@ -49,6 +49,7 @@
     "invalid_username_msg": "il nome utente può contenere solo lettere e numeri",
     "register_account_fail_msg": "registrazione del nuovo account fallita",
     "get_provider_token_fail_msg": "ottenimento del token del fornitore di terze parti fallito",
+    "register_public_key_fail_msg": "registrazione della chiave pubblica fallita",
     "network_abnormal_msg": "La rete potrebbe essere anormale",
     "vpn_client_connect_fail_msg": "il client VPN non è riuscito a connettersi al server",
     "connect_server_fail_msg": "ottenimento delle informazioni dal server del provider fallito",
@@ -327,7 +328,6 @@
     "provider_limit_tips": "È stato raggiunto il limite di chiavi o dispositivi per {provider}. Rimuovi una chiave o un dispositivo che non usi dal tuo account presso il fornitore e riprova.",
     "provider_unavailable_tips": "Il servizio del fornitore VPN è temporaneamente non disponibile. Riprova più tardi.",
     "provider_reauth_failed_tips": "Non è stato possibile completare l’autenticazione presso il fornitore. Accedi di nuovo.",
-    "two_factor_request_failed_tips": "Richiesta non riuscita. Controllare la connessione di rete.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Se attivo: blocca il traffico assegnato a questo tunnel se si disconnette inaspettatamente.",
       "killswitch_disabled_help_tips": "Se disattivato: il traffico segue il criterio «{policy}».",

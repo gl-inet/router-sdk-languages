@@ -49,6 +49,7 @@
     "invalid_username_msg": "Naudotojo/Vartotojo vardas (t.y. Slapyvardis) gali turėti tik raides ir skaičius",
     "register_account_fail_msg": "nepavyko registruoti naujos paskyros",
     "get_provider_token_fail_msg": "gauti trečiosios partijos teikėjo žetoną nepavyko",
+    "register_public_key_fail_msg": "nepavyko registruoti viešąjį raktą",
     "network_abnormal_msg": "Tinklo veikimas gali būti nenormalus",
     "vpn_client_connect_fail_msg": "„VPN“ klientui nepavyko prisijungti prie serverio",
     "connect_server_fail_msg": "nepavyko gauti informacijos iš teikėjo serverio",
@@ -325,7 +326,6 @@
     "provider_limit_tips": "Pasiektas „{provider}“ nustatytas raktų arba įrenginių skaičiaus limitas. Iš savo paskyros pas šį teikėją pašalinkite nenaudojamą raktą arba įrenginį ir bandykite dar kartą.",
     "provider_unavailable_tips": "VPN teikėjo paslauga laikinai nepasiekiama. Bandykite dar kartą vėliau.",
     "provider_reauth_failed_tips": "Nepavyko užbaigti autentifikavimo pas teikėją. Prisijunkite dar kartą.",
-    "two_factor_request_failed_tips": "Užklausa nepavyko. Patikrinkite tinklo ryšį.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Įjungus: jei tunelio ryšys netikėtai nutrūksta, šiam tuneliui priskirtas srautas blokuojamas.",
       "killswitch_disabled_help_tips": "Išjungus: srautas tvarkomas pagal politiką „{policy}“.",

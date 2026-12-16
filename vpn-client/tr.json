@@ -49,6 +49,7 @@
     "invalid_username_msg": "Kullanıcı adı yalnızca harf ve rakam içerebilir",
     "register_account_fail_msg": "Yeni hesap kaydı başarısız",
     "get_provider_token_fail_msg": "Üçüncü taraf sağlayıcı token alınamadı",
+    "register_public_key_fail_msg": "Açık anahtar kaydedilemedi",
     "network_abnormal_msg": "Ağ anormal olabilir",
     "vpn_client_connect_fail_msg": "vpn istemcisi sunucuya bağlanamadı",
     "connect_server_fail_msg": "Sağlayıcı sunucudan bilgi alınamadı",
@@ -325,7 +326,6 @@
     "provider_limit_tips": "{provider} için anahtar veya cihaz sınırına ulaşıldı. Sağlayıcı hesabınızdan kullanmadığınız bir anahtarı veya cihazı kaldırıp tekrar deneyin.",
     "provider_unavailable_tips": "VPN sağlayıcısının hizmeti geçici olarak kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
     "provider_reauth_failed_tips": "Sağlayıcıda kimlik doğrulama tamamlanamadı. Lütfen yeniden oturum açın.",
-    "two_factor_request_failed_tips": "İstek başarısız oldu. Lütfen ağ bağlantınızı kontrol edin.",
     "tunnel": {
       "killswitch_enabled_help_tips": "Etkinleştirildiğinde: Tünel bağlantısı beklenmedik şekilde kesilirse bu tünele atanan trafik engellenir.",
       "killswitch_disabled_help_tips": "Devre dışı bırakıldığında: Trafik “{policy}” politikasına göre işlenir.",
