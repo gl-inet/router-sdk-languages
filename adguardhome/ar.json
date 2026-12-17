@@ -1,21 +1,21 @@
 {
-  "adguardhome": {
-    "desc": "يحظر AdGuard Home الإعلانات والتتبّع على مستوى الشبكة. بعد إعداده، تشمل الحماية جميع الأجهزة في شبكتك المنزلية دون تثبيت برامج إضافية عليها. تعرض هذه الصفحة الإحصاءات عبر واجهة API التي يوفرها AdGuard Home. عند تمكينه، يفرض جهاز التوجيه استخدام خوادم DNS التي يوفرها AdGuard Home.",
-    "tips": "انتقل إلى $$$$صفحة الإعدادات$$$$ لضبط إعدادات AdGuard Home المتقدمة.",
-    "top_queried_domain": "النطاقات الأكثر طلبًا",
-    "top_blocked_domain": "النطاقات الأكثر حظرًا",
-    "dns_querie_title": "استعلامات DNS",
-    "blocked_filtering_title": "المحظور بواسطة عوامل التصفية",
-    "replaced_safebrowsing_title": "البرامج الضارة ومحاولات التصيّد المحظورة",
-    "replaced_parental_title": "مواقع البالغين المحظورة",
-    "for_last_one_day": "خلال آخر 24 ساعة",
-    "for_last_days": "خلال آخر $$$$ يومًا",
-    "not_disabled_dns_msg": "لم يُعطَّل أي خادم DNS آخر",
-    "domain_th": "النطاق",
-    "request_th": "عدد الطلبات",
-    "no_data": "لا توجد بيانات",
-    "process_req_label": "معالجة طلبات الأجهزة بواسطة AdGuard Home",
-    "process_req_tips": "عند تمكين هذا الخيار، يعالج AdGuard Home استعلامات DNS من الأجهزة المتصلة مباشرةً، فلا تسري سياسات VPN المستندة إلى النطاق ولا قواعد الرقابة الأبوية.",
-    "adguard_vpn_tunnels_label": "تطبيق AdGuard Home على أنفاق VPN"
-  }
+"adguardhome": {
+"desc": "AdGuard Home هو برنامج يعمل على مستوى الشبكة لحظر الإعلانات والتتبع. بعد إعداده، سيشمل جميع الأجهزة على شبكتك المنزلية دون الحاجة إلى أي برامج إضافية على أجهزة العملاء. تحصل هذه الصفحة على الإحصاءات عبر واجهة API التي يوفرها AdGuard Home. عند تمكين AdGuard Home، سيفرض جهاز التوجيه استخدام خوادم DNS التي يوفرها AdGuard Home.",
+"tips": "يرجى الانتقال إلى $$$$Settings Page$$$$ لإجراء الإعدادات المتقدمة لـ AdGuard Home.",
+"top_queried_domain": "النطاقات الأكثر استعلامًا",
+"top_blocked_domain": "النطاقات الأكثر حظرًا",
+"dns_querie_title": "استعلامات DNS",
+"blocked_filtering_title": "المحظور بواسطة عوامل التصفية",
+"replaced_safebrowsing_title": "البرمجيات الخبيثة/التصيد الاحتيالي المحظور",
+"replaced_parental_title": "مواقع البالغين المحظورة",
+"for_last_one_day": "خلال آخر 24 ساعة",
+"for_last_days": "خلال آخر $$$$ أيام",
+"not_disabled_dns_msg": "لم يتم تعطيل أي DNS آخر",
+"domain_th": "النطاق",
+"request_th": "عدد الطلبات",
+"no_data": "لا توجد بيانات",
+"process_req_label": "معالجة طلبات العملاء بواسطة AdGuard Home",
+"process_req_tips": "عند تمكين هذا الخيار، سيتولى AdGuard Home معالجة استعلامات DNS من أجهزة العملاء مباشرةً، مما سيُبطل سياسة VPN المستندة إلى النطاق وقواعد الرقابة الأبوية.",
+"adguard_vpn_tunnels_label": "تطبيق AdGuard Home على أنفاق VPN"
+}
 }
