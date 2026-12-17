@@ -1,0 +1,28 @@
+{
+  "menu_advanced": "الإعدادات المتقدمة",
+  "advanced": {
+    "note_two": "ينقلك الضغط على هذا الزر إلى صفحة LuCI الأصلية. لا تتولى GL.iNet صيانة LuCI.",
+    "note_one": "يمكنك تعديل الإعدادات المتقدمة باستخدام LuCI، وهي واجهة الويب الافتراضية لـ OpenWrt. ‏LuCI مشروع مفتوح ومستقل يتولى OpenWrt صيانته.",
+    "go_to_luci_btn": "الانتقال إلى LuCI",
+    "luci_security_tips": "لحماية LuCI، افتح منفذ LuCI يدويًا إذا احتجت إلى الوصول إليها عن بُعد.",
+    "luci_rtty_tips": "للوصول إلى LuCI عن بُعد عبر rtty، افتح LuCI على المنفذ {port} في المنصة السحابية."
+  },
+  "luci": {
+    "install_tips": "تعديل الإعدادات المتقدمة باستخدام LuCI",
+    "install_power_by_tips": "‏LuCI مشروع مفتوح ومستقل يتولى OpenWrt صيانته.",
+    "install_btn": "التثبيت الآن",
+    "insatlling_tips": "جارٍ التثبيت...",
+    "install_fail_tips": "تعذّر التثبيت",
+    "check_network_tips": "تحقّق من اتصال الشبكة.",
+    "re_install_btn": "إعادة التثبيت",
+    "out_of_memory_tips": "مساحة التخزين غير كافية للتثبيت.",
+    "uninsatlling_tips": "جارٍ إلغاء التثبيت...",
+    "uninstall_luci_btn": "إلغاء تثبيت LuCI",
+    "need_uninstall_tips": "إذا لم تعد بحاجة إليه، يمكنك {do}.",
+    "uninstall_btn": "إلغاء التثبيت",
+    "uninstall_done_tips": "اكتمل إلغاء التثبيت",
+    "uninstall_wraning_tips": "هل تريد إلغاء تثبيت LuCI؟",
+    "uninstall_wraning_remove_dep_tips": "سيؤدي هذا إلى إزالة LuCI وجميع الحزم التي تعتمد عليها.",
+    "uninstall_done_desc": "يمكنك إعادة التثبيت في أي وقت."
+  }
+}

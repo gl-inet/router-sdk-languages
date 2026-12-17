@@ -1,0 +1,39 @@
+{
+  "adminpw": {
+    "title": "كلمة مرور المسؤول",
+    "old_pwd": "كلمة المرور القديمة",
+    "new_pwd": "كلمة المرور الجديدة",
+    "confirm_pwd": "تأكيد كلمة المرور",
+    "warning": "يجب أن تختلف كلمة المرور الجديدة عن القديمة",
+    "confirm_pwd_tips": "أعد إدخال كلمة المرور الجديدة",
+    "old_pwd_tips": "أدخل كلمة المرور القديمة",
+    "new_pwd_tips": "أدخل كلمة المرور الجديدة",
+    "old_pwd_error": "كلمة المرور القديمة غير صحيحة!"
+  },
+  "security": {
+    "local_access_title": "التحكم في الوصول المحلي",
+    "redirect_https_label": "فرض HTTPS",
+    "session_timeout_label": "مهلة تسجيل الخروج التلقائي",
+    "apply_success_tips": "تطبيقه بشكل ناجح؛ في انتظار أن يعاد تشغيل خادم الشبكة.",
+    "remote_access_title": "التحكم في الوصول عن بُعد",
+    "enable_ping_label": "السماح بطلبات Ping من WAN",
+    "enable_https_label": "الوصول عن بُعد عبر HTTPS",
+    "enable_ssh_label": "الوصول عن بُعد عبر SSH",
+    "enable_ipaddr_label": "السماح بالوصول عن بُعد من عناوين IP محددة فقط",
+    "enable_ipaddr_tips": "أضف عدة عناوين محددة من طراز IP لإدارة جهاز التحكم من هذا الجهاز.",
+    "ipaddr_list_label": "قائمة عناوين IP",
+    "no_ipaddr_list_label": "لا IP العنوان",
+    "add_ipaddr_btn": "إضافة عنوان IP",
+    "port_disabled_tips": "يحظر المتصفح هذا المنفذ.",
+    "add_ipaddr_tips": "مثال على تنسيق عنوان IP: ‏192.168.8.1. يدعم الحقل أيضًا عناوين IPv6.",
+    "session_timeout_tips": "بين إغلاق أو اختزال صفحة المصفح وقطع الأشجار.",
+    "port_conflict_tips": "هذا المنفذ مستخدم بالفعل.",
+    "access_title": "مراقبة الدخول",
+    "access_enable_ssh_label": "تمكين SSH",
+    "ssh_need_strong_pwd_tips": "يجب تمكين «{label}» قبل تشغيل SSH.",
+    "disabled_ssh_tips": "يتعذّر الوصول عن بُعد عبر SSH لأن SSH مُعطَّل. مكّنه أولًا."
+  },
+  "menu_security": "الأمان",
+  "menu_management-control": "الوصول الإداري",
+  "menu_admin-password": "كلمة مرور المسؤول"
+}

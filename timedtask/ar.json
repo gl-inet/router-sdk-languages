@@ -1,0 +1,45 @@
+{
+    "menu_timedtask": "المهام المجدولة",
+    "timedtask": {
+        "desc": "إذا تم إغلاق الجهاز في الوقت المحدد، فإن المهمة لن تنفذ.",
+        "on_time_label": "شغل الوقت",
+        "off_time_label": "إيقاف الزمن",
+        "reboot_title": "الجدول الزمني",
+        "reboot_time_label": "وقت إعادة التشغيل",
+        "wifi_mode_label": "Wi-Fi النموذج المقرر",
+        "wifi_turn_onoff_label": "تشغيل/Off",
+        "wifi_power_switch_label": "Switch TX القوة",
+        "enable_wifi_label": "رئيسية Wi-Fi الجدول الزمني",
+        "enable_guest_wifi_label": "الضيوف الصالحين Wi-Fi الجدول الزمني",
+        "host_wifi_title": "الرئيسية Wi-Fi",
+        "guest_wifi_title": "شبكة Wi-Fi للضيوف",
+        "switch_label": "مجموعة إلى",
+        "switch_time_label": "تبديل",
+        "restore_label": "مجموعة إلى",
+        "restore_time_label": "استعادة",
+        "enable_scheduled_label": "منقولة",
+        "led_title": "LED الجدول الزمني للعرض",
+        "wifi_title": "$$$$ Wi-Fi الجدول الزمني المحدد",
+        "lcd_title": "جدول تشغيل شاشة LCD",
+        "enable_mlo_wifi_label": "الجدول البياني التمكيني MLO Wi-Fi"
+    },
+    "wifi": {
+        "switch_tx_power_label": "تبديل قدرة إرسال Wi-Fi على نطاق {band}",
+        "off_on_label": "{offTime} خارج، {onTime} تشغيل",
+        "schedule_settings_title": "الجدول الزمني",
+        "add_schedule_title": "مضافا إليه الجدول",
+        "set_schedule_title": "تعديل الجدول الزمني",
+        "off_common_title": "{label} إيقاف",
+        "on_time_label": "Wi-Fi في الوقت المناسب",
+        "off_time_info_tip": "Wi-Fi خارج: {start} - {end}",
+        "schedule_title": "Wi-Fi الجدول الزمني",
+        "off_time_label": "Wi-Fi الوقت",
+        "on_off_task_enabled_tips": "Wi-Fi الجدول الزمني {label} مُمكّن من ذلك. {page}.",
+        "main_and_guest_wifi_label": "الرئيسية والضيوف Wi-Fi",
+        "off_next_on_label": "{offTime} خارج، اليوم التالي {onTime} تشغيل"
+    },
+    "time": {
+        "next_day_label": "اليوم التالي",
+        "on_off_run_tips": "ولا تتغير حالة Wi-Fi إلا في بداية ونهاية الجدول الزمني."
+    }
+}
