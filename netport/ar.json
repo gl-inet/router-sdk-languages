@@ -1,19 +1,19 @@
 {
-  "menu_netport": "منفذ Ethernet",
-  "netport": {
-    "rate_label": "معدل بوابة الشبكة المتفاوض عليه",
-    "unplug_cable_tips": "أولاً، رجاءً أفرغوا كابل Ethernet الذي يُلصق في {silkprint}.",
-    "as_label": "بصفته {port}",
-    "wan_lan_change_tips": "يمكنك استخدام ميناء WAN كميناء LAN.",
-    "reset_port_tips": "يمكنك إعادة {silkprint} إلى {port} وضع من خلال إمساك زر إعادة تشغيل الجهاز 4 ثواني",
-    "set_as_wan_tips": "بمجرد أن تستخدم {silkprint} كميناء WAN",
-    "as_wan_tips": "{asWan}الجهاز الموصل للميناء لا يستطيع الوصول إلى لوحة الإعلانات بعد الآن Wi-Fi أو غيره LAN الموانئ.",
-    "reset_as_wan_tips": "Restore {silkprint} as WAN الميناء.",
-    "reset_as_lan_tips": "هل أنت متأكد من إعادة {silkprint} إلى ميناء LAN (قصير)؟",
-    "set_as_lan_tips": "هل أنت متأكد من أنك تريد تحويل {silkprint} إلى ميناء LAN؟",
-    "no_wan_tips": "{silkprint} تم استخدامه LAN (شبكة المناطق المحلية).You يمكن أن يعيدها إلى WAN (شبكة المنطقة الغربية) {view}",
-    "two_port_label": "{port1} و {port2}",
-    "usbwan_title": "Ethernet عبر USB",
-    "not_allowed_wan_lan_switching_tips": "WAN/LAN لا يُسمح بالتبديل بينما {dropInGateway} المميزة مُتاحة."
-  }
+    "menu_netport": "منفذ Ethernet",
+    "netport": {
+        "rate_label": "سرعة منفذ الشبكة المتفاوض عليها",
+        "unplug_cable_tips": "أولاً، افصل كابل إيثرنت المتصل بمنفذ {silkprint}.",
+        "as_label": "كمنفذ {port}",
+        "wan_lan_change_tips": "يمكنك استخدام منفذ WAN كمنفذ LAN.",
+        "reset_port_tips": "يمكنك إعادة {silkprint} إلى وضع {port} بالضغط مطولاً على زر إعادة الضبط في الجهاز لمدة 4 ثوانٍ.",
+        "set_as_wan_tips": "بمجرد استخدام {silkprint} كمنفذ WAN",
+        "as_wan_tips": "{asWan}، لن يتمكن الجهاز المتصل بالمنفذ من الوصول إلى لوحة الإدارة بعد الآن. سيتعين عليك توصيله بشبكة Wi-Fi أو بمنافذ LAN أخرى.",
+        "reset_as_wan_tips": "إعادة تعيين {silkprint} كمنفذ WAN.",
+        "reset_as_lan_tips": "هل أنت متأكد من إعادة {silkprint} إلى منفذ LAN (الافتراضي)؟",
+        "set_as_lan_tips": "هل أنت متأكد من رغبتك في تحويل {silkprint} إلى منفذ LAN؟",
+        "no_wan_tips": "يُستخدم {silkprint} كمنفذ LAN (شبكة محلية). يمكنك إعادته إلى WAN (شبكة واسعة النطاق) في {view}",
+        "two_port_label": "{port1} و{port2}",
+        "usbwan_title": "إيثرنت عبر USB",
+        "not_allowed_wan_lan_switching_tips": "لا يُسمح بالتبديل بين WAN/LAN أثناء تمكين ميزة {dropInGateway}."
+    }
 }
