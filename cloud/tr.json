@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "RTTY ile Uzaktan Erişim",
+        "ssh_remote_access_label": "SSH ile Uzaktan Erişim",
         "title": "GoodCloud",
         "bound_by": "Cihaz şu kullanıcı tarafından bağlandı",
         "tips": "GoodCloud ile, router gruplarını yönetebilir, durumlarını gerçek zamanlı olarak kontrol edebilir, routerları uzaktan ayarlayabilir, toplu router işlemleri yapabilir ve bağlı istemcileri izleyebilirsiniz.",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Bulut Hizmetleri şu anda devre dışı; bulut platformu üzerinden cihazları uzaktan yönetmek için etkinleştirin.",
         "bind_to_management_tips": "Bulut platformuna bağlanarak uzaktan cihaz yönetimi sağlar.",
         "go_to_cloud_btn": "GoodCloud'a Git",
+        "go_to_bind_btn": "Bağlamaya Geç",
         "bind_cloud_url_btn": "URL ile Goodcloud Hesabını Bağla",
         "access_cloud_services_manual_tips": "\"{btn}\" düğmesine dokunarak devam edin veya {copy}.",
         "continue_access_btn": "Erişime Devam Et",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet Hesabı",
     "account": {
+        "bind_link_btn": "URL ile bağlamak için buraya tıklayın",
+        "bind_illustration_login_label": "Giriş Yap",
         "page_title": "GL.iNet Hesabı",
         "intro_primary": "GL.iNet Hesabı, cihazlarınızı ve bulut hizmetlerinizi bağlamanıza ve yönetmenize olanak tanır.",
         "intro_without_app_tips": "Tek bir GL.iNet Hesabı ile GoodCloud'a sorunsuz bir şekilde erişebilir, güvenli ve gelişmiş bir deneyim elde edebilirsiniz. Bu, ağınızı her yerden, her zaman yönetmeniz için daha kullanışlı bir yol sunar.",

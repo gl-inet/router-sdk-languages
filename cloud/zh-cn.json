@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "RTTY 远程访问",
+        "ssh_remote_access_label": "SSH 远程访问",
         "title": "GoodCloud",
         "tips": "使用 GoodCloud，你可以将路由器分组管理，检查路由器实时状态，远程设置路由器，批量操作路由器及监测连接的客户端等。",
         "bound_by": "此设备被",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "云服务当前已禁用；启用后可通过云平台远程管理设备。",
         "bind_to_management_tips": "绑定至云平台以实现远程设备管理。",
         "go_to_cloud_btn": "前往 GoodCloud",
+        "go_to_bind_btn": "前往绑定",
         "bind_cloud_url_btn": "通过 URL 绑定 GoodCloud 账户",
         "access_cloud_services_manual_tips": "点击“{btn}”继续，或{copy}。",
         "continue_access_btn": "继续",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet 账户",
     "account": {
+        "bind_link_btn": "点击此处通过 URL 绑定",
+        "bind_illustration_login_label": "登录",
         "page_title": "GL.iNet 账户",
         "intro_primary": "GL.iNet 账户允许您连接和管理您的设备及云服务。",
         "intro_without_app_tips": "通过一个 GL.iNet 账户，您可以无缝访问 GoodCloud，确保安全且更佳的体验。这为您提供了一种更便捷的方式，随时随地管理您的网络。",

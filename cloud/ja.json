@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "RTTYリモートアクセス",
+        "ssh_remote_access_label": "SSHリモートアクセス",
         "title": "GoodCloud",
         "tips": "GoodCloudでは、ルーターのグループ管理、リアルタイムでの状態確認、リモートでのルーター設定、一括操作、接続クライアントの監視などが可能です。",
         "bound_by": "このデバイスは紐付けられています",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "クラウドサービスは現在無効になっています。クラウドプラットフォームを通じてデバイスをリモート管理するには、有効にしてください。",
         "bind_to_management_tips": "クラウドプラットフォームにバインドして、リモートデバイス管理を実現します。",
         "go_to_cloud_btn": "GoodCloudに移動",
+        "go_to_bind_btn": "バインドへ進む",
         "bind_cloud_url_btn": "URL経由でGoodcloudアカウントをバインド",
         "access_cloud_services_manual_tips": "「{btn}」をタップして進むか、{copy}してください。",
         "continue_access_btn": "アクセスを続行",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet アカウント",
     "account": {
+        "bind_link_btn": "ここをクリックしてURL経由でバインド",
+        "bind_illustration_login_label": "ログイン",
         "page_title": "GL.iNet アカウント",
         "intro_primary": "GL.iNet アカウントを使用すると、デバイスとクラウドサービスを接続して管理できます。",
         "goodcloud_desc_primary": "GoodCloudは、ルーターのリモート管理のためのクラウドプラットフォームです。",

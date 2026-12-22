@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Nuotolinė prieiga per RTTY",
+        "ssh_remote_access_label": "Nuotolinė prieiga per SSH",
         "title": "„GoodCloud“",
         "tips": "Naudojant „GoodCloud“, galite valdyti maršrutizatorių grupes, realiu laiku tikrinti jų būseną/būklę, nuotoliniu būdu nustatyti, sukonfigūruoti maršrutizatorius, partijomis/grupėmis valdyti maršrutizatorius ir stebėti prisijungusius klientus ir t.t.",
         "bound_by": "Įrenginys yra susietas –",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Debesijos paslaugos šiuo metu yra išjungtos/neįgalintos; įjunkite/įgalinkite jas, jei norite nuotoliniu būdu valdyti įrenginius per debesijos platformą.",
         "bind_to_management_tips": "Pririškite prie debesijos platformos, kad galėtumėte nuotoliniu būdu valdyti įrenginį.",
         "go_to_cloud_btn": "Eiti į – „GoodCloud“",
+        "go_to_bind_btn": "Pereiti prie susiejimo",
         "bind_cloud_url_btn": "Pririšti „GoodCloud“ paskyrą per „URL“ – saitą",
         "access_cloud_services_manual_tips": "Spustelėkite – „{btn}“, norint tęsti arba – „{copy}“.",
         "continue_access_btn": "Tęsti",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet paskyra",
     "account": {
+        "bind_link_btn": "Spustelėkite čia, kad susietumėte per URL",
+        "bind_illustration_login_label": "Prisijungti",
         "page_title": "GL.iNet paskyra",
         "intro_primary": "„GL.iNet“ paskyra leidžia jums prisijungti ir tvarkyti savo įrenginius bei debesijos paslaugas.",
         "intro_without_app_tips": "Turėdami vieną „GL.iNet“ paskyrą, galite sklandžiai pasiekti „GoodCloud“, užtikrindami saugią ir patobulintą patirtį. Tai suteikia jums patogesnį būdą tvarkyti savo tinklą iš bet kurios vietos, bet kuriuo metu.",

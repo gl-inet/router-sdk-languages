@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Acceso remoto por RTTY",
+        "ssh_remote_access_label": "Acceso remoto por SSH",
         "title": "GoodCloud",
         "tips": "Con GoodCloud se pueden administrar grupos de enrutadores, verificar su estado en tiempo real, configurarles de forma remota, realizar operaciones en varios de ellos simultaneamente y monitorear clientes conectados, entre otros.",
         "bound_by": "El dispositivo está vinculado por",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Los servicios en la nube están actualmente deshabilitados; actívelos para gestionar dispositivos de forma remota a través de la plataforma en la nube.",
         "bind_to_management_tips": "Vincúlese a la plataforma en la nube para la gestión remota de dispositivos.",
         "go_to_cloud_btn": "Ir a GoodCloud",
+        "go_to_bind_btn": "Ir a la vinculación",
         "bind_cloud_url_btn": "Vincular cuenta de GoodCloud mediante URL",
         "go_to_services_title": "Ir a Servicios en la Nube",
         "access_cloud_services_manual_tips": "Presione \"{btn}\" para continuar, o {copy}.",
@@ -128,6 +131,8 @@
     },
     "menu_account": "Cuenta de GL.iNet",
     "account": {
+        "bind_link_btn": "Haga clic aquí para vincular mediante URL",
+        "bind_illustration_login_label": "Iniciar sesión",
         "page_title": "Cuenta de GL.iNet",
         "intro_primary": "La cuenta de GL.iNet le permite conectar y gestionar sus dispositivos y servicios en la nube.",
         "intro_without_app_tips": "Con una sola cuenta de GL.iNet, puede acceder a GoodCloud de manera fluida, garantizando una experiencia segura y mejorada. Esto le proporciona una forma más conveniente de gestionar su red desde cualquier lugar y en cualquier momento.",

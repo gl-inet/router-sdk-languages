@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "RTTY-Fernzugriff",
+        "ssh_remote_access_label": "SSH-Fernzugriff",
         "title": "GoodCloud-Verwaltung",
         "tips": "Mit GoodCloud können Sie Gruppen von Routern verwalten, ihren Status in Echtzeit überprüfen, Router aus der Ferne einrichten, Router in Chargen betreiben und verbundene Clients überwachen usw.",
         "bound_by": "Das Gerät ist verbunden mit",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Der Cloud-Dienst ist derzeit deaktiviert; aktivieren Sie ihn, um Geräte über die Cloud-Plattform fernzuverwalten.",
         "bind_to_management_tips": "An die Cloud-Plattform binden, um die Fernverwaltung von Geräten zu ermöglichen.",
         "go_to_cloud_btn": "Zu GoodCloud gehen",
+        "go_to_bind_btn": "Zur Bindung",
         "bind_cloud_url_btn": "GoodCloud-Konto über URL binden",
         "go_to_services_title": "Zu Cloud Services gehen",
         "access_cloud_services_manual_tips": "Tippen Sie auf \"{btn}\", um fortzufahren, oder {copy}.",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet Konto",
     "account": {
+        "bind_link_btn": "Hier klicken, um das Konto per URL zu binden",
+        "bind_illustration_login_label": "Anmelden",
         "page_title": "GL.iNet Konto",
         "intro_primary": "Mit dem GL.iNet Konto können Sie Ihre Geräte und Cloud-Dienste verbinden und verwalten.",
         "intro_without_app_tips": "Mit einem einzigen GL.iNet Konto können Sie nahtlos auf GoodCloud zugreifen, was ein sicheres und verbessertes Erlebnis gewährleistet. Dies bietet Ihnen eine bequemere Möglichkeit, Ihr Netzwerk von überall und jederzeit zu verwalten.",

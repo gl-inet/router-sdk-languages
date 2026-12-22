@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Accès à distance via RTTY",
+        "ssh_remote_access_label": "Accès à distance via SSH",
         "title": "GoodCloud",
         "tips": "Avec GoodCloud, vous pouvez gérer des groupes de routeurs, vérifier leur état en temps réel, configurer des routeurs à distance, les opérer par lots et surveiller les clients connectés, etc.",
         "bound_by": "Ce dispositif est lié par",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Les services cloud sont actuellement désactivés ; activez-les pour gérer les appareils à distance via la plateforme cloud.",
         "bind_to_management_tips": "Liez à la plateforme cloud pour la gestion à distance des appareils.",
         "go_to_cloud_btn": "Accéder à GoodCloud",
+        "go_to_bind_btn": "Accéder à la page de liaison",
         "bind_cloud_url_btn": "Lier le compte GoodCloud via URL",
         "go_to_services_title": "Accéder aux Services Cloud",
         "access_cloud_services_manual_tips": "Appuyez sur \"{btn}\" pour continuer, ou {copy}.",
@@ -128,6 +131,8 @@
     },
     "menu_account": "Compte GL.iNet",
     "account": {
+        "bind_link_btn": "Cliquez ici pour lier le compte via une URL",
+        "bind_illustration_login_label": "Se connecter",
         "page_title": "Compte GL.iNet",
         "goodcloud_desc_primary": "GoodCloud est une plateforme cloud pour la gestion à distance des routeurs.",
         "goodcloud_desc_secondary": "Elle offre une surveillance en temps réel, une configuration centralisée et une gestion sécurisée.",

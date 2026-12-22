@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Accesso remoto tramite RTTY",
+        "ssh_remote_access_label": "Accesso remoto tramite SSH",
         "title": "GoodCloud",
         "tips": "Con GoodCloud, è possibile gestire gruppi di router, controllare il loro stato in tempo reale, configurare i router a distanza, operare su più router contemporaneamente e monitorare i client connessi, ecc.",
         "bound_by": "Il dispositivo è vincolato a",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Il servizio cloud è attualmente disabilitato; abilitalo per gestire i dispositivi da remoto tramite la piattaforma cloud.",
         "bind_to_management_tips": "Connettiti alla piattaforma cloud per la gestione remota dei dispositivi.",
         "go_to_cloud_btn": "Vai a GoodCloud",
+        "go_to_bind_btn": "Vai all'associazione",
         "bind_cloud_url_btn": "Associa account GoodCloud tramite URL",
         "access_cloud_services_manual_tips": "Premere \"{btn}\" per procedere o {copy}.",
         "continue_access_btn": "Continua ad accedere",
@@ -128,6 +131,8 @@
     },
     "menu_account": "Account GL.iNet",
     "account": {
+        "bind_link_btn": "Fai clic qui per associare tramite URL",
+        "bind_illustration_login_label": "Accedi",
         "page_title": "Account GL.iNet",
         "intro_without_app_tips": "Con un unico account GL.iNet, puoi accedere a GoodCloud in modo fluido, garantendo un'esperienza sicura e migliorata. Questo ti offre un modo più comodo per gestire la tua rete da qualsiasi luogo, in qualsiasi momento.",
         "intro_secondary": "Con un unico account GL.iNet, puoi accedere sia a GoodCloud che all'glinet App in modo fluido, garantendo un'esperienza sicura e migliorata. Questo ti offre un modo più comodo per gestire la tua rete da qualsiasi luogo, in qualsiasi momento.",

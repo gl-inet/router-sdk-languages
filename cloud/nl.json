@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Externe toegang via RTTY",
+        "ssh_remote_access_label": "Externe toegang via SSH",
         "title": "GoodCloud",
         "tips": "Met GoodCloud kunt u groepen routers beheren, hun status in realtime controleren, routers op afstand instellen, routers in batch bedienen en aangesloten clients monitoren enzovoort.",
         "bound_by": "Dit apparaat is gekoppeld aan",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Cloud Services is momenteel uitgeschakeld; schakel het in om apparaten op afstand te beheren via het cloudplatform.",
         "bind_to_management_tips": "Bind aan het cloudplatform voor extern apparaatbeheer.",
         "go_to_cloud_btn": "Ga naar GoodCloud",
+        "go_to_bind_btn": "Doorgaan met koppelen",
         "bind_cloud_url_btn": "GoodCloud-account koppelen via URL",
         "access_cloud_services_manual_tips": "Tik op \"{btn}\" om door te gaan, of {copy}.",
         "continue_access_btn": "Doorgaan met toegang",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet Account",
     "account": {
+        "bind_link_btn": "Klik hier om via URL te koppelen",
+        "bind_illustration_login_label": "Inloggen",
         "page_title": "GL.iNet Account",
         "intro_primary": "Met het GL.iNet Account kunt u uw apparaten en clouddiensten verbinden en beheren.",
         "goodcloud_desc_primary": "GoodCloud is een cloudplatform voor extern routerbeheer.",

@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Rochtain chianda trí RTTY",
+        "ssh_remote_access_label": "Rochtain chianda trí SSH",
         "send_reset_link_btn": "Seol Nasc Athshocraithe",
         "unbind": "Dí‑nascaigh",
         "no_account_tips": "Nach bhfuil cuntas agat?",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Tá na Seirbhísí Scamall faoi láthair díchumasaithe; cumasaigh iad chun feistí a bhainistiú go cianda tríd an ardán scamall.",
         "bind_to_management_tips": "Ceangail leis an ardán scamall le haghaidh bainistíocht gléasanna iargúlta.",
         "go_to_cloud_btn": "Téigh go GoodCloud",
+        "go_to_bind_btn": "Téigh ar aghaidh chun ceangal a dhéanamh",
         "bind_cloud_url_btn": "Ceangail Cuntas GoodCloud trí URL",
         "access_cloud_services_manual_tips": "Tapáil \"{btn}\" le dul ar aghaidh, nó {copy}.",
         "continue_access_btn": "Lean ar aghaidh",
@@ -128,6 +131,8 @@
     "menu_cloud": "GoodCloud",
     "menu_account": "Cuntas GL.iNet",
     "account": {
+        "bind_link_btn": "Cliceáil anseo chun ceangal a dhéanamh trí URL",
+        "bind_illustration_login_label": "Logáil isteach",
         "page_title": "Cuntas GL.iNet",
         "intro_primary": "Ligeann Cuntas GL.iNet duit do ghléasanna agus do sheirbhísí scamall a nascadh agus a bhainistiú.",
         "intro_without_app_tips": "Le Cuntas GL.iNet amháin, is féidir leat rochtain a fháil ar GoodCloud gan uaim, rud a chinntíonn eispéireas slán agus feabhsaithe. Soláthraíonn sé seo bealach níos áisiúla duit chun do líonra a bhainistiú ó áit ar bith, ag am ar bith.",

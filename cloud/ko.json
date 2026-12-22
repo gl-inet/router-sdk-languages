@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "RTTY 원격 접속",
+        "ssh_remote_access_label": "SSH 원격 접속",
         "title": "GoodCloud",
         "tips": "GoodCloud를 통해 라우터 그룹을 관리하고 실시간으로 상태를 확인하며, 원격으로 라우터를 설정하고, 일괄적으로 라우터를 운영하며, 연결된 클라이언트를 모니터링하는 등의 작업을 할 수 있습니다.",
         "bound_by": "이 장치는 다음에 의해 바인딩됩니다",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "클라우드 서비스가 현재 비활성화되어 있습니다. 클라우드 플랫폼을 통해 원격으로 장치를 관리하려면 활성화하십시오.",
         "bind_to_management_tips": "클라우드 플랫폼에 바인딩하여 원격 장치 관리를 수행합니다.",
         "go_to_cloud_btn": "GoodCloud로 이동",
+        "go_to_bind_btn": "바인딩 진행",
         "bind_cloud_url_btn": "URL을 통해 Goodcloud 계정 바인딩",
         "access_cloud_services_manual_tips": "\"{btn}\"을 탭하여 진행하거나 {copy}하세요.",
         "continue_access_btn": "계속 접속",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet 계정",
     "account": {
+        "bind_link_btn": "여기를 클릭하여 URL을 통해 바인딩",
+        "bind_illustration_login_label": "로그인",
         "page_title": "GL.iNet 계정",
         "intro_primary": "GL.iNet 계정을 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다.",
         "goodcloud_desc_secondary": "실시간 모니터링, 중앙 집중식 구성 및 안전한 관리를 제공합니다.",

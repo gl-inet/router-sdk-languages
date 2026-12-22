@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Dostęp zdalny przez RTTY",
+        "ssh_remote_access_label": "Dostęp zdalny przez SSH",
         "title": "GoodCloud",
         "bound_by": "Urządzenie jest związane z",
         "on": "włączony",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "Usługa w chmurze jest obecnie wyłączona; włącz ją, aby zdalnie zarządzać urządzeniami za pośrednictwem platformy chmurowej.",
         "bind_to_management_tips": "Powiąż z platformą chmurową w celu zdalnego zarządzania urządzeniem.",
         "go_to_cloud_btn": "Przejdź do GoodCloud",
+        "go_to_bind_btn": "Przejdź do powiązania",
         "bind_cloud_url_btn": "Powiąż konto GoodCloud za pomocą adresu URL",
         "access_cloud_services_manual_tips": "Kliknij \"{btn}\", aby kontynuować, lub {copy}.",
         "continue_access_btn": "Kontynuuj",
@@ -128,6 +131,8 @@
     },
     "menu_account": "Konto GL.iNet",
     "account": {
+        "bind_link_btn": "Kliknij tutaj, aby powiązać za pomocą adresu URL",
+        "bind_illustration_login_label": "Zaloguj się",
         "page_title": "Konto GL.iNet",
         "intro_primary": "Konto GL.iNet umożliwia łączenie i zarządzanie urządzeniami oraz usługami w chmurze.",
         "intro_without_app_tips": "Dzięki jednemu kontu GL.iNet możesz bezproblemowo uzyskiwać dostęp do GoodCloud, zapewniając bezpieczne i ulepszone doświadczenie. Zapewnia to wygodniejszy sposób zarządzania siecią z dowolnego miejsca i o dowolnej porze.",

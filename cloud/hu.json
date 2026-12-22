@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "Távoli RTTY-hozzáférés",
+        "ssh_remote_access_label": "Távoli SSH-hozzáférés",
         "holder_choose": "Kérjük, válasszon",
         "choose_data_server_tips": "Kérjük, válasszon adatközpontot",
         "agree": "Elolvastam és elfogadom a(z)",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "A felhőszolgáltatás jelenleg ki van kapcsolva; engedélyezze a távoli eszközkezeléshez a felhőplatformon keresztül.",
         "bind_to_management_tips": "Kötse be a felhőplatformhoz a távoli eszközkezeléshez.",
         "go_to_cloud_btn": "Ugrás a GoodCloud-ra",
+        "go_to_bind_btn": "Tovább a kötéshez",
         "bind_cloud_url_btn": "GoodCloud fiók kötése URL segítségével",
         "access_cloud_services_manual_tips": "Kattintson a(z) \"{btn}\" gombra a folytatáshoz, vagy {copy}.",
         "continue_access_btn": "Folytatás a hozzáféréshez",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet fiók",
     "account": {
+        "bind_link_btn": "Kattintson ide az URL segítségével történő kötéshez",
+        "bind_illustration_login_label": "Bejelentkezés",
         "page_title": "GL.iNet fiók",
         "intro_primary": "A GL.iNet fiók lehetővé teszi, hogy csatlakoztassa és kezelje eszközeit és felhőszolgáltatásait.",
         "goodcloud_desc_primary": "A GoodCloud egy felhőalapú platform az útválasztók távoli kezeléséhez.",

@@ -1,5 +1,7 @@
 {
     "cloud": {
+        "rtty_remote_access_label": "RTTY 遠端存取",
+        "ssh_remote_access_label": "SSH 遠端存取",
         "title": "GoodCloud (雲端管理)",
         "tips": "透過 GoodCloud，您可以管理路由器群組、即時檢查它們的狀態、遠端設定路由器、批量操作路由器以及監控連接的客戶端等功能。",
         "bound_by": "此設備被",
@@ -76,6 +78,7 @@
         "services_currently_disabled_tips": "雲端服務目前處於停用狀態；啟用後可透過雲端平台遠端管理設備。",
         "bind_to_management_tips": "綁定至雲端平台以進行遠端裝置管理。",
         "go_to_cloud_btn": "前往 GoodCloud",
+        "go_to_bind_btn": "前往綁定",
         "bind_cloud_url_btn": "透過 URL 綁定 GoodCloud 帳戶",
         "access_cloud_services_manual_tips": "點擊「{btn}」繼續，或{copy}。",
         "continue_access_btn": "繼續",
@@ -128,6 +131,8 @@
     },
     "menu_account": "GL.iNet 帳戶",
     "account": {
+        "bind_link_btn": "點此透過 URL 綁定",
+        "bind_illustration_login_label": "登入",
         "intro_primary": "GL.iNet 帳戶可讓您連接並管理您的設備和雲端服務。",
         "intro_without_app_tips": "透過單一的 GL.iNet 帳戶，您可以無縫存取 GoodCloud，確保安全且更佳的體驗。這為您提供了一種更便捷的方式，隨時隨地管理您的網路。",
         "intro_secondary": "透過單一的 GL.iNet 帳戶，您可以無縫存取 GoodCloud 和 glinet App，確保安全且更佳的體驗。這為您提供了一種更便捷的方式，隨時隨地管理您的網路。",
