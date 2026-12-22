@@ -629,7 +629,8 @@
         "disabled_sim_auto_switch_tips": "De SIM zal niet overschakelen bij het bereiken van de datalimiet omdat {handler} niet is ingeschakeld. En de SIM zal worden uitgeschakeld wanneer de datalimiet is bereikt.",
         "enabled_sim_auto_switch_tips": "De SIM zal overschakelen wanneer de datalimiet is bereikt.",
         "sim_threshold_switch_tips": "Als het datalimietbedrag voor {currentSim} is ingesteld en {handler} is ingeschakeld, schakelt {currentSim} automatisch over naar {otherSim} wanneer het dataverbruik de datalimiet overschrijdt en wordt {currentSim} uitgeschakeld.",
-        "sim_data_limit_switch_tips": "Anders kan de netwerkverbinding worden verbroken of kan er naar een andere simkaart worden overgeschakeld."
+        "sim_data_limit_switch_tips": "Anders kan de netwerkverbinding worden verbroken of kan er naar een andere simkaart worden overgeschakeld.",
+        "save_statistics_to_flash_tips": "Wanneer ingeschakeld, blijven statistieken behouden, zelfs nadat het apparaat is uitgeschakeld."
     },
     "cellular": {
         "tower_locked_label": "{sim} Toren vergrendeld",
