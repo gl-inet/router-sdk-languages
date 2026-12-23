@@ -1,7 +1,9 @@
 {
     "cloud": {
-        "rtty_remote_access_label": "Távoli RTTY-hozzáférés",
-        "ssh_remote_access_label": "Távoli SSH-hozzáférés",
+        "rtty_web_label": "RTTY Web",
+        "rtty_web_tips": "A router webes adminisztrációs paneljének távoli elérésének engedélyezése a GoodCloudon keresztül.",
+        "rtty_ssh_label": "RTTY SSH",
+        "rtty_ssh_tips": "A router távoli SSH-hozzáférésének engedélyezése a GoodCloudon keresztül.",
         "holder_choose": "Kérjük, válasszon",
         "choose_data_server_tips": "Kérjük, válasszon adatközpontot",
         "agree": "Elolvastam és elfogadom a(z)",
